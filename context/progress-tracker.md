@@ -5,6 +5,7 @@ Last reviewed: 2026-11-12. Statuses: DONE / IN_PROGRESS / PLANNED / PARKED / BLO
 | Status | Work item | Evidence / next action |
 |---|---|---|
 | DONE | Homepage workshop hero | PR #27 merged to `repair-mvp`; deployment not independently verified |
+| IN_PROGRESS | Repair workflow transparency | Owner-authorized implementation completed on `feature/repair-workflow-transparency` and handed off in PR #82: one semantic eight-stage Lifecycle Ring now powers `/` and `/how-it-works`, with controlled ambient motion, reduced-motion behavior, illustrative WhatsApp previews, canonical branding and Delhi/NCR metadata. Local evidence: 206 frontend unit tests, 8 focused lifecycle browser cases, 32 affected accessibility reruns, 163 Storybook browser checks and 35 CMS/SEO tests passed; production and Storybook builds passed. Merge, staging and production remain unapproved. See `specs/repair-workflow-transparency/validation.md`. |
 | DONE | WhatsApp OTP integration code | PR #26 merged to `repair-mvp`; check production runtime separately |
 | IN_PROGRESS | WhatsApp lifecycle Utility templates | User configured eight production templates; screenshot showed six active and two in review on 2026-11-06. Recheck Meta status and exact template names/languages/parameters before integration |
 | PLANNED | WhatsApp lifecycle backend wiring and tests | Audit `backend/services/whatsapp_service.py`, `backend/templates/whatsapp_utility_catalog.json`, outbox/worker and event triggers; avoid duplicate implementations |
