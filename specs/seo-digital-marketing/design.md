@@ -1,6 +1,6 @@
 # SEO-000.04 — RushX organic acquisition strategy and design
 
-Revision: 2 (owner business-input clarification). Status: **DRAFT — OWNER AND INDEPENDENT REVIEW REQUIRED**.
+Revision: 3 (commercial briefs and review packet). Status: **DRAFT — OWNER AND INDEPENDENT REVIEW REQUIRED**.
 Prepared 2026-11-28 (Asia/Kolkata). Requirements scope is approved in
 [requirements.md](requirements.md); this strategy and its operating defaults are not.
 
@@ -365,3 +365,103 @@ Primary guidance consulted 2026-11-28; not evidence of RushX's current complianc
 - [Search Essentials](https://developers.google.com/search/docs/essentials) and [spam policies](https://developers.google.com/search/docs/essentials/spam-policies): useful discoverable content and no manipulative shortcuts.
 
 Repository evidence: [base tree](https://github.com/izafar22/voltx/tree/89120ad767e032b231198107b6389d8f31d3970c), [approved requirements](requirements.md), [discovery](discovery.md).
+
+
+## 9. Commercial content and review packet — 2026-11-29
+
+Continuation request authorizes refinement of this proposal, not silent approval
+of DA or implementation. PR #89 head `dd10d5d26402d90178ad15678296d8932b1b2171`
+had both Tests jobs pass and staging deployment skip. No submitted review was
+present; CodeRabbit skipped automated review because the PR was draft. Those are
+results for that prior head, not a PASS for this revision. Latest fetched base
+remains `89120ad767e032b231198107b6389d8f31d3970c`.
+
+### Proposed commercial page briefs
+
+These are design briefs, not published copy, approved keywords, new route decisions
+or executable tickets. Existing pages are preferred until distinct intent and
+content justify additions. Use section 3's canonical mapping process rather than
+maintaining a second keyword register here.
+
+| Destination | Proposed customer purpose and content | Conversion and evidence | Mandatory unresolved input |
+|---|---|---|---|
+| Homepage `/` | Quickly identify EV charger repair for e-rickshaws, scooters, cars and trucks in Delhi NCR. Introduce physical-shop operations, available pickup and transparent repair progress without universal success promises | Existing Book a Repair action; link services and the actual process; shop/pickup facts are owner-reported, not independently verified | D01 pickup terms, D07 public claim/content approval; no invented address/hours |
+| Services `/services` | Explain repairable equipment assessment and separate vehicle category from charger architecture. Cover e-rickshaw/scooter/car/truck needs, symptoms and what technical acceptance means; retain existing PCB/AC/DC/power modules with their compatibility limits | Direct relevant section to the same existing repair journey; ask for safe model/rating/symptom information | Specific equipment/rating/brand limits; do not equate an EV truck audience with acceptance of every high-power DC installation |
+| How it works `/how-it-works` | Show request review, inspection acceptance, pickup arrangement, diagnosis, quotation decision, approved repair/testing and return; distinguish these from actual backend event names | Reuse the existing five-step story and lifecycle presentation. Explain consent-based WhatsApp updates and dashboard fallback; no new workflow | Verified event/copy mapping and pickup/return terms; no guaranteed delivery of every message |
+| About `/about` | Explain real service identity, physical-shop model, technical reviewers and limitations; permitted real evidence strengthens the story | Existing contact/enquiry links; approved case summaries if evidence exists | Public address/hours/visitation, named reviewer/qualifications, image/case permissions |
+| FAQ `/faq` | Answer compatibility, pickup arrangement, inspection/quotation, repairability, progress and next steps | Reduce misunderstandings before enquiry; contextual link to actual repair form and process | Fees, timelines/warranty and pickup limits remain pending; no estimated numbers invented |
+
+Proposed homepage messaging for copy review:
+
+- Heading direction: **EV charger repair in Delhi NCR**.
+- Supporting message: **For e-rickshaw, scooter, car and truck chargers. Pickup
+  available, with a transparent repair process and WhatsApp progress updates.**
+- Qualification: **Repair feasibility is confirmed after inspection. Pickup
+  arrangements and any charges are confirmed for your request.**
+- Primary action: existing **Book a Repair** journey.
+
+This does not replace the current headline or assert an A/B winner. Review the
+brand/content direction and source evidence before any implementation. Pickup
+charges are unspecified, not presumed free or always payable. Do not solicit
+unsafe diagnostic actions, open-equipment images or energized measurements.
+
+### Research segments and editorial briefs
+
+Start with customer problems and vehicle audiences confirmed by the owner. These
+are candidate research segments, not researched search volumes or primary targets:
+
+| Segment | Example intent to validate | Brief angle / exclusions |
+|---|---|---|
+| E-rickshaw charger | Charger not working; repair versus replacement; pickup in Delhi NCR | Charger assessment, not complete vehicle/motor/battery service unless separately confirmed |
+| Scooter charger | Portable charger not charging; error/indicator symptoms; repair enquiry | Distinguish external charger faults from vehicle/battery faults; no unsupported brand authorization |
+| Car charger | Home/portable/wallbox problems and assessment | Explain model/type matters; do not imply every onboard-charger or connector architecture is accepted |
+| Truck/operator charger | Commercial charging equipment faults and repair coordination | Confirm equipment limits and on-site versus workshop feasibility; never promise handling a complete station by pickup |
+
+First proposed editorial deliverable is a brief for **What to share when your EV
+charger stops charging**, using safely observable symptoms, model/rating and the
+inspection decision process. It may link to existing services and enquiry pages.
+A second brief can explain **repair versus replacement after assessment**, with
+real examples only when reviewed and permitted. Page count and publication cadence
+remain capacity/research decisions, not a quota or task approval.
+
+### Enquiry journey and attribution design boundaries
+
+Use existing form/API contracts. Proposed page-to-enquiry flow is:
+public service information → existing repair request route → existing sign-in if
+required → actual submitted enquiry → owner qualification → operational progress.
+Before changing friction, observe the existing route/session/draft behavior using
+synthetic checks in an authorized test environment. No production form submission
+or customer message is part of this strategy draft.
+
+Measure landing sessions only if an approved source exists. A click to the repair
+route or WhatsApp is a separate intent event, not a submitted or qualified enquiry.
+M14/M15 need approved deduplication/qualification; organic attribution remains
+NOT AVAILABLE without a permitted feasible link. Do not add trackers, URL-carried
+customer data, hidden identifiers or a parallel lead store to close that gap.
+
+### Concrete design-review exit criteria
+
+Design review must either approve a bounded proposal or explicitly leave affected
+branches blocked; it need not fabricate unknown facts to approve safe research:
+
+1. Confirm owner-reported category/Delhi NCR/shop/pickup/workflow inputs are represented
+   accurately, with unresolved public details and individual repairability limits.
+2. Accept or revise existing-page-first priorities, brief directions and the 30-day
+   conditional sequence; capacity/owners must be named before commitment.
+3. Confirm keyword/page choices remain hypotheses until approved research/mapping.
+4. Confirm no GBP configuration or eligibility decision is inferred from shop/pickup.
+5. Accept source/privacy/metric boundaries and the fallback for unavailable analytics.
+6. Record DA approval date, reviewed revision, decision owner and deferred scope.
+7. Then prepare/review tasks.md with stable IDs, requirement links, executable DAG,
+   statuses, owners, exact acceptance checks and evidence locations. Do not prepare
+   executable tasks from the requirement relationships without stage-specific review.
+
+### Current blockers and next action
+
+Await design review/approval, shop visitation/public details and pickup terms, GSC/GBP
+existence/access information, qualification/attribution decisions and reviewer/capacity
+confirmation at their required stages. No new owner facts were supplied by the
+continuation message; do not infer answers. Public evidence and content proposals can
+be reviewed while private-data-dependent work remains blocked. Next action is review
+of this concrete design packet, followed by the approved task-plan workflow; not
+publication, account changes, master-strategy auto-approval or deployment.
