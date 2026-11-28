@@ -40,6 +40,16 @@ restored `/how-it-works` images instead of the superseded replacement layout.
 | `frontend` | `yarn build` | Passed; main JS 383.42 kB gzip and main CSS 25.19 kB gzip |
 | `frontend/e2e` | `npx playwright test public.spec.cjs` | 116/116 passed at 320, 375, 768 and 1280 px |
 
+The homepage placement correction was revalidated on 2026-11-28. The restored
+closing story remains on `/`, the lifecycle is absent there, and the complete
+five-step plus eight-stage presentation remains on `/how-it-works`.
+
+| Working directory | Exact command | Result |
+| --- | --- | --- |
+| `frontend` | `CI=true yarn test StoryPages.test.jsx --watchAll=false --runInBand` | 1 suite / 5 tests passed |
+| `frontend` | `yarn build` | Passed; main JS 383.41 kB gzip and main CSS 25.19 kB gzip |
+| `frontend/e2e` | `npx playwright test public.spec.cjs` | 116/116 passed at 320, 375, 768 and 1280 px |
+
 Before review, `npm test` from `frontend/e2e` produced 148 passes and 24 failures,
 all caused by the same compact-logo ARIA issue. After correcting the wrapper and
 rebuilding, `npx playwright test customer-profile.spec.cjs public.spec.cjs --grep

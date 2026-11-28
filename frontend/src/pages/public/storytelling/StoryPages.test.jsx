@@ -116,6 +116,14 @@ test("original five-step journey remains before the additive eight-stage lifecyc
   expect(el.textContent).toContain("Illustrative preview");
   expect(el.textContent).not.toMatch(/₹|12,500|guaranteed repair/i);
 });
+test("homepage keeps its original closing story without duplicating the lifecycle", () => {
+  render(HomeStory);
+  expect(el.querySelector(".rx-story-next")).not.toBeNull();
+  expect(el.textContent).toContain("Understand the fault.");
+  expect(el.textContent).toContain("Approve the next step.");
+  expect(el.querySelector(".rx-lifecycle")).toBeNull();
+  expect(el.querySelectorAll("[data-stage]")).toHaveLength(0);
+});
 test("every approved runtime asset matches its review manifest, is local WebP, and stays within budget", () => {
   const manifest = JSON.parse(
     fs.readFileSync(
