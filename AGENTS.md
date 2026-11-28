@@ -1,5 +1,7 @@
 # RushX agent entrypoint
 
+Canonical repository workflow and branching rules: [context/ai-workflow-rules.md](context/ai-workflow-rules.md). Read and follow those rules for every workstream.
+
 Deployment policy and acceptance criteria are recorded in `docs/DEPLOYMENT_REQUIREMENTS.md`.
 
 Before making changes, read all six files in `context/`, then inspect the relevant source code, tests, and current Git branch. Treat documentation as guidance, not proof of runtime behavior. If code and context disagree, report the mismatch and update context in the PR.

@@ -182,7 +182,7 @@ Sources: [`AGENTS.md`](https://github.com/izafar22/voltx/blob/144e1236f93b6dac1c
 
 ## 11. New-chat resume protocol
 
-Discovery addendum (2026-11-28): SEO-000 findings and integration-base reconciliation are maintained in [the canonical SEO discovery](../specs/seo-digital-marketing/discovery.md). Read its revision/provenance and next action when resuming SEO. Its prior revision received PASS; current-base reconciliation requires fresh review, with no SEO implementation started; this pointer does not refresh the historical deployment snapshot above.
+SEO addendum (2026-11-28): [Discovery](../specs/seo-digital-marketing/discovery.md) merged in PR #86. [Canonical revision 2 requirements](../specs/seo-digital-marketing/requirements.md) received independent PASS and owner scope approval; persistence PR review/CI and separate merge authorization remain. Read its approval, deferrals and next-action checkpoint when resuming. No operational SEO completion is claimed, and this pointer does not refresh the historical deployment snapshot above.
 
 Paste this into a new chat in the **RushX EV Charger Repair ChatGPT Project**:
 

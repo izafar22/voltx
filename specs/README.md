@@ -12,7 +12,7 @@ Finalize requirements first, then review the design where needed, then prepare a
 
 ## Discovery workstreams
 
-- [SEO and digital marketing — SEO-000 discovery](seo-digital-marketing/discovery.md): reconciled against `repair-mvp`; prior revision accepted (PASS), current reconciliation pending fresh review. Requirements, design and execution tasks are not yet prepared or approved.
+- [SEO and digital marketing — discovery](seo-digital-marketing/discovery.md): merged in PR #86. [Revision 2 requirements](seo-digital-marketing/requirements.md) received independent PASS and owner scope approval on 2026-11-28; canonical persistence is under PR review. Design and executable tasks are not authorized.
 
 ## Specs
 

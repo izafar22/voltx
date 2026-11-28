@@ -10,9 +10,11 @@ These rules apply to Codex and other agents working on RushX.
 - If task scope or release target is ambiguous, ask before editing.
 
 ## 2. Branch discipline
-- New feature: `feature/<descriptive-topic>` from the explicitly approved integration base.
+- Owner-approved permanent policy, effective 2026-11-28: `repair-mvp` is the mandatory integration and base branch for every RushX/VoltX workstream. Fetch and verify the latest `origin/repair-mvp` before creating any new work branch; all new work branches must originate from that exact fetched revision.
+- Every pull request must target `repair-mvp`. Never default to `main` or another integration/base branch without explicit owner authorization. Verify and record the actual PR base before submission and again before independent review.
+- New feature: `feature/<descriptive-topic>`.
 - Documentation-only: `docs/<topic>`; urgent fixes: `hotfix/<topic>`.
-- `main` is intended to be production-only after a separately approved transition. `repair-mvp` remains the current baseline until that transition is executed.
+- Existing merge authorization, CI/CD behavior, branch protections and deployment controls remain unchanged by this branching policy.
 - Existing `development` and proposed `develop` must not be assumed equivalent.
 - Once implemented and activated, staging automatically follows CI-passing `repair-mvp` updates. Production candidates build on active production revisions with owner-selected changes from `repair-mvp`. Follow `docs/DEPLOYMENT_REQUIREMENTS.md`.
 - Never force-push, delete historical refs, overwrite parked features, merge broad legacy snapshots or retarget CI/Render silently.
