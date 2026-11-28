@@ -1,9 +1,13 @@
 # SEO-000 — Existing harness discovery and reconciliation
 
-Status: DISCOVERY ONLY — independent review verdict **CONDITIONAL PASS**.
-The owner supplied that verdict in the SEO-000.02 reconciliation request on
-2026-11-28. The existing specification-based integration is architecturally
-accepted; final discovery acceptance remains with the independent reviewer.
+Status: DISCOVERY ONLY — prior revision independently accepted; current reconciliation requires fresh review.
+
+**Independent review result: PASS for SEO-000.02 documentation implementation, subject to current-base reconciliation, required CI verification and separate merge authorization.**
+The owner supplied the initial CONDITIONAL PASS and subsequently the PASS above
+on 2026-11-28. PASS applies to PR #86 head
+`465198fb1348b83bd2f19bf484cf5155d479f751`, not automatically to later changes.
+The existing specification-based integration is architecturally accepted.
+Fresh review of the reconciliation and separate merge authorization remain required.
 No SEO requirements, master strategy, implementation, merge or deployment is
 approved by this document.
 
@@ -338,8 +342,9 @@ or staging configuration, data, messaging, deployment or SEO behavior changed.
 
 ## 10. Acceptance conditions, prioritized plan and next action
 
-Independent review remains **CONDITIONAL PASS**, not final acceptance. Conditions
-for final discovery acceptance:
+Historical CONDITIONAL PASS was superseded by the owner-supplied PASS for the
+previously reviewed revision (see section 11). Remaining reconciliation/release
+conditions:
 
 1. Reviewer confirms the approved-base reconciliation and material differences.
 2. Reviewer verifies canonical persistence and recovery through registry/context/
@@ -366,3 +371,73 @@ Priority plan preserved from original discovery, refined for this request:
 
 Next action: submit this documentation-only draft PR for independent review, then
 stop. SEO-000.03 is a recommendation, not authorization to create requirements now.
+
+
+## 11. Current-base reconciliation and independent review — 2026-11-28
+
+The prior persisted base was `b21e3277f1ac57c315936f34228a1a908bffc759`.
+A fresh fetch established latest `origin/repair-mvp` at
+`8cf7cb8ac837b658bfd6dc9746d909705f2ad783`. This is five intervening commits
+changing five paths. The latest base was integrated by a normal merge into
+`docs/seo-workstream-discovery`, preserving ancestry and all discovery work; no
+rebase, reset or force-push was used. The progress tracker auto-merged cleanly.
+The earlier baseline findings remain historical observations at their pinned SHA.
+
+Verified changes since that baseline:
+
+- PR #85 additive placement and PR #87 homepage correction are in base history.
+  `frontend/src/pages/public/storytelling/StoryPages.jsx` restores the homepage
+  closing story and complete five-step `/how-it-works` journey. The eight-stage
+  lifecycle is absent from the homepage and follows the existing journey/safety
+  content on `/how-it-works`. Earlier architecture prose describing shared homepage
+  placement is now stale; it is not rewritten by this discovery change.
+- Public browser/component expectations and repair-transparency validation changed.
+  Their recorded test results are historical evidence from that workstream, not
+  tests rerun for SEO discovery. Source merge alone does not prove live release.
+- The newer repair-transparency progress row is preserved verbatim. Its pending
+  review wording is dated; PR #87 is already in the fetched history.
+- No agent instructions, other context files, spec registry, CMS, metadata/robots,
+  SEO regression files, deployment policies or workflows changed in this interval.
+  The same CI and integration-push staging-deploy conditions remain applicable.
+- Section 5's PR #85 OPEN statement is historical and superseded by the merged
+  history above. Other old PR-state observations are not refreshed automatically.
+
+Pinned current evidence:
+[intervening comparison](https://github.com/izafar22/voltx/compare/b21e3277f1ac57c315936f34228a1a908bffc759...8cf7cb8ac837b658bfd6dc9746d909705f2ad783),
+[current public source](https://github.com/izafar22/voltx/blob/8cf7cb8ac837b658bfd6dc9746d909705f2ad783/frontend/src/pages/public/storytelling/StoryPages.jsx),
+[current validation](https://github.com/izafar22/voltx/blob/8cf7cb8ac837b658bfd6dc9746d909705f2ad783/specs/repair-workflow-transparency/validation.md).
+
+### Review provenance and scope
+
+Owner-relayed independent ChatGPT review accepted the earlier revision: correct
+integration target/original ancestry, exactly four Markdown files, twelve areas,
+canonical discovery and registry/progress/handover references, harness reuse, no
+duplicate memory and no application changes. CI test jobs passed and staging
+deployment was skipped. Integration had advanced, requiring this reconciliation.
+This is not a GitHub approval review or approval to merge/deploy.
+
+GitHub inspection independently confirmed PR #86 open/draft, no submitted reviews,
+and CodeRabbit's draft-review skip comment. Both Tests jobs passed for the previous
+head, with deploy-staging skipped:
+[PR run](https://github.com/izafar22/voltx/actions/runs/46135993802),
+[push run](https://github.com/izafar22/voltx/actions/runs/46135970971).
+These results do not establish CI success for the updated head. Updated checks
+and review state are reported in the PR; fresh review is required.
+
+### Preservation, verification and current checkpoint
+
+The original customer-profile checkout was rechecked by branch, HEAD, status and
+complete tracked binary-diff SHA-256 against section 1. It remains unchanged;
+GitHub alone cannot verify this local observation. Independent local reproduction
+can use the same Git status/revision/diff fingerprint checks.
+The complete PR diff against the new base remains the same four Markdown paths;
+base application updates are inherited, not SEO-authored changes. Relative and
+pinned source links, privacy review and diff whitespace checks were performed.
+No application tests were rerun locally; updated-head CI must be checked separately.
+
+Discovery implementation remains the only persisted SEO scope. Requirements are
+being prepared as an external, uncommitted review draft under SEO-000.03, not added
+to this PR and not marked approved/implemented. No master strategy or SEO execution
+is started. Current next action: review reconciled PR #86 and external requirements
+draft; obtain separate approvals before persisting requirements or merging.
+No merge into repair-mvp, auto-merge, deployment or live changes are authorized here.
