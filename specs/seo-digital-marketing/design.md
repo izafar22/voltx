@@ -484,3 +484,16 @@ checkpoint and conditional 30-day milestones. No task has been activated/perform
 Earlier statements that tasks do not exist describe the pre-planning revision.
 Next action is task-plan review and separately scoped first-tranche authorization.
 No website, account, messaging, private data, infrastructure or release changes.
+
+
+## 11. Initial public tranche activation — 2026-11-29
+
+Owner “ok proceed” after task-plan preparation, followed by “continue”, accepted the
+plan for initial public-only T001–T004 execution. [Tasks](tasks.md) now record scoped
+completion of T001–T003 and missing-input block for T004. Actual evidence is in the
+[baseline](baseline-audit.md), [findings](technical-findings.md) and
+[validation/source inventory](validation.md). Earlier “no operational tasks started”
+statements describe pre-activation revisions, not this checkpoint. No implementation,
+private collection, publication, account, merge or release approval is inferred.
+The sampled article's Mumbai sentence differs from current FAQ/llms/owner acquisition
+scope; it is an open claims review, not authority to change CMS content.

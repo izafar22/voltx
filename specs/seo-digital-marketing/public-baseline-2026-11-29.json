@@ -1,0 +1,636 @@
+{
+  "scope": "Public HTTP metadata only; read-only GETs, no credentials/cookies or private data retained",
+  "report_date_ist": "2026-11-29",
+  "observations": [
+    {
+      "url": "https://evchargerrepair.in/sitemap.xml",
+      "observed_utc": "2026-11-28T19:30:04.665970+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/sitemap.xml",
+      "content_type": "application/xml",
+      "x_robots_tag": null,
+      "bytes_read": 1393,
+      "sha256": "1dc5d99f8c83df225db989d24c48b1a0203b46e9b41f50bcba9ad47d397047fb",
+      "locations": [
+        "https://evchargerrepair.in/",
+        "https://evchargerrepair.in/services",
+        "https://evchargerrepair.in/how-it-works",
+        "https://evchargerrepair.in/about",
+        "https://evchargerrepair.in/faq",
+        "https://evchargerrepair.in/privacy-policy",
+        "https://evchargerrepair.in/data-deletion",
+        "https://evchargerrepair.in/blog",
+        "https://evchargerrepair.in/blog/ev-vehicle-explained",
+        "https://evchargerrepair.in/blog/ather-ev-charger-vs-ola",
+        "https://evchargerrepair.in/blog/ev-charger-types-india",
+        "https://evchargerrepair.in/blog/dc-fast-charging-good-or-bad",
+        "https://evchargerrepair.in/blog/ev-car-charging-station-near-me",
+        "https://evchargerrepair.in/compare/xuv-700-ev-vs-mahindra-be-6",
+        "https://evchargerrepair.in/compare"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/",
+      "observed_utc": "2026-11-28T19:30:05.168959+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/",
+      "content_type": "text/html",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    },
+    {
+      "url": "https://evchargerrepair.in/services",
+      "observed_utc": "2026-11-28T19:30:05.169314+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/services",
+      "content_type": "text/html",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    },
+    {
+      "url": "https://evchargerrepair.in/how-it-works",
+      "observed_utc": "2026-11-28T19:30:05.169543+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/how-it-works",
+      "content_type": "text/html",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    },
+    {
+      "url": "https://evchargerrepair.in/about",
+      "observed_utc": "2026-11-28T19:30:05.316355+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/about",
+      "content_type": "text/html",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    },
+    {
+      "url": "https://evchargerrepair.in/faq",
+      "observed_utc": "2026-11-28T19:30:05.356923+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/faq",
+      "content_type": "text/html",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    },
+    {
+      "url": "https://evchargerrepair.in/privacy-policy",
+      "observed_utc": "2026-11-28T19:30:05.357633+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/privacy-policy",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    },
+    {
+      "url": "https://evchargerrepair.in/data-deletion",
+      "observed_utc": "2026-11-28T19:30:05.500315+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/data-deletion",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    },
+    {
+      "url": "https://evchargerrepair.in/blog",
+      "observed_utc": "2026-11-28T19:30:05.506121+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/blog",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 4529,
+      "sha256": "7eeb6ea6e90dcb48fb4764adeaa4b5d9fe31e661ffd7e5b693f73bf5d5d8094b",
+      "title": "Blog | RushX",
+      "h1": [
+        "Blog"
+      ],
+      "description": [
+        "EV charger repair guides from RushX: faults, fixes, costs and care for AC and DC chargers."
+      ],
+      "canonical": [
+        "https://evchargerrepair.in/blog"
+      ],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 2,
+      "raw_text_chars": 517,
+      "internal_links": [
+        "/",
+        "/about",
+        "/blog",
+        "/blog/ather-ev-charger-vs-ola",
+        "/blog/dc-fast-charging-good-or-bad",
+        "/blog/ev-car-charging-station-near-me",
+        "/blog/ev-charger-types-india",
+        "/blog/ev-vehicle-explained",
+        "/faq",
+        "/how-it-works",
+        "/services"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/blog/ev-vehicle-explained",
+      "observed_utc": "2026-11-28T19:30:05.523073+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/blog/ev-vehicle-explained",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 23034,
+      "sha256": "6a4a88ccecc8f45cc84a063486b069a0146722191b5fe2878841dfb8bca9385f",
+      "title": "EV Vehicle Explained: Types, Charging and Home Setup",
+      "h1": [
+        "EV Vehicle Explained: Types, Charging and Home Setup"
+      ],
+      "description": [
+        "What an ev vehicle is, how the types differ, and what a home charger needs. Plus what to do when the wall charger stops working."
+      ],
+      "canonical": [
+        "https://evchargerrepair.in/blog/ev-vehicle-explained"
+      ],
+      "meta_robots": [],
+      "schema_types": [
+        "BlogPosting",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "scripts": 5,
+      "raw_text_chars": 9477,
+      "internal_links": [
+        "/",
+        "/about",
+        "/blog",
+        "/blog/ev-car-charging-station-near-me",
+        "/blog/ev-vehicle-explained",
+        "/compare",
+        "/compare/xuv-700-ev-vs-mahindra-be-6",
+        "/faq",
+        "/how-it-works",
+        "/services"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/blog/ather-ev-charger-vs-ola",
+      "observed_utc": "2026-11-28T19:30:05.658345+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/blog/ather-ev-charger-vs-ola",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 23426,
+      "sha256": "77856ac77a922929d533f2fb8b7bb91b3ef60d6d0dcf3378e00e5d5a43ea892e",
+      "title": "Ather and Ola EV Chargers: Speed, Types and Owner Reviews",
+      "h1": [
+        "Ather and Ola EV Chargers: Speed, Types and Owner Reviews"
+      ],
+      "description": [
+        "Ather and Ola EV chargers compared: home and Grid charging times, what 1,000 owner reviews each say, and what to check if your charger fails."
+      ],
+      "canonical": [
+        "https://evchargerrepair.in/blog/ather-ev-charger-vs-ola"
+      ],
+      "meta_robots": [],
+      "schema_types": [
+        "BlogPosting",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "scripts": 5,
+      "raw_text_chars": 9970,
+      "internal_links": [
+        "/",
+        "/about",
+        "/blog",
+        "/blog/ather-ev-charger-vs-ola",
+        "/blog/ev-car-charging-station-near-me",
+        "/blog/ev-charger-types-india",
+        "/faq",
+        "/how-it-works",
+        "/services"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/blog/ev-charger-types-india",
+      "observed_utc": "2026-11-28T19:30:05.665789+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/blog/ev-charger-types-india",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 35164,
+      "sha256": "0c0d1226c7b4096b164d7c0cebe25e9baba77f8a200bda9d643a94350d0e2d7a",
+      "title": "EV Charger Types in India: What They Are and What Fails",
+      "h1": [
+        "EV Charger Types in India: What They Are and What Fails"
+      ],
+      "description": [
+        "A plain guide to the ev charger types an Indian owner has at home, what tends to go wrong with each, and when asking about repair beats replacing."
+      ],
+      "canonical": [
+        "https://evchargerrepair.in/blog/ev-charger-types-india"
+      ],
+      "meta_robots": [],
+      "schema_types": [
+        "BlogPosting",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "scripts": 5,
+      "raw_text_chars": 17821,
+      "internal_links": [
+        "/",
+        "/about",
+        "/blog",
+        "/blog/dc-fast-charging-good-or-bad",
+        "/blog/ev-car-charging-station-near-me",
+        "/blog/ev-charger-types-india",
+        "/compare",
+        "/faq",
+        "/how-it-works",
+        "/services"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/blog/dc-fast-charging-good-or-bad",
+      "observed_utc": "2026-11-28T19:30:05.756992+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/blog/dc-fast-charging-good-or-bad",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 17789,
+      "sha256": "183fcdc3601514ba6359547fd9c7a3f19f3992f0a0395bfb47a1c7f0f0fb40d8",
+      "title": "DC Fast Charging: Good or Bad for Your EV?",
+      "h1": [
+        "DC Fast Charging: Good or Bad for Your EV?"
+      ],
+      "description": [
+        "DC fast charging explained: how it works, why it slows after 80%, and whether it wears your EV battery, with a simple rule for when to use it."
+      ],
+      "canonical": [
+        "https://evchargerrepair.in/blog/dc-fast-charging-good-or-bad"
+      ],
+      "meta_robots": [],
+      "schema_types": [
+        "BlogPosting",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "scripts": 5,
+      "raw_text_chars": 6004,
+      "internal_links": [
+        "/",
+        "/about",
+        "/blog",
+        "/blog/dc-fast-charging-good-or-bad",
+        "/blog/ev-car-charging-station-near-me",
+        "/compare/xuv-700-ev-vs-mahindra-be-6",
+        "/faq",
+        "/how-it-works",
+        "/services"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/blog/ev-car-charging-station-near-me",
+      "observed_utc": "2026-11-28T19:30:05.869271+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/blog/ev-car-charging-station-near-me",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 35611,
+      "sha256": "2ee62c358c66f7e1a7f365896407922a018ad3fc2758d86b46eb29500b4e8469",
+      "title": "EV Car Charging Station Near Me: Find One That Works",
+      "h1": [
+        "EV Car Charging Station Near Me: Find One That Works"
+      ],
+      "description": [
+        "Searching ev car charging station near me? Find one in India, check it's live before you drive, and see 2026 per-kWh costs, Hyderabad included."
+      ],
+      "canonical": [
+        "https://evchargerrepair.in/blog/ev-car-charging-station-near-me"
+      ],
+      "meta_robots": [],
+      "schema_types": [
+        "BlogPosting",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "scripts": 5,
+      "raw_text_chars": 13974,
+      "internal_links": [
+        "/",
+        "/about",
+        "/blog",
+        "/blog/ev-car-charging-station-near-me",
+        "/compare/xuv-700-ev-vs-mahindra-be-6",
+        "/faq",
+        "/how-it-works",
+        "/services"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/compare/xuv-700-ev-vs-mahindra-be-6",
+      "observed_utc": "2026-11-28T19:30:05.906064+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/compare/xuv-700-ev-vs-mahindra-be-6",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 20422,
+      "sha256": "bc9a7d6167125fcbbcc1d2290eeaeadaa1ba96c03929881b13cbd261da139cbc",
+      "title": "XUV 700 EV (XEV 9S) vs Mahindra BE 6",
+      "h1": [
+        "XUV 700 EV (XEV 9S) vs Mahindra BE 6"
+      ],
+      "description": [
+        "The XUV 700 EV is sold as the XEV 9S. See how it compares with the Mahindra BE 6 on seats, range, charging and price, as of November 2026."
+      ],
+      "canonical": [
+        "https://evchargerrepair.in/compare/xuv-700-ev-vs-mahindra-be-6"
+      ],
+      "meta_robots": [],
+      "schema_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "BlogPosting",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "scripts": 5,
+      "raw_text_chars": 6657,
+      "internal_links": [
+        "/",
+        "/about",
+        "/blog",
+        "/compare",
+        "/compare/xuv-700-ev-vs-mahindra-be-6",
+        "/faq",
+        "/how-it-works",
+        "/services"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/compare",
+      "observed_utc": "2026-11-28T19:30:05.993317+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/compare",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 2970,
+      "sha256": "29ab7e8a97fdc8ee1e8722943ed18ea7b5e1ee9625dd2d791760fb1b481a4ef6",
+      "title": "Compare",
+      "h1": [
+        "Compare"
+      ],
+      "description": [
+        "Every compare page on Evchargerrepair."
+      ],
+      "canonical": [
+        "https://evchargerrepair.in/compare"
+      ],
+      "meta_robots": [],
+      "schema_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "scripts": 3,
+      "raw_text_chars": 207,
+      "internal_links": [
+        "/",
+        "/about",
+        "/blog",
+        "/compare/xuv-700-ev-vs-mahindra-be-6",
+        "/faq",
+        "/how-it-works",
+        "/services"
+      ]
+    },
+    {
+      "url": "https://evchargerrepair.in/robots.txt",
+      "observed_utc": "2026-11-28T19:30:06.224770+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/robots.txt",
+      "content_type": "text/plain",
+      "x_robots_tag": null,
+      "bytes_read": 593,
+      "sha256": "0f39bc4569719dea4951f20f95c163455cc89054d4a86cf1e9693c35459ce2be"
+    },
+    {
+      "url": "https://evchargerrepair.in/llms.txt",
+      "observed_utc": "2026-11-28T19:30:06.246302+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/llms.txt",
+      "content_type": "text/plain; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 3551,
+      "sha256": "b585db7aaaac6606a463af26dacc1f73fa5bb7787130339422002d45244bcc18"
+    },
+    {
+      "url": "https://evchargerrepair.in/seo-baseline-missing-page-20261129",
+      "observed_utc": "2026-11-28T19:30:06.265951+00:00",
+      "status": 404,
+      "final_url": "https://evchargerrepair.in/seo-baseline-missing-page-20261129",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    },
+    {
+      "url": "https://evchargerrepair.in/repairs/new",
+      "observed_utc": "2026-11-28T19:30:06.389673+00:00",
+      "status": 200,
+      "final_url": "https://evchargerrepair.in/repairs/new",
+      "content_type": "text/html",
+      "x_robots_tag": null,
+      "bytes_read": 1140,
+      "sha256": "6f9a9a8f782c6fde8356f080d38bdc5dcbd702ac4a2b1da94738ee0922626ca9",
+      "title": "RushX",
+      "h1": [],
+      "description": [
+        "RushX: a transparent, independent multi-brand EV charger repair process for Delhi NCR, from enquiry and inspection acceptance to customer-approved repair and return."
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "schema_types": [],
+      "scripts": 3,
+      "raw_text_chars": 52,
+      "internal_links": []
+    }
+  ]
+}

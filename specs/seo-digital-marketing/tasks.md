@@ -1,13 +1,13 @@
 # RushX SEO execution task plan
 
-Revision: 1. Status: **DRAFT TASK PLAN — REVIEW REQUIRED; EXECUTION NOT AUTHORIZED**.
+Revision: 1. Status: **OWNER ACCEPTED TASK PLAN FOR INITIAL PUBLIC TRANCHE; LATER EXECUTION GATED**.
 Prepared 2026-11-29 (Asia/Kolkata) from [approved requirements](requirements.md) and the [strategy/design](design.md).
 
 ## Authority and activation
 
-The owner said “ok lets move ahead to the next stage” after the concrete strategy review packet. This is recorded as acceptance of strategy direction for task planning and authorization to prepare this backlog. It is not approval of these tasks, unresolved business/operational defaults, merge, publication, accounts, private collection, code implementation or deployment. Independent strategy review has not been supplied. PR #89 is still open; no merge is performed here.
+The owner said “ok lets move ahead to the next stage” after the concrete strategy review packet. This is recorded as acceptance of strategy direction for task planning and authorization to prepare this backlog. Subsequent owner “ok proceed” accepted this task plan for the initial public-only T001–T004 tranche; see validation.md for provenance. It is not approval of unresolved operational defaults, merge, publication, accounts, private collection, code implementation or deployment. Independent strategy review has not been supplied. PR #89 is still open; no merge is performed here.
 
-Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets; none has started. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. All tasks are PLANNED pending task-plan review; external gates may block their activation without blocking safe independent work.
+Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets; none has started. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T003 now record scoped completion and T004 is blocked on missing owner inputs. Other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
 
 ## Owners, states and evidence rules
 
@@ -19,10 +19,10 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 
 | Task | Deliverable | Hard predecessors | Proposed days | Status |
 |---|---|---|---|---|
-| SEO-T001 | Plan activation and execution checkpoint | — | 1 | PLANNED |
-| SEO-T002 | Public URL, rendering and funnel baseline | SEO-T001 | 1–3 | PLANNED |
-| SEO-T003 | Source access inventory and privacy classification | SEO-T001 | 1–3 | PLANNED |
-| SEO-T004 | Business facts and reviewer confirmation | SEO-T001 | 1–3 | PLANNED |
+| SEO-T001 | Plan activation and execution checkpoint | — | 1 | DONE |
+| SEO-T002 | Public URL, rendering and funnel baseline | SEO-T001 | 1–3 | DONE |
+| SEO-T003 | Source access inventory and privacy classification | SEO-T001 | 1–3 | DONE |
+| SEO-T004 | Business facts and reviewer confirmation | SEO-T001 | 1–3 | BLOCKED |
 | SEO-T005 | Authorized GSC indexing and search baseline | SEO-T003 | 2–5 | PLANNED |
 | SEO-T006 | Mobile and performance baseline | SEO-T002 | 2–5 | PLANNED |
 | SEO-T007 | Keyword, intent and competitor research | SEO-T002, SEO-T004 | 4–7 | PLANNED |
@@ -55,7 +55,7 @@ T022 additionally requires the exact selected predecessor set drawn from T017/T0
 ## Task acceptance records
 
 ### SEO-T001 — Plan activation and execution checkpoint
-- Status: PLANNED. Proposed role(s): Owner: approve plan/scope; Codex: maintain checkpoint.
+- Status: DONE. Proposed role(s): Owner: approve plan/scope; Codex: maintain checkpoint.
 - Requirements: REQ-SEO-015–018.
 - Hard predecessors: None.
 - External gates: Task-plan approval; explicitly scoped execution authorization.
@@ -63,8 +63,10 @@ T022 additionally requires the exact selected predecessor set drawn from T017/T0
 - Acceptance: An independent session identifies active task, scope, dependencies, approvals and next action; no operational task is marked done from plan preparation.
 - Evidence: tasks.md execution checkpoint and validation.md approval record when authorized.
 
+Scoped completion/evidence: [validation.md](validation.md); completion does not establish later operational gates.
+
 ### SEO-T002 — Public URL, rendering and funnel baseline
-- Status: PLANNED. Proposed role(s): Codex analyst; owner validates business assumptions.
+- Status: DONE. Proposed role(s): Codex analyst; owner validates business assumptions.
 - Requirements: REQ-SEO-001/003/007/012.
 - Hard predecessors: SEO-T001.
 - External gates: Scoped read-only baseline authorization; no production submissions.
@@ -72,8 +74,10 @@ T022 additionally requires the exact selected predecessor set drawn from T017/T0
 - Acceptance: Dated inventory/findings identify URL, method, raw/rendered distinction, confidence and reproducible evidence. Private-source coverage is UNKNOWN where inaccessible; no index count inferred from site search.
 - Evidence: baseline-audit.md and technical-findings.md; validation.md evidence index.
 
+Scoped completion/evidence: [validation.md](validation.md); completion does not establish later operational gates.
+
 ### SEO-T003 — Source access inventory and privacy classification
-- Status: PLANNED. Proposed role(s): Owner: authorize access/data rules; Codex: document.
+- Status: DONE. Proposed role(s): Owner: authorize access/data rules; Codex: document.
 - Requirements: REQ-SEO-002/013/016.
 - Hard predecessors: SEO-T001.
 - External gates: D02/D05 before private collection or storage.
@@ -81,14 +85,18 @@ T022 additionally requires the exact selected predecessor set drawn from T017/T0
 - Acceptance: All M01–M18 availability is explicit; M17/M18 disabled. No tracker/configuration, sensitive export, personal URL/query or credential enters Git. Public evidence can proceed while private sources are blocked.
 - Evidence: validation.md source capability/privacy sections; metric definitions when populated.
 
+Scoped completion/evidence: [validation.md](validation.md); completion does not establish later operational gates.
+
 ### SEO-T004 — Business facts and reviewer confirmation
-- Status: PLANNED. Proposed role(s): Owner: facts/reviewer; Codex: safe claims inventory.
+- Status: BLOCKED. Proposed role(s): Owner: facts/reviewer; Codex: safe claims inventory.
 - Requirements: REQ-SEO-006/008/009/018.
 - Hard predecessors: SEO-T001.
 - External gates: D01/D07/D08 facts and permissions; no inferred address.
 - Work: Confirm public shop details/visitation/hours, pickup terms/areas, supported charger distinctions, permitted real evidence and technical reviewer. Preserve owner-confirmed vehicle categories/Delhi NCR/WhatsApp workflow as owner-reported.
 - Acceptance: Each claim is confirmed, qualified or UNKNOWN with provenance; no universal repair guarantee, free pickup, all-brand authorization or GBP eligibility inferred. Missing facts block affected claims only.
 - Evidence: design.md owner-input/decision references and supporting claims research when populated.
+
+Blocker: owner confirmation of public shop/visitation/hours, pickup terms and technical reviewer. Partial evidence is in [validation.md](validation.md); do not infer values.
 
 ### SEO-T005 — Authorized GSC indexing and search baseline
 - Status: PLANNED. Proposed role(s): Owner: access; Codex: approved read-only analysis.
@@ -325,13 +333,13 @@ T023 reports weekly after activation using available data; it need not wait for 
 
 ## Current execution checkpoint
 
-- Completed: requirements scope/persistence in PR #88; strategy proposal and owner business clarification prepared. These do not complete operational tasks.
-- Current task: review this task plan; no SEO-T task activated or performed.
-- Plan approval: PENDING. Implementation/private collection/publication/release authorization: NOT GRANTED.
-- Strategy direction accepted for planning by owner on 2026-11-29; no independent PASS or merge approval inferred.
-- First proposed execution tranche after approval: T001, then public-only T002 and safe T003/T004 inventory. No paid tools or account changes.
-- Remaining inputs: public shop/visitation/hours, pickup terms, GSC/GBP existence/access; reviewers/capacity and D03–D05 before outcome measurement.
-- Next safe action: independent/owner review of the concrete plan and authorization of the first scoped tranche. Keep source/PR head and approval references with the activation record.
+- Activation: owner “ok proceed” after the concrete task plan; scoped Day 1 is 2026-11-29 IST. Evidence/provenance: [validation.md](validation.md).
+- Completed: T001 activation, T002 public sample baseline, T003 availability/privacy inventory. Not a completed full audit, analytics foundation, or implementation.
+- Current blocked task: T004 missing owner shop/visitation/hours, pickup terms and reviewer/evidence confirmation. Owner is blocker owner; next input required. No fabricated defaults.
+- Other tasks: PLANNED, not activated. T005 private GSC requires scoped read-only authorization; T006 public performance not run; T007/T008 depend on T004 facts.
+- Evidence: [public baseline](baseline-audit.md), [findings](technical-findings.md), [source/business/validation record](validation.md). HTTP snapshot is linked from baseline.
+- Plan accepted for the initial public tranche only; independent review/PR merge and all future operational scope approvals remain separate. M17/M18 disabled; no scheduler or automatic calendar commitment.
+- Next safe action: resolve outstanding facts/source availability; review findings, then continue specifically authorized tasks without bypassing their gates. No website/account/publishing/outreach/private-data/release change is authorized by the research checkpoint.
 
 ## Verification of this planning change
 

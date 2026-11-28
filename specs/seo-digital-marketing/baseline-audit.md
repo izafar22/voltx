@@ -1,0 +1,131 @@
+# Public SEO baseline — 29 November 2026
+
+Scope: SEO-T002 authorized public-only tranche. Status: **public URL/rendering/funnel
+baseline completed for the stated sample; broader SEO audit and measurement incomplete**.
+Source/activation: owner said “ok proceed” after proposed task-plan review. No private
+accounts, login, submissions, customer messages or website/configuration changes.
+
+## Provenance and method
+
+- Repository base: `89120ad767e032b231198107b6389d8f31d3970c`; task-plan revision 1
+  reviewed at PR #89 head `aab0f834979de1e63ee85141a40d25ad6c7bf1a0`.
+- Read-only Python stdlib HTTP GET audit: `/tmp/rushx-public-baseline.py`. It fetched
+  the actual public sitemap, then its 15 listed same-host URLs, robots, llms, one
+  deliberately unknown path and signed-out repair entry. Twenty responses total,
+  maximum three concurrent requests, no form mutations or retained cookies/secrets.
+- Raw responses observed 2026-11-28 at 19:30:04–19:30:06 UTC, corresponding to
+  2026-11-29 at 01:00:04–01:00:06 IST. The filename/report date is IST, not a falsely
+  relabelled UTC source date. HTTP collection times, response identities and metadata
+  persist in [sanitized public evidence](public-baseline-2026-11-29.json).
+- Browser UI inspection on 2026-11-29 IST covered seven public React pages, one
+  sampled Studio article, the expanded FAQ service-area answer and signed-out
+  `/repairs/new`. DOM-backed metadata and accessibility snapshots were inspected.
+  No customer/session data collected. No synthetic form submitted.
+- HTTP metadata checks are source parsing, not Googlebot/Google rendering. The
+  normal browser is a representative desktop session, not a mobile/CWV/axe test.
+- No SSH release check was requested/performed. Served component SHAs are unknown;
+  repository base is not asserted to be the production release.
+
+## HTTP inventory
+
+All 15 sitemap destinations returned HTTP 200 and retained their requested URL.
+No duplicates were present in the observed sitemap URL list. This is not Google's
+index count, a complete crawl of all possible addresses or proof of content quality.
+
+| Public destination | Initial HTML | Initial title/canonical/H1 |
+|---|---|---|
+| `/` | React shell, 1,140 bytes | `RushX`; no canonical/H1 |
+| `/services` | Same shell | `RushX`; no canonical/H1 |
+| `/how-it-works` | Same shell | `RushX`; no canonical/H1 |
+| `/about` | Same shell | `RushX`; no canonical/H1 |
+| `/faq` | Same shell | `RushX`; no canonical/H1 |
+| `/privacy-policy` | Same shell | `RushX`; no canonical/H1 |
+| `/data-deletion` | Same shell | `RushX`; no canonical/H1 |
+| `/blog` | Server-rendered | `Blog | RushX`; self canonical, H1 Blog |
+| `/blog/ev-vehicle-explained` | Server-rendered | Distinct title/H1, self canonical |
+| `/blog/ather-ev-charger-vs-ola` | Server-rendered | Distinct title/H1, self canonical |
+| `/blog/ev-charger-types-india` | Server-rendered | Distinct title/H1, self canonical |
+| `/blog/dc-fast-charging-good-or-bad` | Server-rendered | Distinct title/H1, self canonical |
+| `/blog/ev-car-charging-station-near-me` | Server-rendered | Distinct title/H1, self canonical |
+| `/compare/xuv-700-ev-vs-mahindra-be-6` | Server-rendered | Distinct title/H1, self canonical |
+| `/compare` | Server-rendered | Compare title/H1, self canonical |
+
+No meta robots or X-Robots-Tag noindex was observed for these sampled HTML responses.
+Seven public React documents had identical initial-body SHA-256. This is expected
+SPA-shell evidence, not proof Google treats the rendered pages as duplicate content.
+Article JSON-LD included BlogPosting/Organization/BreadcrumbList/FAQPage in source;
+syntax/semantic eligibility/rich-result appearance was not validated in this tranche.
+
+| Discovery/control check | Observation |
+|---|---|
+| `/sitemap.xml` | 200, application/xml, parsed 15 same-origin canonical-shaped URLs |
+| `/robots.txt` | 200; public crawling allowed; login/app/repair/admin/owner/API rules exclude selected paths; sitemap declared |
+| `/llms.txt` | 200; service-area sentence states Delhi/NCR and conditional logistics |
+| `/seo-baseline-missing-page-20261129` | Real HTTP 404 with React HTML shell, not a soft-404 200; rendered unknown-page content not assessed |
+| `/repairs/new` | HTTP 200 app shell; signed-out browser subsequently navigated to `/login` |
+
+## Browser-rendered sample
+
+| Page | Rendered title | Canonical | H1 |
+|---|---|---|---|
+| Home | Transparent EV charger repair in Delhi NCR / RushX branding | `/` | Repair when possible. Replace when necessary. |
+| Services | EV charger repair services / RushX branding | `/services` | Different equipment. A focused assessment. |
+| Process | How EV charger repair works in Delhi NCR / RushX branding | `/how-it-works` | Your repair journey, without the guesswork. |
+| About | About our repair-first mission / RushX branding | `/about` | A repair-first way of thinking. |
+| FAQ | Repair questions, answered / RushX branding | `/faq` | Clarity before you begin. |
+| Privacy | Privacy Policy / RushX branding | `/privacy-policy` | Privacy Policy |
+| Deletion | Data-deletion Instructions / RushX branding | `/data-deletion` | Data-deletion Instructions |
+| Charger-types article | EV Charger Types in India: What They Are and What Fails | Matching article path | Matching article title |
+
+Canonicals resolved to HTTPS evchargerrepair.in. Each sample exposed one H1; the
+metadata helper reported no robots noindex. All inspected images had an alt attribute;
+that does not establish meaningful alt quality, image provenance or full accessibility.
+Browser metadata was read after normal rendering. It does not establish Google's
+chosen canonical, render success or indexing latency.
+
+## Public funnel, service and trust observations
+
+- Home Book a Repair and four service assessment links point to existing
+  `/repairs/new`. In this signed-out session it led to `/login` with phone OTP and
+  Google sign-in choices. No phone, credentials or OTP entered, provider invoked,
+  signup completed or enquiry created. Authenticated form/resume/conversion behavior
+  is NOT TESTED; no conclusion that sign-in causes abandonment.
+- Existing services are framed as PCB/control-board, AC, DC and supporting power
+  electronics assessments with feasibility/compatibility limits. The sampled public
+  service taxonomy does not explicitly foreground e-rickshaw/scooter/car/truck
+  categories recently confirmed by the owner; this is a content opportunity, not
+  proof those services are unavailable.
+- Current service footer says doorstep collection is not promised. Owner confirms
+  pickup exists; exact availability/charges/handling remain unresolved. A qualified
+  pickup explanation could reconcile this, but unconditional doorstep promises
+  are not justified.
+- Process page shows the five-step journey and eight-stage illustrative lifecycle,
+  optional WhatsApp milestones and dashboard tracking. This is presentation evidence,
+  not independent confirmation that production messages deliver at every stage.
+- About page explains multi-brand independence and quotation-based terms. Genuine
+  shop address/hours/visitation, named technical reviewer and permitted real case
+  evidence were not established by this sample. Owner-reported shop existence remains
+  distinct from validated public details; do not create a fictional address/profile.
+- Expanded FAQ service availability states Delhi/NCR, consistent with llms and current
+  owner acquisition scope. The sampled article introduction mentions Delhi NCR or
+  Mumbai, requiring claims review; actual Mumbai operations were not verified.
+- The charger-types article links to home and related reading. Its inspected main
+  body contained no `/services` or `/repairs/new` link, although shared navigation
+  links services. This supports a contextual-enquiry-link hypothesis, not measured
+  conversion loss or a recommendation to add excessive CTAs.
+
+## Findings, limitations and next evidence
+
+Detailed severity, confidence and proposed checks are in
+[technical-findings.md](technical-findings.md). No fix is implemented.
+
+Priorities: reconcile the broader location claim and qualified pickup/category
+information, verify Google's rendering/canonical with authorized GSC, then evaluate
+content-to-enquiry links and business evidence. Do not assume SSR migration is needed.
+
+Out of scope/not run: GSC/account inspection, actual Google index/keyword baseline,
+GBP eligibility/account review, authenticated repair submission, provider deliveries,
+customer/finance data, field CWV/lab performance, full mobile/accessibility testing,
+complete backlink/competitor research, site-wide content safety or schema audit,
+host redirect/security audit and production release identity. Private-source
+availability and business gaps are recorded in [validation.md](validation.md).

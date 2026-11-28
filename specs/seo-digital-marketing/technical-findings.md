@@ -1,0 +1,27 @@
+# SEO findings register — initial public baseline
+
+Observed 2026-11-29 IST. Evidence: [baseline](baseline-audit.md) and
+[HTTP snapshot](public-baseline-2026-11-29.json). All findings OPEN for scoped review;
+no code/content/account change is authorized by the finding itself. Priority denotes
+recommended investigation order, not a verified ranking penalty or SEO emergency.
+
+| ID | Finding / affected sample | Classification / confidence | Proposed priority | Next check and acceptance |
+|---|---|---|---|---|
+| SEO-F001 | Seven public React URLs share raw JS shell, generic initial title and no raw canonical/H1; normal browser supplies unique metadata/content | Verified implementation characteristic; HIGH. Google-specific consequence UNKNOWN | P1 investigation | Authorized T005 Google render/index/canonical evidence first. If missing, compare minimal compatible fixes; accept only when representative rendered/indexed evidence and regressions pass. No automatic framework migration |
+| SEO-F002 | Charger-types article names Delhi NCR or Mumbai; expanded FAQ, llms and current owner acquisition scope specify Delhi/NCR | Verified cross-page wording difference; HIGH. Actual Mumbai availability UNKNOWN | P1 claims review | Owner resolves any broader service claim; approved geography wording consistent across reviewed affected pages/metadata. Recheck live only after separately authorized publish |
+| SEO-F003 | Owner confirms pickup and broad vehicle categories; sampled commercial taxonomy focuses on equipment categories and footer avoids doorstep promises | Verified owner/source gap; HIGH. Detailed terms UNKNOWN | P1 commercial brief | Confirm pickup limits/charges and equipment distinctions; review qualified copy explicitly naming owner categories without guaranteed success/ratings/brand claims |
+| SEO-F004 | Sampled article main body links home/related content but no direct services/repair-entry link | Verified sampled link pattern; HIGH. Commercial impact UNKNOWN | P2 mapping/UX review | Validate repair intent, propose useful contextual service/enquiry link, review user journey and metadata; measure permitted outcomes later rather than infer uplift |
+| SEO-F005 | Physical shop is owner-reported; public address/hours/visits, technical reviewer and authentic permitted case evidence unconfirmed | Evidence gap, not proof absence; HIGH confidence in missing verification | P1 owner input before local claims | Confirm public facts and permissions; verify eligibility/ownership before GBP design/actions. No address or review fabrication |
+| SEO-F006 | Signed-out repair entry reaches sign-in; authenticated enquiry flow not exercised | Verified boundary; HIGH. Abandonment/persistence UNKNOWN | P2 funnel research | Approved synthetic test environment and relevant scope needed to assess resumption/validation; no production enquiries or message sends |
+| SEO-F007 | Sitemap contains broad EV/charging-location/comparison content alongside repair-adjacent guides | Verified content scope; HIGH. Traffic/lead contribution UNKNOWN | P2 content-intent research | Match query/page evidence and actual service relevance; propose update/retain/consolidation only with evidence; no immediate deletion/noindex |
+
+Positive controls: all 15 sitemap destinations returned 200; no duplicate sitemap
+locations; sampled unknown URL returned 404; robots is available and points to sitemap;
+all eight rendered sample pages have H1/canonical; Studio sample has HTML content.
+None proves complete index coverage, policy compliance, rich-result eligibility,
+performance or ranking. No P0 critical failure established by this sample.
+
+Implementation routing: T002 evidence informs T005/T006 and later T010/T011 before
+selected T017/T018 changes. F002/F003/F005 involve business/editorial review, not
+merely technical tickets. Existing route/SEO tests must be extended only where
+approved changes need it. Do not alter protected auth/repair/payment behavior for SEO.
