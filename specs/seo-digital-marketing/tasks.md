@@ -13,7 +13,7 @@ Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are p
 
 Roles below are proposed; no unnamed operator/reviewer is assumed available. Owner confirms capacity and any delegated authority before activation. Use existing statuses PLANNED / IN_PROGRESS / BLOCKED / DONE / PARKED. Record blocked reason, responsible role, missing input, next action and last check date; do not claim DONE from a draft artifact. Preserve RA/RC/DA/IC/VP/DV/BM distinctions from requirements. Evidence targets are future populated files/sections, not files created now. No second tracker or state engine.
 
-D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi NCR/workflow facts in design section 2. Public address/hours/visits/pickup terms, GSC/GBP access, qualification/attribution and other detailed decisions remain unknown. M17/M18 remain optional and disabled. Relative days are planning windows, not calendar commitments or automatic future work. Day 1 starts only after plan/scope activation, not this document commit.
+D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi NCR/workflow facts in design section 2. The owner has supplied public address/visits, shop-hour window, 24/7 website availability, technical-reviewer nomination and GSC/GBP access (design section 2). Pickup terms, operating weekdays/closures, exact property/profile and agent access, qualification/attribution and other detailed decisions remain unresolved. M17/M18 remain optional and disabled. Relative days are planning windows, not calendar commitments or automatic future work. Day 1 starts only after plan/scope activation, not this document commit.
 
 ## Sequence and hard dependencies
 
@@ -96,7 +96,7 @@ Scoped completion/evidence: [validation.md](validation.md); completion does not 
 - Acceptance: Each claim is confirmed, qualified or UNKNOWN with provenance; no universal repair guarantee, free pickup, all-brand authorization or GBP eligibility inferred. Missing facts block affected claims only.
 - Evidence: design.md owner-input/decision references and supporting claims research when populated.
 
-Blocker: owner confirmation of public shop/visitation/hours, pickup terms and technical reviewer. Partial evidence is in [validation.md](validation.md); do not infer values.
+Blocker after 2026-11-29 owner update: pickup coverage/charges/handling, operating days/closures and specific technical evidence/claim review. Address/visits/hour window/reviewer nomination are supplied, not still missing. Updated evidence is in [validation.md](validation.md); no inferred defaults.
 
 ### SEO-T005 — Authorized GSC indexing and search baseline
 - Status: PLANNED. Proposed role(s): Owner: access; Codex: approved read-only analysis.
@@ -335,7 +335,7 @@ T023 reports weekly after activation using available data; it need not wait for 
 
 - Activation: owner “ok proceed” after the concrete task plan; scoped Day 1 is 2026-11-29 IST. Evidence/provenance: [validation.md](validation.md).
 - Completed: T001 activation, T002 public sample baseline, T003 availability/privacy inventory. Not a completed full audit, analytics foundation, or implementation.
-- Current blocked task: T004 missing owner shop/visitation/hours, pickup terms and reviewer/evidence confirmation. Owner is blocker owner; next input required. No fabricated defaults.
+- Current blocked task: T004 remaining pickup coverage/charges/handling, operating days/closures and technical evidence review. Owner supplied address/visits/shop-hour window/website availability/reviewer nomination; do not re-request those as missing. No fabricated defaults.
 - Other tasks: PLANNED, not activated. T005 private GSC requires scoped read-only authorization; T006 public performance not run; T007/T008 depend on T004 facts.
 - Evidence: [public baseline](baseline-audit.md), [findings](technical-findings.md), [source/business/validation record](validation.md). HTTP snapshot is linked from baseline.
 - Plan accepted for the initial public tranche only; independent review/PR merge and all future operational scope approvals remain separate. M17/M18 disabled; no scheduler or automatic calendar commitment.

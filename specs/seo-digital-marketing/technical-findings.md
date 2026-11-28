@@ -25,3 +25,13 @@ Implementation routing: T002 evidence informs T005/T006 and later T010/T011 befo
 selected T017/T018 changes. F002/F003/F005 involve business/editorial review, not
 merely technical tickets. Existing route/SEO tests must be extended only where
 approved changes need it. Do not alter protected auth/repair/payment behavior for SEO.
+
+
+Owner follow-up, 2026-11-29: F005 now has owner-confirmed public address, shop-hour
+window and customer visitation plus owner technical-reviewer nomination. F003 pickup
+existence was already confirmed, but coverage/charges/handling remain pending.
+Canonical facts/provenance are in [design section 2](design.md#2-evidence-and-uncertainty).
+These resolve missing owner inputs only: prior public-page observations remain
+historical evidence, public copy has not changed, and independent shop/profile/
+claim verification is not complete. GSC/GBP owner access is now confirmed as
+owner-reported, not actual agent access or measured source data.

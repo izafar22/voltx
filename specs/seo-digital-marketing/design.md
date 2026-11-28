@@ -28,7 +28,7 @@ No new private account or live production release check is claimed here.
 
 Current phase: strategy draft. Next action: review this proposal and confirm D01,
 D02, D03, D07 and D08 inputs at their required stages. The owner facts in
-section 2 partially answer D01/D08; remaining D01–D10 decisions stay deferred per
+section 2 partially answer D01/D02/D07/D08; remaining D01–D10 decisions stay deferred per
 requirements. Recommendations here do not resolve them. M17/M18 remain optional,
 disabled and separately gated. No persistent scheduler or unattended work is enabled.
 
@@ -83,6 +83,38 @@ physical-shop input, not a completed eligibility/ownership decision. D07 evidenc
 D02 GSC/GBP access and other deferred decisions remain unresolved unless separately
 confirmed. Approved requirements remain unchanged; future tasks must cite these facts
 and distinguish remaining questions.
+
+### Owner clarification — 2026-11-29: shop, hours, reviewer and source access
+
+Source: direct owner reply in this chat, following the initial public baseline.
+These are owner-confirmed public business inputs, not independently verified GBP,
+postal, qualification, platform-access or workshop observations. Earlier UNKNOWN
+statements describe the earlier evidence boundary and are superseded only as below.
+
+| Field | Owner-confirmed fact | Remaining limit |
+|---|---|---|
+| Business name | Owner supplied “Rush x”; repository branding is RushX | Confirm exact real-world/GBP display spelling before any listing edit; no keyword-stuffed rename |
+| Public shop address | C-29/184, behind Zakir Nagar Post Office, Jamia Nagar, New Delhi 110025 | Owner-reported business address; no coordinates, map pin, signage or postal/GBP verification performed |
+| Shop visiting hours | 08:00–22:00, Asia/Kolkata | Days of operation, weekly closures and holiday exceptions not specified; do not silently assert seven-day opening |
+| Website hours | Website available 24/7 | Describe online enquiry availability, not 24/7 staffed repair/pickup/support, emergency response or a measured uptime SLA |
+| Customer visits | Customers can visit the physical shop | Appointment requirements and any intake restrictions remain unspecified |
+| Technical content reviewer | Owner will verify technical content | Nomination is confirmed; specific articles/claims still require actual review. No credential/certification/expertise claim invented |
+| GSC and GBP | Owner confirms access to both, associated with the already-public business contact rushx779@gmail.com | Property/profile identifiers, role/verification status and agent read access not established; no account opened, credential collected or permission/configuration changed |
+
+This partially resolves D01/D02/D07/D08 inputs: address/visits, hours window,
+reviewer nomination and owner platform access. It does not resolve pickup coverage,
+charges/handling, weekday/holiday hours, GBP eligibility/profile accuracy or D03–D05
+lead/attribution/privacy decisions. T004 remains blocked only on its unresolved
+scope, rather than repeatedly requesting facts already provided. Specific read-only
+GSC inspection still needs an authorized access path and scope; no password/token
+should be sent in chat or committed. M17/M18 remain disabled.
+
+Proposed local copy direction (not published): “Visit our Jamia Nagar shop, or
+request pickup subject to confirmed arrangements. Shop hours: 8 am–10 pm on
+confirmed operating days. Online enquiries: 24/7.” Days/pickup terms must be finalized
+before a definitive opening-hours/pickup claim is implemented. Link any future real
+business identity/structured data to this fact record, without duplicating it into
+multiple trackers or confusing source confirmation with platform validation.
 
 ## 3. Strategic approach: clear relevance, verifiable service, usable journey
 

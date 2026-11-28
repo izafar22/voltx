@@ -18,7 +18,7 @@ and documentation; owner remains decision source. No background schedule is enab
 | SEO-T001 | DONE | Activation, scope, roles, blockers and recovery checkpoint recorded here/tasks.md. No implementation or future task activation inferred |
 | SEO-T002 | DONE for scoped public sample | 20 HTTP observations, 15 sitemap URLs, seven rendered React pages, one rendered Studio article, FAQ answer and signed-out repair-entry boundary. Findings/limitations recorded; not full SEO/Google/CWV/lead audit |
 | SEO-T003 | DONE for availability/privacy inventory | M01–M18 source availability and safe handling below; no private system inspected. Inventory completion does not mean tracking/source access is operational |
-| SEO-T004 | BLOCKED after partial reconciliation | Owner-confirmed categories/shop/pickup/Delhi NCR/WhatsApp preserved. Await public shop address/hours/visitation, pickup terms/areas and technical reviewer/evidence. Owner is blocker owner; do not invent values |
+| SEO-T004 | BLOCKED after updated partial reconciliation | Owner has now supplied public address/visits, 08:00–22:00 shop-hour window, 24/7 website availability and reviewer nomination. Remaining: pickup terms/areas/handling, operating days/closures and specific technical evidence/claim review; see dated follow-up below |
 
 Current next action: obtain unresolved business/source inputs; review findings and
 continue only within authorized task scopes. T005 needs explicit GSC read-only access;
@@ -51,20 +51,22 @@ those test suites passed. No production records or settings were changed.
 
 ## 3. Source availability and privacy inventory — SEO-T003
 
-Account existence/ownership/access is **UNKNOWN**, not confirmed absent. No private
+At baseline collection, account existence/ownership/access was **UNKNOWN**. On
+2026-11-29 the owner confirmed GSC and GBP access (see follow-up); agent access,
+property/profile identity and measured data remain unverified. No private
 GSC/analytics/GBP/CRM/finance system was opened, queried or configured. Previously
 removed runtime tracking is source context, not proof that no analytics exists.
 
 | Metric contracts | Candidate source / this run's availability | Required next input |
 |---|---|---|
-| M01–M04 | GSC Search Results; NOT AVAILABLE to this run | Owner confirms property/access and authorizes scoped safe aggregate collection; keep PT/source windows |
+| M01–M04 | GSC Search Results; NOT AVAILABLE to this run | Owner confirms access; still need exact property, scoped agent authorization/access path and safe collection; keep PT/source windows |
 | M05 | GSC indexing/URL Inspection; NOT AVAILABLE. Public sitemap inventory available but not Google index state | Authorized read-only property evidence |
 | M06 | Controlled keyword observation protocol not activated; earlier Patna-IP search is historical only | Approved cohort/configuration and comparable Delhi/NCR samples |
 | M07 | NOT AVAILABLE; no approved fixed cohort/ranks | Approved M06 series and cohort denominator |
 | M08–M09 | Organic analytics source/account UNKNOWN; NOT AVAILABLE | D02/D04/D05 approved source/privacy/channel/timezone definitions |
 | M10 | Public CrUX/PSI field source is a candidate; no field measurement collected | T006 public scope and provider coverage; do not substitute HTTP timings |
 | M11 | Controlled mobile lab sample NOT RUN | T006 reproducible settings and repetitions |
-| M12 | GBP profile existence/ownership/eligibility UNKNOWN; NOT AVAILABLE | Owner profile/facility facts and authorized read-only access; no presumed setup |
+| M12 | Owner reports existing GBP access; role/profile verification/eligibility unverified, metrics NOT AVAILABLE | Identify exact profile and authorize scoped read-only access; owner shop facts supplied but not platform-verified |
 | M13 | Backlink index NOT COLLECTED; provider access UNKNOWN | T016 research scope/tool choice; existing/free options first |
 | M14 | Aggregate real repair enquiries NOT ACCESSED | D03 exclusions/dedup and specifically authorized safe aggregate report |
 | M15 | Qualified-lead source/definition/maturity UNKNOWN | D03 owner qualification/reviewer policy; authorized safe aggregates |
@@ -89,11 +91,18 @@ WhatsApp lifecycle updates. Normal public inspection supports the existence of
 process presentation/opt-in explanations, not independently verified repair skill,
 workshop identity or real message delivery. No visit or live message test conducted.
 
-Still unresolved: public street address/hours, customer visitation, pickup coverage/
-charges/handling, technical reviewer/capability evidence, permitted genuine case
-material, GSC/GBP existence/access. D01/D07/D08 affected decisions remain open;
-D03–D05 attribution/qualification/privacy and other unresolved decisions retain gates.
-Do not label T004 DONE or activate its dependent research as though these are resolved.
+Follow-up owner clarification on 2026-11-29 supplies address/customer visitation,
+shop-hour window, 24/7 website availability, owner technical-reviewer nomination and
+GSC/GBP access. Canonical details are in design section 2; no account was opened.
+No professional credentials or independent premises verification is inferred.
+
+Still unresolved: pickup coverage/charges/handling; operating weekdays/closures and
+holiday hours; appointment/intake restrictions; actual technical claim/case evidence;
+exact GSC property/GBP profile identity, role/eligibility and authorized agent access.
+D01/D02/D07/D08 are partially resolved only for supplied facts. D03–D05 and other
+unresolved decisions retain gates. Do not label T004 DONE merely from nomination;
+its remaining acceptance needs confirmation. Do not repeat the already-answered
+address/visit/reviewer/account-existence questions as though unanswered.
 
 ## 5. Documentation verification and PR boundaries
 
@@ -109,3 +118,22 @@ All changes in this tranche are populated SEO evidence/checkpoint documents and
 canonical context references. No second harness, credential store, scheduler or
 operational tracking platform. Existing workflow can deploy staging after an approved
 integration merge; no merge/deployment workflow is dispatched by this task.
+
+
+## 6. Owner-input update — 2026-11-29
+
+Recorded from direct chat reply, not external research: public shop/visit/hour inputs,
+technical-reviewer nomination and owner GSC/GBP access. Exact business facts are
+canonical in [design section 2](design.md#2-evidence-and-uncertainty), with no duplicate
+account store. Public business email was already present in repository/public policy
+copy; no credentials or customer information supplied/stored. Existing D02 account-
+availability inventory updated, but M01–M05/M12 remain NOT AVAILABLE for measurement
+until an authorized read-only access path/identifiers are established. No login,
+URL inspection, profile edit, account permission or private query performed.
+
+Store hours versus website availability are separate. No operating weekdays or
+24/7 staffing/pickup/repair SLA inferred. Technical reviewer nomination is not
+validation of every article. No content, website, maps listing or structured data
+was published by recording these facts. Checks cover input consistency, links,
+unchanged measured HTTP evidence/requirements, unrelated progress and local edits;
+new-head CI is reported separately in PR #89.
