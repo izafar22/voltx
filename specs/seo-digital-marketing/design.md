@@ -1,0 +1,330 @@
+# SEO-000.04 — RushX organic acquisition strategy and design
+
+Revision: 1. Status: **DRAFT — OWNER AND INDEPENDENT REVIEW REQUIRED**.
+Prepared 2026-11-28 (Asia/Kolkata). Requirements scope is approved in
+[requirements.md](requirements.md); this strategy and its operating defaults are not.
+
+## 1. Authority, objective and present checkpoint
+
+The owner requested strategies so searchers needing EV charger repair can discover
+RushX as a credible service. This authorizes preparation of this design proposal,
+not implementation, publication, account configuration, outreach, data collection
+from private systems, merge or deployment. No executable task tickets are created:
+existing workflow requires design review before task-plan review/implementation.
+
+Primary objective: qualified organic repair enquiries from the serviceable Delhi
+NCR market. Commercial query visibility supports that outcome; broad traffic alone
+is insufficient. Rank improvement and customer trust require evidence, not a badge
+or a promise of Google recommendation. No guaranteed rankings, leads or timeframe.
+Treat repair as a service; do not manufacture Product offers, stock or review data
+just to seek product search features.
+
+Branch base: `89120ad767e032b231198107b6389d8f31d3970c`, fetched origin/repair-mvp.
+Requirements [PR #88](https://github.com/izafar22/voltx/pull/88) merged at that SHA.
+Existing instructions, requirements and relevant metadata/CMS/test code inspected.
+No new private account or live production release check is claimed here.
+
+Current phase: strategy draft. Next action: review this proposal and confirm D01,
+D02, D03, D07 and D08 inputs at their required stages. D01–D10 remain deferred per
+requirements; recommendations here do not resolve them. M17/M18 remain optional,
+disabled and separately gated. No persistent scheduler or unattended work is enabled.
+
+## 2. Evidence and uncertainty
+
+### Revision-specific verified source
+
+- Public React routes set title, description and canonical after JavaScript runs:
+  `frontend/src/pages/public/PublicPage.jsx`.
+- Studio serves HTML and sitemap/llms through `backend/services/studio_cms.py`.
+  Its static public list includes privacy/data-deletion pages. Existing route and
+  discovery tests are `backend/tests/test_studio_cms.py` and `test_seo_files.py`.
+- No SEO tasks.md, completed baseline or approved target-keyword dataset exists at
+  this base. This draft must not be mistaken for completed research or a task plan.
+
+### Historical read-only observations from the preceding session, 2026-11-28
+
+- Direct HTTP checks of homepage, services, robots, sitemap and blog returned 200.
+  Initial homepage/services HTML was a JS shell with title RushX and no canonical;
+  browser-rendered homepage had a descriptive Delhi NCR title, H1 and canonical.
+- Google browser `site:evchargerrepair.in` showed homepage/services/FAQ/about/blog
+  and other pages. This establishes observed search visibility, not a complete
+  index count or search traffic baseline.
+- A sample Google search for EV charger repair Delhi NCR did not show RushX on the
+  first results page. Browser IP location was Patna. This is not a reproducible
+  Delhi-local rank, proof of absence for all users or an approved M06 baseline.
+- The sitemap exposed repair-adjacent guides as well as broader charging-location
+  and vehicle-comparison content. Their commercial conversion contribution is unknown.
+
+These observations are not a full SEO audit. They motivate checks; they do not
+justify declaring a rendering/indexing failure or deleting existing content.
+Actual GSC performance/index status, source access, GBP eligibility, search demand,
+competitor strength, business facilities, customer evidence and lead baselines
+remain UNKNOWN. No volume, rank, competition or revenue values are invented.
+
+## 3. Strategic approach: clear relevance, verifiable service, usable journey
+
+### A. Make the commercial service explicit
+
+Start by improving the purpose and completeness of existing home/services content,
+subject to business confirmation, rather than generating many new pages. The core
+message proposed for review is: independent EV charger assessment and repair
+coordination in Delhi NCR, subject to equipment compatibility and inspection.
+
+Each commercial destination should answer:
+
+1. Which equipment can actually be assessed, and what is excluded?
+2. What symptoms justify an enquiry, without unsafe DIY fault diagnosis?
+3. What information/photos can a customer safely supply without opening/energizing
+   equipment? Reuse the actual booking contract, not a second enquiry system.
+4. How are inspection acceptance, estimate approval, repair/testing and return handled?
+5. What fees, timelines and warranty terms are genuinely known? Otherwise say they
+   are confirmed for the quotation; never invent fixed pricing or turnaround.
+6. Where is the service available and how is hand-off arranged? No doorstep,
+   premises or nationwide promises without evidence.
+7. What clear next step can the customer take, with expectations set before sign-in?
+
+Use accurate descriptive headings and metadata, readable internal links and an
+accessible repair CTA. Preserve existing brand, consent, auth and repair flows.
+No redesign or copy change is executed by this document.
+
+### B. Build evidence customers can verify
+
+Create a claims inventory before trust copy: business identity/contact, actual
+service model, technical reviewer, capabilities, testing limits and policies.
+Ask the owner for real authorized case material; do not publish identifying data.
+A useful case record contains equipment type, reported symptom, assessed finding,
+authorized work, test scope, result/limitations and review date, with permission.
+Include unsuccessful/not-repairable outcomes when appropriate instead of implying
+universal success. No case study is promised if evidence/consent is unavailable.
+
+Show genuine author/technical-review information for relevant advice; qualifications
+must be evidenced. Illustrative AI images remain clearly labelled and must not
+substitute for actual facilities, staff, diagnostics or repair outcomes.
+Keep privacy, contact and process information accessible and mutually consistent.
+E-E-A-T is a quality lens, not a measurable trust score or ranking guarantee.
+
+### C. Match repair intent before expanding topics
+
+Research the approved candidate searches and variants; distinguish wallbox/EVSE,
+portable chargers, DC equipment and onboard chargers if the actual service scope
+supports them. Do not imply that RushX repairs all categories or every brand.
+Separate repair demand from installation, charging-location, vehicle shopping,
+rental, e-rickshaw and unrelated battery intents where not served.
+
+Prioritize clusters by demonstrated commercial relevance, actual capability,
+search-result intent, existing-page fit, evidence availability and effort/risk.
+Use GSC first when authorized, then documented manual Delhi/NCR samples and free
+sources; use paid volume/rank tools only if a reviewed gap justifies cost.
+Record estimates as estimates and unavailable values as UNKNOWN.
+
+Provisional mapping hypotheses, NOT target assignments:
+
+| Candidate cluster | Destination hypothesis | Validation before approval |
+|---|---|---|
+| EV charger repair / Delhi NCR | Existing home or services page, one preferred canonical chosen after intent review | Business scope, current query/page evidence, avoid competition between home/services |
+| AC/home/portable charger repair | Existing services section initially; dedicated page only if distinct useful detail exists | Actual equipment capability and distinct customer need |
+| DC fast charger repair | Existing DC section initially; possible specialist page | Confirm technical capability, logistics and meaningful differentiating evidence |
+| PCB/control-board repair | Existing PCB section initially | Avoid overstating all-board compatibility or repair success |
+| Charger not working / repair versus replacement | Technically reviewed Studio guide linked to relevant commercial destination | Safe scope, genuine troubleshooting questions and editorial evidence |
+| Delhi/Noida/Gurugram repair variants | Existing service-area explanation first | Confirm actual coverage; no near-duplicate city doorway pages |
+
+Use the canonical keyword register and mapping rules in requirements section 5;
+this table is a design hypothesis, not a duplicate research dataset. Assign IDs,
+primary/secondary status, fixed locale/device/result type, objectives and landing
+pages only through that register after research/owner review. No exact rank is set.
+
+### D. Strengthen local relevance honestly
+
+First verify GBP ownership and eligibility. A courier-only or remote model must
+not be assumed eligible for a storefront/service-area profile. Use actual Google
+eligibility rules and business facts; no virtual office, fabricated address or
+keyword-stuffed business name. If ineligible, document that limitation and focus
+on organic pages and legitimate business references.
+
+For an eligible approved profile, propose accurate categories/services/hours,
+contact consistency, real permitted photos and useful customer information.
+Any profile action requires separate authorization. Propose a neutral genuine
+review invitation process for real customers only, with no incentives, filtering
+for positive sentiment, fabricated accounts or publication of customer details.
+No messages or review requests are sent by this task.
+
+Audit a small set of relevant genuine directory/partner references and resolve
+inconsistent facts only after approval. Avoid mass submissions. Local distance
+cannot be engineered away; distinguish local-pack visibility from organic web rank.
+
+### E. Prove technical accessibility before rebuilding architecture
+
+Test representative home/services/FAQ/Studio pages in raw HTML, normal browser
+render and authorized Google URL Inspection. Verify index-selected canonical,
+loaded resources, navigation/direct refresh, genuine 404s, redirects and indexing
+intent. Do not infer failure solely from client rendering: Google already showed
+some React pages in the earlier sample.
+
+Decision rule: if evidence shows missing/delayed critical content or metadata,
+compare a minimal compatible server-render/prerender solution with current rendering
+and its operational cost. Reuse existing FastAPI/Studio where appropriate without
+colliding with React routes. No framework migration or bot-specific cloaking.
+Any routing/Nginx/deployment design must read the existing operational runbooks
+and gain its separate approvals before action; this draft changes none of them.
+
+Preserve current robots/sitemap/update mechanisms and extend their tests, rather
+than add a second generator. Sitemaps list eligible canonical URLs; submission is
+not proof of indexing. Prevent private/auth pages from leaking into discovery.
+
+Propose structured data only when visible facts and eligibility support it:
+Organization/appropriate LocalBusiness and breadcrumb/article types as applicable.
+No invented address, ratings, reviews or Product schema for a generic repair offer.
+Validation does not guarantee rich results. Avoid assuming FAQ rich-result eligibility.
+
+Measure mobile field CWV where available and controlled lab performance separately.
+Prioritize verified mobile usability, broken journeys, blocked content and slow
+critical assets. Do not chase a lab score at the expense of enquiry usability.
+
+### F. Develop a focused editorial program
+
+Proposed first editorial briefs after research, not approved titles or publications:
+
+- EV charger not charging: safe information to collect before requesting assessment.
+- Repair or replace a home EV charger: what inspection can and cannot establish.
+- AC charger faults and the enquiry/inspection process, where capability is confirmed.
+- DC charger failure assessment for site operators, only with confirmed expertise.
+
+Reuse/update existing relevant articles where useful. Each brief specifies intent,
+service fit, evidence, qualified reviewer, customer question, canonical destination,
+internal links and next action. No required word count or publishing quota.
+Broad charging-station/vehicle comparison material should be assessed for value and
+actual conversion evidence before deciding retain/update/consolidate; no deletion,
+redirect or noindex based only on this snapshot.
+
+### G. Earn independent references and improve conversion
+
+After evidence-backed service pages exist, research genuine installer/operator,
+equipment/electronics ecosystem and local business relationships where a useful
+reference makes sense. No paid ranking links, spam, mass outreach or unapproved
+messages. Off-page work may remain research-only during month one.
+
+Use the current repair form and optional WhatsApp route. Improve clarity of what
+happens after enquiry and how technical acceptance works. Clicks/calls/messages
+are intent proxies, not submitted or qualified leads. No second lead database,
+privacy-invasive tracking or misleading urgency. Evaluate friction with synthetic
+checks and permitted aggregates before proposing experiments.
+
+## 4. Measurement and decision rules
+
+Use the metric contracts M01–M16 as written; do not redefine them here. Qualified
+organic repair enquiries/leads are primary once definitions and attribution are
+approved/feasible. Until then report source availability and safe indicators,
+never label all enquiries organic. M17/M18 remain disabled.
+
+Per-primary-keyword baseline/current/best/target and top 3/10/20 counts use the
+versioned fixed register; Delhi/NCR geography, device, language and organic/pack
+must be explicit. The prior Patna browser sample is excluded from fixed-cohort rank
+claims. No conversion, growth percentage or ranking target is set without baseline.
+
+Weekly report: source dates/coverage, primary query movement, landing/index/mobile
+findings, authorized shipped changes, enquiries/qualification where permitted,
+blockers and recommended next action. Monthly report: comparable 28-day/month
+trends, mature lead outcomes, confounders, content/local progress and next decisions.
+Provider gaps are NOT AVAILABLE, not zero. Retain PT GSC boundaries and disclose
+cross-source timing. Day 30 is evidence review, not a promised rank deadline.
+
+Sustainable monitoring design: begin with a named manual owner and existing/free
+exports; assess bounded retries, stale-source/missing-period checks, idempotent
+report identities, schema versions, correction history and secure provenance before
+any automation proposal. Future design must also cost maintenance and define manual
+fallback. No operational schedule, new pipeline or dashboard is installed here.
+
+Decision ladder: verified broken indexing/journey → fix proposal first; indexed but
+low relevant impressions → reassess intent/page value/competition; impressions with
+low CTR → review query match and truthful snippet; clicks without qualified leads →
+review intent, coverage and funnel under approved metrics. Low data means collect
+more evidence; do not rotate strategy every few days or claim causation.
+
+## 5. Proposed 30-day sequence and review gates
+
+Relative days begin only after owner approves the relevant scope/capacity; dates
+are not a calendar booking or promise that deferred access will arrive. This is a
+phase proposal. After design review, tasks.md will define stable executable IDs,
+hard prerequisites, owners, statuses, acceptance and evidence. No implementation
+may skip those task approvals or the separate release gates.
+
+| Days | Phase / deliverable | Dependencies and exit evidence | Blocked-path fallback |
+|---|---|---|---|
+| 1–3 | Public baseline and business/source inventory | Scoped authorized read-only audit, verified claims/coverage inputs, actual source availability, dated URL/funnel inventory; D01/D02/D05 as needed | Complete public/source audit and list private-source gaps |
+| 4–7 | Commercial intent/competitor research and candidate register | Relevant baseline, safe manual samples, research provenance; D06; no invented demand | Candidate register with unknowns; withhold primary targets until approval |
+| 8–10 | Page mapping, trust inventory and prioritized design checkpoint | Reviewed clusters, D01/D07 claims, eligible local facts; owners review primary cohort/page choices and this strategy refinements | Keep mappings proposed; prepare briefs/questions without publication |
+| 11–14 | First scoped implementation proposals/task review | Approved design and executable task plan; verified critical indexing/journey issues first; baseline checks for comparison | Research/review remaining findings; no unapproved code or infrastructure |
+| 15–21 | Approved technical/commercial improvements and relevant content | Separate task scope, test/claim review, exact-head CI and explicit merge/production publication approvals; record component verification | Keep reviewable artifacts in PRs; do not equate merge with production |
+| 22–26 | Local credibility/citation review and permitted conversion checks | D03/D04 measurement feasibility, D08 eligibility and account authorization, D09 capacity; no outreach by implication | Organic page/research work if GBP or outreach blocked |
+| 27–30 | First monthly review and next-cycle recommendation | Source freshness, comparable observations, primary-keyword status, qualified lead coverage, shipped-versus-observed distinction | Report unavailable sources and unresolved gates honestly |
+
+Deliverable completion, validation, deployment and business impact remain distinct.
+If a gate blocks an implementation phase, use approved independent research work
+or mark BLOCKED, not an off-plan substitute change. Critical new findings prompt a
+recorded change request with evidence, impact and owner decision. No silent scope
+expansion or new geography. Do not exhaust all 14 workstreams just to mark month one
+complete; coverage is maintained while effort focuses on verified priorities.
+
+## 6. Decisions, risk and requirements traceability
+
+Proposed decisions: existing commercial pages first; evidence before expansion;
+service-intent content before broad traffic; current architecture before migration;
+free/manual measurement before tooling spend; fixed keyword cohorts and qualified
+lead outcomes before growth claims. All remain proposals, not D01–D10 resolutions.
+
+Alternatives/trade-offs: many new city pages risks low-value duplication; immediate
+SSR migration increases operational surface without proving need; blog volume can
+inflate irrelevant traffic; purchased links create policy/brand risk; new paid
+rank/analytics tooling can consume budget before access/facts are established.
+
+| Design area | Requirements | Main unresolved gates |
+|---|---|---|
+| Baseline and rendering | REQ-SEO-001/003/007 | Authorized samples/GSC access; actual Google rendering |
+| Metrics and qualified demand | REQ-SEO-002/012/013 | D02–D05, D09/D10; attribution availability |
+| Intent, mapping and commercial pages | REQ-SEO-004/005/006 | D01/D06/D07; research and target approval |
+| Local business evidence | REQ-SEO-008/009 | D01/D07/D08; no assumed GBP eligibility |
+| Editorial/off-page | REQ-SEO-010/011 | D07/D09; genuine evidence and separate publication/outreach |
+| Continuous optimization | REQ-SEO-014 | Period reports, confounders and approved prioritization |
+| Persistent recovery/privacy/release | REQ-SEO-015–018 | Existing gates throughout; no duplicate harness |
+
+Risks: incomplete facts/access; insufficient CrUX/rank/lead volume; seasonality;
+SERP variability; concurrent public-page work; unsustainable cadence; sensitive
+queries/URLs; weak case evidence; Google changes; divergence between source and
+live components. No traffic/rank guarantee mitigates these; explicit evidence and
+review are the controls. Raw customer-level outcomes, credentials and sensitive
+exports remain outside Git.
+
+## 7. Recovery, validation and scope boundaries
+
+Keep requirements as scope authority, this design as strategy, future tasks.md as
+approved execution source, validation.md as executed checks/release evidence and
+reports/metrics as historical safe results. Registry/context link, not duplicate.
+At session start read existing instructions/context then strategy/tasks/evidence;
+record current SHA, phase, blocked decisions and next action. At session end update
+only evidenced statuses. No automatic multi-session background execution is claimed.
+
+Design review acceptance: validate traceability, hypotheses/evidence distinction,
+business facts, local eligibility, proposed mapping, capacity, metrics, 30-day gates
+and privacy. Unresolved data-dependent branches remain explicit. After approval,
+prepare/review executable task DAG before implementation. Applicable later checks
+reuse backend SEO/route tests, frontend/browser/build/accessibility and protected-flow
+regressions; live publishing, accounts and releases remain separately authorized.
+
+This draft changes documentation only. No new audit completeness, implementation,
+tests, private data access, profile edits, content publishing or production release
+is asserted. Existing architecture context describing lifecycle on both homepage and
+journey is dated and conflicts with the inspected public source; rely on source and
+recorded observation, without unrelated cleanup in this PR.
+
+## 8. Primary references and provenance
+
+Primary guidance consulted 2026-11-28; not evidence of RushX's current compliance.
+
+- [Helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content): supports evidence-led useful content; no simple E-E-A-T score promised.
+- [Local ranking guidance](https://support.google.com/business/answer/7091): relevance, distance and prominence matter; ranking cannot be bought or guaranteed through a profile setting.
+- [GBP eligibility](https://support.google.com/business/answer/13763036): profile plan depends on the actual business model.
+- [JavaScript SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics): inspect rendered content/resources; JS use alone does not prove exclusion.
+- [LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business): match visible verified business facts; no rich-result guarantee.
+- [Search Essentials](https://developers.google.com/search/docs/essentials) and [spam policies](https://developers.google.com/search/docs/essentials/spam-policies): useful discoverable content and no manipulative shortcuts.
+
+Repository evidence: [base tree](https://github.com/izafar22/voltx/tree/89120ad767e032b231198107b6389d8f31d3970c), [approved requirements](requirements.md), [discovery](discovery.md).
