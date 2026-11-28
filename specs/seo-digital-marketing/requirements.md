@@ -1,8 +1,8 @@
 # SEO-000.03 — SEO and Digital Marketing Requirements
 
-**Revision:** 2  
-**Date:** 28 November 2026, Asia/Kolkata  
-**Status:** REQUIREMENTS SCOPE APPROVED — CANONICAL PERSISTENCE UNDER PR REVIEW  
+**Revision:** 2
+**Date:** 28 November 2026, Asia/Kolkata
+**Status:** REQUIREMENTS SCOPE APPROVED — CANONICAL PERSISTENCE UNDER PR REVIEW
 **Canonical path:** `specs/seo-digital-marketing/requirements.md`
 
 The owner approved revision 2 requirements scope on 28 November 2026 after independent PASS. This approval does not authorize master strategy, executable tasks, implementation, tracking configuration, account changes, private data collection, publication or deployment.
@@ -942,6 +942,6 @@ Executed on 28 November 2026 before commit:
 
 - `python3 /tmp/check-rushx-seo-persistence.py` — passed. This one-off documentation check compared the requirements/keyword/metric/monitoring/coverage/decision sections, hard-prerequisite graph/order, lifecycle gates and remediation/source sections verbatim against the approved chat response. It independently extracted all 18 hard-prerequisite declarations, checked acyclicity and the published topological order, 14 workstreams, M01–M18, seven gates and D01–D10. It also checked the exact six-Markdown-file allowlist, 48 relative/pinned reference occurrences, unrelated progress preservation and original customer-profile checkout branch/HEAD/status/binary-diff fingerprint.
 - Approved chat document SHA-256 before status/checkpoint edits: `31e0fc515b9a6a20f16c7795406b52b4a8967534293c8e07faa4ca8fe490a0e6`.
-- `git diff --check` — passed. Added text was reviewed for secrets, customer PII and sensitive exports; no analytics data or customer records are included.
+- The initial staged whitespace check caught three Markdown hard-break trailing spaces in the copied approval header. These were removed in a follow-up documentation commit; `git diff --check 52dcbc9ea64a05000b58c3dc412a74a36e27f3bf` then passed across the complete change. Added text was reviewed for secrets, customer PII and sensitive exports; no analytics data or customer records are included.
 - No dedicated repository Markdown/link-check command was identified in the inspected workflows/scripts. The temporary verification script is not a new committed harness or task tracker.
 - Application/backend/frontend/browser/deployment tests were not run locally for these documentation-only changes. Exact-head CI and PR base/review status are reported in the persistence PR; no operational acceptance is implied.
