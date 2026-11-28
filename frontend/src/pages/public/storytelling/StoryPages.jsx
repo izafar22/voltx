@@ -110,7 +110,6 @@ export function HomeStory() {
           </div>
         </div>
       </section>
-      <LifecycleRing compact headingLevel="h2" />
     </div>
   );
 }
