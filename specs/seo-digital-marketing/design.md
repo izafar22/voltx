@@ -1,8 +1,10 @@
 # SEO-000.04 — RushX organic acquisition strategy and design
 
-Revision: 3 (commercial briefs and review packet). Status: **DRAFT — OWNER AND INDEPENDENT REVIEW REQUIRED**.
+Revision: 3 (commercial briefs and review packet). Status: **OWNER ACCEPTED DIRECTION FOR TASK PLANNING — INDEPENDENT REVIEW PENDING**.
 Prepared 2026-11-28 (Asia/Kolkata). Requirements scope is approved in
-[requirements.md](requirements.md); this strategy and its operating defaults are not.
+[requirements.md](requirements.md). On 2026-11-29 the owner accepted progression
+to task planning; data-dependent choices and operating defaults remain separately
+gated, and independent review is pending.
 
 ## 1. Authority, objective and present checkpoint
 
@@ -465,3 +467,20 @@ continuation message; do not infer answers. Public evidence and content proposal
 be reviewed while private-data-dependent work remains blocked. Next action is review
 of this concrete design packet, followed by the approved task-plan workflow; not
 publication, account changes, master-strategy auto-approval or deployment.
+
+
+## 10. Progression to task planning — 2026-11-29
+
+Owner instruction: “ok lets move ahead to the next stage”, following the concrete
+strategy/design review packet at PR head `97f7211007c193006bcd3090ebca5f56002833ca`.
+Record acceptance of design direction for task planning, not an invented independent
+PASS, blanket operational decision approval, merge authorization or implementation
+scope. That prior head passed both Tests jobs; staging deploy skipped. PR #89 remains
+open and draft. Latest fetched origin/repair-mvp remains the recorded base.
+
+The [proposed task plan](tasks.md) now contains executable ticket definitions for
+review, independent task DAG, scoped acceptance/evidence, owner roles, activation
+checkpoint and conditional 30-day milestones. No task has been activated/performed.
+Earlier statements that tasks do not exist describe the pre-planning revision.
+Next action is task-plan review and separately scoped first-tranche authorization.
+No website, account, messaging, private data, infrastructure or release changes.

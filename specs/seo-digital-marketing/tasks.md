@@ -1,0 +1,338 @@
+# RushX SEO execution task plan
+
+Revision: 1. Status: **DRAFT TASK PLAN — REVIEW REQUIRED; EXECUTION NOT AUTHORIZED**.
+Prepared 2026-11-29 (Asia/Kolkata) from [approved requirements](requirements.md) and the [strategy/design](design.md).
+
+## Authority and activation
+
+The owner said “ok lets move ahead to the next stage” after the concrete strategy review packet. This is recorded as acceptance of strategy direction for task planning and authorization to prepare this backlog. It is not approval of these tasks, unresolved business/operational defaults, merge, publication, accounts, private collection, code implementation or deployment. Independent strategy review has not been supplied. PR #89 is still open; no merge is performed here.
+
+Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets; none has started. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. All tasks are PLANNED pending task-plan review; external gates may block their activation without blocking safe independent work.
+
+## Owners, states and evidence rules
+
+Roles below are proposed; no unnamed operator/reviewer is assumed available. Owner confirms capacity and any delegated authority before activation. Use existing statuses PLANNED / IN_PROGRESS / BLOCKED / DONE / PARKED. Record blocked reason, responsible role, missing input, next action and last check date; do not claim DONE from a draft artifact. Preserve RA/RC/DA/IC/VP/DV/BM distinctions from requirements. Evidence targets are future populated files/sections, not files created now. No second tracker or state engine.
+
+D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi NCR/workflow facts in design section 2. Public address/hours/visits/pickup terms, GSC/GBP access, qualification/attribution and other detailed decisions remain unknown. M17/M18 remain optional and disabled. Relative days are planning windows, not calendar commitments or automatic future work. Day 1 starts only after plan/scope activation, not this document commit.
+
+## Sequence and hard dependencies
+
+| Task | Deliverable | Hard predecessors | Proposed days | Status |
+|---|---|---|---|---|
+| SEO-T001 | Plan activation and execution checkpoint | — | 1 | PLANNED |
+| SEO-T002 | Public URL, rendering and funnel baseline | SEO-T001 | 1–3 | PLANNED |
+| SEO-T003 | Source access inventory and privacy classification | SEO-T001 | 1–3 | PLANNED |
+| SEO-T004 | Business facts and reviewer confirmation | SEO-T001 | 1–3 | PLANNED |
+| SEO-T005 | Authorized GSC indexing and search baseline | SEO-T003 | 2–5 | PLANNED |
+| SEO-T006 | Mobile and performance baseline | SEO-T002 | 2–5 | PLANNED |
+| SEO-T007 | Keyword, intent and competitor research | SEO-T002, SEO-T004 | 4–7 | PLANNED |
+| SEO-T008 | Trust and claims evidence assessment | SEO-T002, SEO-T004 | 4–7 | PLANNED |
+| SEO-T009 | Primary keyword register and rank protocol | SEO-T007 | 6–10 | PLANNED |
+| SEO-T010 | Canonical page mapping and research-backed design checkpoint | SEO-T007, SEO-T008 | 8–10 | PLANNED |
+| SEO-T011 | Prioritized findings and scoped change selection | SEO-T002, SEO-T006, SEO-T010 | 8–14 | PLANNED |
+| SEO-T012 | Enquiry qualification and attribution design | SEO-T003, SEO-T004 | 4–10 | PLANNED |
+| SEO-T013 | Commercial page copy and UX specifications | SEO-T010, SEO-T008 | 8–14 | PLANNED |
+| SEO-T014 | Repair-focused editorial briefs | SEO-T007, SEO-T010, SEO-T008 | 8–14 | PLANNED |
+| SEO-T015 | Local eligibility and presence plan | SEO-T004, SEO-T008 | 8–14 | PLANNED |
+| SEO-T016 | Legitimate link and citation opportunity research | SEO-T007, SEO-T008 | 10–20 | PLANNED |
+| SEO-T017 | Selected technical changes | SEO-T011 | 15–21 conditional | PLANNED |
+| SEO-T018 | Approved commercial page implementation | SEO-T013, SEO-T011 | 15–21 conditional | PLANNED |
+| SEO-T019 | Approved editorial implementation | SEO-T014 | 15–26 conditional | PLANNED |
+| SEO-T020 | Authorized local presence changes | SEO-T015 | 22–26 conditional | PLANNED |
+| SEO-T021 | Approved conversion/measurement pilot | SEO-T012, SEO-T013 | 22–26 conditional | PLANNED |
+| SEO-T022 | Selected release and live verification | SEO-T011 | 15–26 conditional | PLANNED |
+| SEO-T023 | Manual weekly reports and checkpoint reconciliation | SEO-T002, SEO-T003 | weekly after activation | PLANNED |
+| SEO-T024 | Sustainable monitoring design and manual fallback | SEO-T003, SEO-T023 | 10–26 | PLANNED |
+| SEO-T025 | Monthly evidence and commercial outcome review | SEO-T023 | 27–30 | PLANNED |
+| SEO-T026 | Next-cycle prioritization and handoff | SEO-T025 | 30 | PLANNED |
+
+One valid topological order is SEO-T001 through SEO-T026 in numeric order. Proposed day windows allow independent tracks to run concurrently; they do not override prerequisites or approvals.
+
+### Conditional selected-release dependencies
+
+T022 additionally requires the exact selected predecessor set drawn from T017/T018/T019/T020/T021 (as applicable) to be recorded before release. All selected tasks must have applicable IC/VP and authorization. An empty or unrecorded selection blocks release. These candidate predecessors are all earlier IDs and do not depend on T022; adding any new dependency requires a fresh DAG check. Unselected changes do not block a selected release. A CMS/profile publication performed within an authorized specialist task records its own DV; T022 applies when a paired app release is needed.
+
+## Task acceptance records
+
+### SEO-T001 — Plan activation and execution checkpoint
+- Status: PLANNED. Proposed role(s): Owner: approve plan/scope; Codex: maintain checkpoint.
+- Requirements: REQ-SEO-015–018.
+- Hard predecessors: None.
+- External gates: Task-plan approval; explicitly scoped execution authorization.
+- Work: Record approved plan revision, permitted first tranche, reviewers/available capacity and a relative Day 1. List deferred decisions and allowed independent work; do not start a calendar clock or scheduler from drafting.
+- Acceptance: An independent session identifies active task, scope, dependencies, approvals and next action; no operational task is marked done from plan preparation.
+- Evidence: tasks.md execution checkpoint and validation.md approval record when authorized.
+
+### SEO-T002 — Public URL, rendering and funnel baseline
+- Status: PLANNED. Proposed role(s): Codex analyst; owner validates business assumptions.
+- Requirements: REQ-SEO-001/003/007/012.
+- Hard predecessors: SEO-T001.
+- External gates: Scoped read-only baseline authorization; no production submissions.
+- Work: Inspect representative home/services/how-it-works/about/FAQ, Studio and privacy URLs. Record HTTP/redirect/canonical/index directives, initial versus rendered content, links and read-only enquiry journey; inspect sitemap/robots and genuine unknown routes. Do not submit repairs, login or send messages.
+- Acceptance: Dated inventory/findings identify URL, method, raw/rendered distinction, confidence and reproducible evidence. Private-source coverage is UNKNOWN where inaccessible; no index count inferred from site search.
+- Evidence: baseline-audit.md and technical-findings.md; validation.md evidence index.
+
+### SEO-T003 — Source access inventory and privacy classification
+- Status: PLANNED. Proposed role(s): Owner: authorize access/data rules; Codex: document.
+- Requirements: REQ-SEO-002/013/016.
+- Hard predecessors: SEO-T001.
+- External gates: D02/D05 before private collection or storage.
+- Work: Inventory GSC/analytics/GBP availability without credentials; define permitted public evidence, safe aggregate handling and private-reference boundaries. Existing/free tools first. Record unavailable sources and owner/action.
+- Acceptance: All M01–M18 availability is explicit; M17/M18 disabled. No tracker/configuration, sensitive export, personal URL/query or credential enters Git. Public evidence can proceed while private sources are blocked.
+- Evidence: validation.md source capability/privacy sections; metric definitions when populated.
+
+### SEO-T004 — Business facts and reviewer confirmation
+- Status: PLANNED. Proposed role(s): Owner: facts/reviewer; Codex: safe claims inventory.
+- Requirements: REQ-SEO-006/008/009/018.
+- Hard predecessors: SEO-T001.
+- External gates: D01/D07/D08 facts and permissions; no inferred address.
+- Work: Confirm public shop details/visitation/hours, pickup terms/areas, supported charger distinctions, permitted real evidence and technical reviewer. Preserve owner-confirmed vehicle categories/Delhi NCR/WhatsApp workflow as owner-reported.
+- Acceptance: Each claim is confirmed, qualified or UNKNOWN with provenance; no universal repair guarantee, free pickup, all-brand authorization or GBP eligibility inferred. Missing facts block affected claims only.
+- Evidence: design.md owner-input/decision references and supporting claims research when populated.
+
+### SEO-T005 — Authorized GSC indexing and search baseline
+- Status: PLANNED. Proposed role(s): Owner: access; Codex: approved read-only analysis.
+- Requirements: REQ-SEO-001/002/007/013.
+- Hard predecessors: SEO-T003.
+- External gates: Read-only GSC authorization and permitted aggregate extraction; no account setup/submission.
+- Work: Inspect available performance/page-indexing/URL Inspection evidence for representative URLs, preserving source dates/PT scope. Separate indexed and live-test results; do not request indexing or change settings.
+- Acceptance: Source/property/window/filter/availability documented; M01–M05 baseline is reproducible or blocked, never invented. Google rendering findings distinguish URL eligibility from commercial rankings.
+- Evidence: baseline-audit.md; safe metrics snapshot and validation.md.
+
+### SEO-T006 — Mobile and performance baseline
+- Status: PLANNED. Proposed role(s): Codex analyst.
+- Requirements: REQ-SEO-001/003.
+- Hard predecessors: SEO-T002.
+- External gates: Public-only measurement scope; no installed tracking.
+- Work: Measure representative templates with existing/free public tools, repeat controlled mobile lab samples, record versions/settings and field coverage. Keep historical snapshots separate from current tests.
+- Acceptance: M10/M11 disclose URL/origin/device scope, median comparable lab runs and field missingness; no lab INP or estimated field success. Findings have source-specific acceptance targets.
+- Evidence: technical-findings.md and validation.md; safe performance aggregates.
+
+### SEO-T007 — Keyword, intent and competitor research
+- Status: PLANNED. Proposed role(s): Codex researcher; owner confirms service relevance.
+- Requirements: REQ-SEO-004.
+- Hard predecessors: SEO-T002, SEO-T004.
+- External gates: D01/D06 before target approval; evidence tool permissions.
+- Work: Research e-rickshaw/scooter/car/truck charger demand, repair/service versus battery/vehicle/installation intent, Delhi NCR settings and actual SERP competitors. Use available GSC evidence only if T005 is permitted; otherwise mark that source absent.
+- Acceptance: Candidate queries have intent/commercial rationale, geography/language/device/result-type, dated sources and uncertainty; no invented volumes/difficulty or approved targeting status.
+- Evidence: keyword-research.csv and competitor-analysis.md when populated.
+
+### SEO-T008 — Trust and claims evidence assessment
+- Status: PLANNED. Proposed role(s): Owner/technical reviewer: evidence; Codex: inventory.
+- Requirements: REQ-SEO-009/018.
+- Hard predecessors: SEO-T002, SEO-T004.
+- External gates: D07 permissions and technical review; no customer PII.
+- Work: Assess process transparency, genuine reviewer/capability evidence, case-study availability, illustrative-image disclosures and public business consistency. No new facilities/qualification/test-result claims.
+- Acceptance: Evidence-backed versus owner-reported versus unknown claims are labelled; permitted case material is redacted and technically reviewed before any brief uses it.
+- Evidence: supporting trust/claims research and validation.md.
+
+### SEO-T009 — Primary keyword register and rank protocol
+- Status: PLANNED. Proposed role(s): Owner: approve cohort/objectives; Codex: register.
+- Requirements: REQ-SEO-002/004/013.
+- Hard predecessors: SEO-T007.
+- External gates: D02/D06/D10 and fixed-cohort approval before target measurement claims.
+- Work: Define stable query/config IDs and all required register fields; propose primary/secondary set for owner review. Link safe rank observations, cohort version, depth, landing reference and availability.
+- Acceptance: Owner decision/provenance recorded before calling a term primary. Baseline/current/best are derived from same-config history; organic/local-pack separate; unknown versus outside-depth distinguished.
+- Evidence: keyword-research.csv, metrics rank observations and approved mapping references.
+
+### SEO-T010 — Canonical page mapping and research-backed design checkpoint
+- Status: PLANNED. Proposed role(s): Codex: mapping; owner/reviewer: design decisions.
+- Requirements: REQ-SEO-005/006/007.
+- Hard predecessors: SEO-T007, SEO-T008.
+- External gates: D01/D07 and reviewed clusters; new routes/architecture require design review.
+- Work: Map clusters to existing pages first, identify gaps/cannibalization and one canonical assignment source. Reassess technical route/index feasibility with T002 findings, not a requirement completion cycle.
+- Acceptance: Mapping has rationale, unique value and deferred gaps; primary assignments require T009 cohort approval. Any proposed new service/city page has distinct evidence and no doorway duplication.
+- Evidence: keyword-page-map.csv and design.md reviewed decisions.
+
+### SEO-T011 — Prioritized findings and scoped change selection
+- Status: PLANNED. Proposed role(s): Owner: select scope; Codex: effort/risk/dependencies.
+- Requirements: REQ-SEO-003/005/014/017.
+- Hard predecessors: SEO-T002, SEO-T006, SEO-T010.
+- External gates: Reviewed design for affected changes; no silent strategy changes.
+- Work: Prioritize actual indexability/protected-flow/usable-content blockers, then commercially relevant opportunities. Define exact before/after acceptance, affected components, baseline and rollback for the selected tranche.
+- Acceptance: Owner-selected change scope and dependencies recorded, including joint 003/005/007 decisions where relevant. Assumptions and deviations need evidence and owner decision; no broad redesign.
+- Evidence: tasks.md selected tranche; technical-findings.md; validation.md.
+
+### SEO-T012 — Enquiry qualification and attribution design
+- Status: PLANNED. Proposed role(s): Owner: definitions/privacy; Codex: feasible design.
+- Requirements: REQ-SEO-002/012/013/016.
+- Hard predecessors: SEO-T003, SEO-T004.
+- External gates: D03–D05; no production data query or tracking changes.
+- Work: Propose submitted-enquiry/qualified-lead definitions, test/spam/retry exclusions, pending/maturity rules, organic attribution and source availability. No inferred linkage from GSC clicks.
+- Acceptance: Definitions/model/window/privacy approved before operational metrics; infeasible attribution stays NOT AVAILABLE. M17/M18 optional/disabled; no lead database or new tracker implied.
+- Evidence: design.md measurement decisions and populated metrics definitions.
+
+### SEO-T013 — Commercial page copy and UX specifications
+- Status: PLANNED. Proposed role(s): Codex: draft; owner/technical reviewer: approve claims.
+- Requirements: REQ-SEO-006/009/012.
+- Hard predecessors: SEO-T010, SEO-T008.
+- External gates: Relevant D01/D07 facts and mapping review.
+- Work: Draft home/services/process/about/FAQ changes using owner category/pickup/workflow facts and current technical contracts; mark unresolved pickup/address/fees explicitly. Reuse existing CTA and sign-in journey.
+- Acceptance: Exact copy/metadata/links/CTA acceptance reviewed; no unsupported rating/brand/turnaround/warranty/repairability claim. This task ends with reviewable copy, not publication.
+- Evidence: supporting populated commercial brief; design.md approval reference.
+
+### SEO-T014 — Repair-focused editorial briefs
+- Status: PLANNED. Proposed role(s): Codex: briefs; technical reviewer/owner: approve.
+- Requirements: REQ-SEO-010.
+- Hard predecessors: SEO-T007, SEO-T010, SEO-T008.
+- External gates: D07 reviewer and D09 capacity before committed cadence.
+- Work: Prepare safe charger-fault intake and repair-versus-replacement briefs, assess existing article reuse, include audience/intent/sources/reviewer/canonical/link/CTA and refresh rule.
+- Acceptance: No mass page quota, unsafe DIY advice, copied content or invented real repairs. Update/consolidation recommendations are evidence-based; no unapproved deletion/noindex.
+- Evidence: content-strategy.md or populated editorial briefs.
+
+### SEO-T015 — Local eligibility and presence plan
+- Status: PLANNED. Proposed role(s): Owner: facts/account; Codex: read-only plan.
+- Requirements: REQ-SEO-008.
+- Hard predecessors: SEO-T004, SEO-T008.
+- External gates: D08 ownership/eligibility; no profile edits.
+- Work: Review actual shop/visit/pickup model and existing public citations. If authorized, inspect existing GBP read-only; propose accurate category/hours/contact consistency and neutral genuine-review process.
+- Acceptance: Eligible profile type is evidence-backed or unresolved; no virtual address/fake review/incentive/review gating. Ineligibility does not block organic page work.
+- Evidence: local-seo.md; validation.md source/eligibility evidence.
+
+### SEO-T016 — Legitimate link and citation opportunity research
+- Status: PLANNED. Proposed role(s): Codex researcher; owner reviews cost/outreach.
+- Requirements: REQ-SEO-011.
+- Hard predecessors: SEO-T007, SEO-T008.
+- External gates: D09; research only, no messages/spend/placements.
+- Work: Inventory real relevant business/installer/operator references and opportunities, with source, audience fit, editorial purpose, risk and any cost/disclosure. Paid tools require approval.
+- Acceptance: No spam/network/purchased-ranking links, automated submissions or fabricated endorsements; opportunities remain uncontacted until specific authorization.
+- Evidence: backlink-strategy.md and safe reference inventory.
+
+### SEO-T017 — Selected technical changes
+- Status: PLANNED. Proposed role(s): Codex engineer; owner approves scope.
+- Requirements: REQ-SEO-003/007/017.
+- Hard predecessors: SEO-T011.
+- External gates: Task-plan plus exact implementation-scope approval; relevant route/index/routing design; operational runbooks before hosting changes.
+- Work: Implement only selected verified technical corrections in isolated branches from latest origin/repair-mvp. Extend existing metadata/CMS/sitemap/route mechanisms and relevant regression tests.
+- Acceptance: Applicable exact-head tests/build/browser/security negatives pass; diff and rollback reviewed; no unrelated application/parked-flow change. Completion is IC/VP, not production DV.
+- Evidence: implementation PRs to repair-mvp and validation.md commands/results.
+
+### SEO-T018 — Approved commercial page implementation
+- Status: PLANNED. Proposed role(s): Codex engineer; owner/technical reviewer approve copy.
+- Requirements: REQ-SEO-006/012/017.
+- Hard predecessors: SEO-T013, SEO-T011.
+- External gates: Exact copy/design/task scope approval and evidence-backed claims.
+- Work: Implement approved page/copy/navigation changes in existing public components/tokens; preserve sign-in, forms, theme, mobile and accessibility. No new enquiry framework.
+- Acceptance: Approved content/metadata/canonical/internal links checked; relevant frontend/build/browser and protected-flow tests pass at exact head; no publication or traffic success inferred.
+- Evidence: implementation PR and validation.md evidence.
+
+### SEO-T019 — Approved editorial implementation
+- Status: PLANNED. Proposed role(s): Authorized editor; technical reviewer/owner.
+- Requirements: REQ-SEO-010/017/018.
+- Hard predecessors: SEO-T014.
+- External gates: Explicit article implementation scope; separate CMS publication authorization.
+- Work: Prepare reviewed content via existing Studio path; verify source claims, safety, links and metadata. Treat CMS save/publish/unpublish/revalidation as external mutations requiring appropriate authorization.
+- Acceptance: Reviewed article artifact exists; any authorized publish has live canonical/content/sitemap verification. Unpublished draft is not DV or indexed content.
+- Evidence: content review evidence and validation.md; no empty placeholders.
+
+### SEO-T020 — Authorized local presence changes
+- Status: PLANNED. Proposed role(s): Owner/authorized operator.
+- Requirements: REQ-SEO-008/017/018.
+- Hard predecessors: SEO-T015.
+- External gates: Specific account/profile/citation-change authorization, facts and permissions.
+- Work: Execute only separately approved local profile/citation corrections; any review invitations/outreach need explicit recipient/purpose authorization. Do not infer blanket consent from plan approval.
+- Acceptance: Visible accurate changes verified and dated; no fabricated identity/location/reviews; source state and prior state recorded. No local ranking guarantee.
+- Evidence: local-seo.md outcome references and validation.md.
+
+### SEO-T021 — Approved conversion/measurement pilot
+- Status: PLANNED. Proposed role(s): Owner: privacy/experiment; Codex: scoped changes/checks.
+- Requirements: REQ-SEO-002/012/016/017.
+- Hard predecessors: SEO-T012, SEO-T013.
+- External gates: D03–D05, approved pilot design/task/scope and test environment.
+- Work: Implement only a separately approved minimal measurement or UX pilot; synthetic test accounts/requests only with authorization, no production submissions or messages by implication.
+- Acceptance: M14/M15 accuracy/dedup/qualification and permitted attribution demonstrated or blocked; no M17/M18 activation; guardrails/stopping/rollback and limited-sample uncertainty explicit.
+- Evidence: pilot PR/check evidence and validation.md.
+
+### SEO-T022 — Selected release and live verification
+- Status: PLANNED. Proposed role(s): Owner: merge/release approvals; authorized operator: rollout.
+- Requirements: REQ-SEO-007/017.
+- Hard predecessors: SEO-T011.
+- External gates: Additional selected implementation dependencies must be recorded before execution; exact-head CI/explicit merge and production release approvals.
+- Work: Release only the owner-selected tested combination, record component identities/artifact, previous release and smoke/rollback. Existing integration merges may trigger staging automatically; never bypass gates.
+- Acceptance: Selected predecessor implementation tasks pass their scoped IC/VP; frontend/backend and public content verified separately when relevant. Live release recorded only after observation, never from PR merge.
+- Evidence: validation.md deployment history/run/component/rollback references.
+
+### SEO-T023 — Manual weekly reports and checkpoint reconciliation
+- Status: PLANNED. Proposed role(s): Reporting owner TBD; Codex drafts approved aggregates.
+- Requirements: REQ-SEO-013/015/016.
+- Hard predecessors: SEO-T002, SEO-T003.
+- External gates: Public/manual reporting scope; source-specific access/privacy approval.
+- Work: Create due weekly reports using available evidence and metric contracts; mark missing sources/periods and late data. Primary-keyword reporting uses T009 approved cohort if present; otherwise label not approved.
+- Acceptance: Period/timezone/source dates/coverage/schema/cohort and comparable changes recorded; unavailable is not zero. No deployed improvement or organic qualification inferred; report/checkpoint does not enable a scheduler.
+- Evidence: reports/weekly-YYYY-MM-DD.md; safe metrics snapshots.
+
+### SEO-T024 — Sustainable monitoring design and manual fallback
+- Status: PLANNED. Proposed role(s): Codex: proposal; owner: capacity/cost/design.
+- Requirements: REQ-SEO-002/013/015/016.
+- Hard predecessors: SEO-T003, SEO-T023.
+- External gates: D09 ownership/resources; no new integration authorization.
+- Work: Evaluate existing/free/manual versus limited automation: source quotas, retries/backoff, partial failures, stale/missing periods, report idempotency, correction/schema history, checkpoints, cost/security/maintenance and manual fallback.
+- Acceptance: Reviewable design and failure-case plan; no scheduler/dashboard/pipeline/account installed or configured. Automated implementation requires a later separately approved task.
+- Evidence: design.md reviewed monitoring proposal and validation plan.
+
+### SEO-T025 — Monthly evidence and commercial outcome review
+- Status: PLANNED. Proposed role(s): Codex drafts; owner reviews.
+- Requirements: REQ-SEO-013/014.
+- Hard predecessors: SEO-T023.
+- External gates: Available approved source aggregates; mature windows for qualified/attributed claims.
+- Work: Compile comparable month/28-day evidence, primary cohort/rank movement, technical/index/mobile history, shipped-versus-observed state, qualified lead availability, blockers and costs/capacity.
+- Acceptance: Actual coverage/maturity/source limitations and confounders disclosed; M17/M18 disabled unless separately approved later. Partial initial period is not fabricated full-month history; no causal/ranking guarantee.
+- Evidence: reports/monthly-YYYY-MM.md and linked validation evidence.
+
+### SEO-T026 — Next-cycle prioritization and handoff
+- Status: PLANNED. Proposed role(s): Owner: next scope; Codex: recommendations.
+- Requirements: REQ-SEO-014/015/017.
+- Hard predecessors: SEO-T025.
+- External gates: Owner decision for changes/new priorities; no automatic execution.
+- Work: Assess hypotheses against evidence, preserve successful/failed/inconclusive outcomes, propose effort/risk/dependencies and update recovery checkpoint with next safe action.
+- Acceptance: Changes to strategy/cohort/definitions explicitly versioned with owner decision; missing data prompts investigation, not fabricated success or unreviewed pivot.
+- Evidence: design.md decisions, tasks.md checkpoint and report recommendations.
+
+## Workstream coverage
+
+| Parent workstream | Proposed task coverage |
+|---|---|
+| SEO-001 | SEO-T002, SEO-T005, SEO-T006 |
+| SEO-002 | SEO-T003, SEO-T005, SEO-T009, SEO-T012, SEO-T021, SEO-T024 |
+| SEO-003 | SEO-T002, SEO-T006, SEO-T011, SEO-T017 |
+| SEO-004 | SEO-T007, SEO-T009 |
+| SEO-005 | SEO-T010 |
+| SEO-006 | SEO-T013, SEO-T018 |
+| SEO-007 | SEO-T002, SEO-T005, SEO-T010, SEO-T017, SEO-T022 |
+| SEO-008 | SEO-T004, SEO-T015, SEO-T020 |
+| SEO-009 | SEO-T004, SEO-T008, SEO-T013 |
+| SEO-010 | SEO-T014, SEO-T019 |
+| SEO-011 | SEO-T016 |
+| SEO-012 | SEO-T002, SEO-T012, SEO-T013, SEO-T018, SEO-T021 |
+| SEO-013 | SEO-T003, SEO-T005, SEO-T006, SEO-T009, SEO-T023, SEO-T024, SEO-T025 |
+| SEO-014 | SEO-T011, SEO-T025, SEO-T026 |
+
+REQ-SEO-015–018 constrain every task, especially T001/T003/T008/T022–T026. T001 gates activation; T003 data safety and T004 facts gate specific later actions. These controls are external requirements, not cycles requiring every governance deliverable complete before public read-only work.
+
+## 30-day milestones and blocked-path behavior
+
+| Window | Target evidence, subject to access/capacity | Approval boundary |
+|---|---|---|
+| Days 1–3 | T001–T004 activated/available, public inventory and missing-source facts | Task plan and explicit read-only scope first |
+| Days 4–7 | T005–T008 accessible research/performance/claims evidence | Private sources separately gated |
+| Days 8–10 | T009–T015 reviewable cohorts/mapping/briefs/local/measurement decisions | Owners approve targets/claims/design before execution |
+| Days 11–14 | T011 selected tranche and implementation-ready review | No code changes from plan approval alone |
+| Days 15–21 | Authorized T017–T019 selected work and scoped checks | Merge/publication/release require separate approvals |
+| Days 22–26 | Authorized T020/T021, selected T022, research T016 and monitoring design T024 | No profile/outreach/tracking/deployment implication |
+| Days 27–30 | T025/T026 honest report and next cycle | No required positive ranking/traffic result |
+
+T023 reports weekly after activation using available data; it need not wait for all campaigns or private sources. If implementation is blocked, proceed only with separately authorized independent research/review, otherwise record BLOCKED. Do not substitute broad traffic content, geography expansion, fake metrics or unnecessary tooling. Never silently move the baseline or cohort to manufacture improvement.
+
+## Current execution checkpoint
+
+- Completed: requirements scope/persistence in PR #88; strategy proposal and owner business clarification prepared. These do not complete operational tasks.
+- Current task: review this task plan; no SEO-T task activated or performed.
+- Plan approval: PENDING. Implementation/private collection/publication/release authorization: NOT GRANTED.
+- Strategy direction accepted for planning by owner on 2026-11-29; no independent PASS or merge approval inferred.
+- First proposed execution tranche after approval: T001, then public-only T002 and safe T003/T004 inventory. No paid tools or account changes.
+- Remaining inputs: public shop/visitation/hours, pickup terms, GSC/GBP existence/access; reviewers/capacity and D03–D05 before outcome measurement.
+- Next safe action: independent/owner review of the concrete plan and authorization of the first scoped tranche. Keep source/PR head and approval references with the activation record.
+
+## Verification of this planning change
+
+Documentation-only: validate every task ID, reference, predecessor, topological order, selected-release candidate edges, 14-workstream coverage, links, authorization/status boundaries, original local-edit preservation and git diff whitespace. Relevant application/SEO tests are planned in future affected tasks, not claimed executed by this document. No operational data or secrets are included. CI evidence is tied to the exact PR head separately.

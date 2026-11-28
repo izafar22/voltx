@@ -12,7 +12,7 @@ Finalize requirements first, then review the design where needed, then prepare a
 
 ## Discovery workstreams
 
-- [SEO and digital marketing — discovery](seo-digital-marketing/discovery.md): merged in PR #86. [Revision 2 requirements](seo-digital-marketing/requirements.md) received independent PASS and owner scope approval on 2026-11-28; merged in PR #88. [Strategy/design proposal](seo-digital-marketing/design.md) is under review; executable tasks and implementation are not authorized.
+- [SEO and digital marketing — discovery](seo-digital-marketing/discovery.md): merged in PR #86. [Revision 2 requirements](seo-digital-marketing/requirements.md) received independent PASS and owner scope approval on 2026-11-28; merged in PR #88. [Strategy/design](seo-digital-marketing/design.md) direction was accepted by the owner for task planning on 2026-11-29. [Proposed tasks](seo-digital-marketing/tasks.md) require review/activation; implementation is not authorized.
 
 ## Specs
 
