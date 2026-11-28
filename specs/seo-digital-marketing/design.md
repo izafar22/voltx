@@ -1,6 +1,6 @@
 # SEO-000.04 — RushX organic acquisition strategy and design
 
-Revision: 1. Status: **DRAFT — OWNER AND INDEPENDENT REVIEW REQUIRED**.
+Revision: 2 (owner business-input clarification). Status: **DRAFT — OWNER AND INDEPENDENT REVIEW REQUIRED**.
 Prepared 2026-11-28 (Asia/Kolkata). Requirements scope is approved in
 [requirements.md](requirements.md); this strategy and its operating defaults are not.
 
@@ -25,8 +25,9 @@ Existing instructions, requirements and relevant metadata/CMS/test code inspecte
 No new private account or live production release check is claimed here.
 
 Current phase: strategy draft. Next action: review this proposal and confirm D01,
-D02, D03, D07 and D08 inputs at their required stages. D01–D10 remain deferred per
-requirements; recommendations here do not resolve them. M17/M18 remain optional,
+D02, D03, D07 and D08 inputs at their required stages. The owner facts in
+section 2 partially answer D01/D08; remaining D01–D10 decisions stay deferred per
+requirements. Recommendations here do not resolve them. M17/M18 remain optional,
 disabled and separately gated. No persistent scheduler or unattended work is enabled.
 
 ## 2. Evidence and uncertainty
@@ -58,8 +59,28 @@ disabled and separately gated. No persistent scheduler or unattended work is ena
 These observations are not a full SEO audit. They motivate checks; they do not
 justify declaring a rendering/indexing failure or deleting existing content.
 Actual GSC performance/index status, source access, GBP eligibility, search demand,
-competitor strength, business facilities, customer evidence and lead baselines
-remain UNKNOWN. No volume, rank, competition or revenue values are invented.
+competitor strength, independently verified shop details, customer evidence and lead
+baselines remain UNKNOWN. No volume, rank, competition or revenue values are invented.
+
+### Owner-confirmed business inputs — 2026-11-28
+
+Source: direct owner clarification in this chat after strategy PR #89 was opened.
+These are owner-reported business facts, not independent site, workshop or provider
+verification, and not approval of this complete strategy or public copy.
+
+| Topic | Owner-confirmed input | Remaining boundary before publication/operations |
+|---|---|---|
+| Vehicle categories | RushX handles EV charger repair across e-rickshaws, scooters, cars and trucks | Broad vehicle coverage is not a guarantee that every individual fault/model is repairable. Confirm equipment compatibility, parts, inspection/testing limits and repair feasibility per enquiry; do not infer every power rating, connector, onboard architecture or brand authorization |
+| Facilities | RushX has a physical shop | Public address, hours, customer visitation, genuine permitted images and applicable GBP eligibility remain to be established |
+| Logistics | Pickup service is provided | Confirm serviceable pickup areas, availability, booking process, charges and transport constraints before making detailed promises; no free, immediate or universal-doorstep claim |
+| Geography | Delhi NCR is the current target market | No expansion beyond Delhi NCR; specific area availability/limitations still need recording |
+| Customer communication | Existing transparent workflow provides consistent WhatsApp updates at repair lifecycle stages | Owner-reported operation; no new live message or runtime test. Preserve consent, current event/template contracts, delivery limitations and dashboard fallback; do not promise guaranteed delivery of every message |
+
+D01 is partially clarified for vehicle categories, geography and pickup. D08 has a
+physical-shop input, not a completed eligibility/ownership decision. D07 evidence,
+D02 GSC/GBP access and other deferred decisions remain unresolved unless separately
+confirmed. Approved requirements remain unchanged; future tasks must cite these facts
+and distinguish remaining questions.
 
 ## 3. Strategic approach: clear relevance, verifiable service, usable journey
 
@@ -68,7 +89,10 @@ remain UNKNOWN. No volume, rank, competition or revenue values are invented.
 Start by improving the purpose and completeness of existing home/services content,
 subject to business confirmation, rather than generating many new pages. The core
 message proposed for review is: independent EV charger assessment and repair
-coordination in Delhi NCR, subject to equipment compatibility and inspection.
+coordination for e-rickshaw, scooter, car and truck chargers in Delhi NCR, with
+pickup and a transparent WhatsApp-updated journey, subject to compatibility,
+inspection, consent and confirmed pickup arrangements. This is proposed copy, not
+a guarantee that every charger can be repaired.
 
 Each commercial destination should answer:
 
@@ -79,8 +103,9 @@ Each commercial destination should answer:
 4. How are inspection acceptance, estimate approval, repair/testing and return handled?
 5. What fees, timelines and warranty terms are genuinely known? Otherwise say they
    are confirmed for the quotation; never invent fixed pricing or turnaround.
-6. Where is the service available and how is hand-off arranged? No doorstep,
-   premises or nationwide promises without evidence.
+6. Where is the service available, where is the physical shop, and how is pickup
+   arranged? The owner confirms a shop and pickup; public address, visits, limits
+   and charges still need confirmation. No free/immediate/nationwide promises.
 7. What clear next step can the customer take, with expectations set before sign-in?
 
 Use accurate descriptive headings and metadata, readable internal links and an
@@ -107,9 +132,12 @@ E-E-A-T is a quality lens, not a measurable trust score or ranking guarantee.
 
 Research the approved candidate searches and variants; distinguish wallbox/EVSE,
 portable chargers, DC equipment and onboard chargers if the actual service scope
-supports them. Do not imply that RushX repairs all categories or every brand.
-Separate repair demand from installation, charging-location, vehicle shopping,
-rental, e-rickshaw and unrelated battery intents where not served.
+supports them. The owner confirms e-rickshaw, scooter, car and truck charger
+coverage; include these audiences in research rather than excluding e-rickshaws.
+Do not equate vehicle category coverage with guaranteed repair of every model,
+fault, charger architecture or brand. Separate charger-repair demand from general
+vehicle repair, installation, charging-location, shopping, rental and unrelated
+battery intents where not served.
 
 Prioritize clusters by demonstrated commercial relevance, actual capability,
 search-result intent, existing-page fit, evidence availability and effort/risk.
@@ -122,6 +150,8 @@ Provisional mapping hypotheses, NOT target assignments:
 | Candidate cluster | Destination hypothesis | Validation before approval |
 |---|---|---|
 | EV charger repair / Delhi NCR | Existing home or services page, one preferred canonical chosen after intent review | Business scope, current query/page evidence, avoid competition between home/services |
+| E-rickshaw and electric scooter charger repair | Existing services content initially; specialist page only after distinct-intent review | Owner confirms vehicle categories; verify equipment scope, terminology and differentiation from vehicle/battery repair |
+| EV car and truck charger repair | Existing services content initially; possible fleet/operator section | Owner confirms vehicle categories; confirm actual equipment/power/handling limits before specific claims |
 | AC/home/portable charger repair | Existing services section initially; dedicated page only if distinct useful detail exists | Actual equipment capability and distinct customer need |
 | DC fast charger repair | Existing DC section initially; possible specialist page | Confirm technical capability, logistics and meaningful differentiating evidence |
 | PCB/control-board repair | Existing PCB section initially | Avoid overstating all-board compatibility or repair success |
@@ -135,7 +165,10 @@ pages only through that register after research/owner review. No exact rank is s
 
 ### D. Strengthen local relevance honestly
 
-First verify GBP ownership and eligibility. A courier-only or remote model must
+The owner confirms a physical shop and pickup. Verify its public details, whether
+customers can visit, real hours, GBP ownership and eligibility before choosing a
+storefront/hybrid/service-area configuration. Pickup alone does not determine the
+appropriate profile type. A courier-only or remote model must
 not be assumed eligible for a storefront/service-area profile. Use actual Google
 eligibility rules and business facts; no virtual office, fabricated address or
 keyword-stuffed business name. If ineligible, document that limitation and focus
@@ -203,8 +236,12 @@ equipment/electronics ecosystem and local business relationships where a useful
 reference makes sense. No paid ranking links, spam, mass outreach or unapproved
 messages. Off-page work may remain research-only during month one.
 
-Use the current repair form and optional WhatsApp route. Improve clarity of what
-happens after enquiry and how technical acceptance works. Clicks/calls/messages
+Use the current repair form and optional WhatsApp route. Position the owner-reported
+transparent workflow and stage updates as useful customer information, not a
+ranking factor or a new messaging implementation. Explain inspection acceptance,
+estimate approval, pickup arrangements and progress visibility with actual event
+contracts and consent limits. Improve clarity of what happens after enquiry and
+how technical acceptance works. Clicks/calls/messages
 are intent proxies, not submitted or qualified leads. No second lead database,
 privacy-invasive tracking or misleading urgency. Evaluate friction with synthetic
 checks and permitted aggregates before proposing experiments.
