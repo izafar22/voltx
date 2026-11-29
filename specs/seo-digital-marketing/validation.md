@@ -202,3 +202,19 @@ page assignments/implementation. Private source rows remain outside Git.
 Documentation checks: CSV schema/unique IDs/candidate/unknown fields, 26 task records,
 relative links, unchanged requirements and git diff --check. No app tests run locally
 for research-only artifacts; current-head CI tracked separately.
+
+
+## 2026-11-29 — claims assessment and protocol preparation
+
+Owner “lets proceed with the plan” authorizes continued research/design. T008
+IN_PROGRESS: 12 claim/evidence topics assessed against owner facts, public source
+copy and asset provenance. Real imagery/case/reviewer details requested; no customer
+PII requested. Sources, editorial limits and next actions are in
+[claims assessment](trust-claims-assessment.md). Official Google local-ranking and
+review-snippet guidance checked. [Rank protocol](rank-measurement-protocol.md) is
+preparatory, not T009 activation; T007 hard predecessor remains unfinished. No
+new ranks, target approvals, page assignments, live GBP/provider actions or release.
+T005/T006/T007 remain IN_PROGRESS, T008 IN_PROGRESS, T009/T010 PLANNED.
+Checks: documentation links/statuses, candidate metrics/requirements unchanged,
+git diff --check. No app suites run locally for research-only documentation.
+Current-head CI remains separate; PR #89 stays draft targeting repair-mvp.
