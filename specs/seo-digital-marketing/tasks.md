@@ -36,11 +36,11 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T015 | Local eligibility and presence plan | SEO-T004, SEO-T008 | 8–14 | PLANNED |
 | SEO-T016 | Legitimate link and citation opportunity research | SEO-T007, SEO-T008 | 10–20 | PLANNED |
 | SEO-T017 | Selected technical changes | SEO-T011 | 15–21 conditional | PLANNED |
-| SEO-T018 | Approved commercial page implementation | SEO-T013, SEO-T011 | 15–21 conditional | PLANNED |
+| SEO-T018 | Approved commercial page implementation | SEO-T013, SEO-T011 | 15–21 conditional | DONE (selected staging copy) |
 | SEO-T019 | Approved editorial implementation | SEO-T014 | 15–26 conditional | PLANNED |
 | SEO-T020 | Authorized local presence changes | SEO-T015 | 22–26 conditional | PLANNED |
 | SEO-T021 | Approved conversion/measurement pilot | SEO-T012, SEO-T013 | 22–26 conditional | PLANNED |
-| SEO-T022 | Selected release and live verification | SEO-T011 | 15–26 conditional | PLANNED |
+| SEO-T022 | Selected release and live verification | SEO-T011 | 15–26 conditional | DONE (T018 staging only) |
 | SEO-T023 | Manual weekly reports and checkpoint reconciliation | SEO-T002, SEO-T003 | weekly after activation | PLANNED |
 | SEO-T024 | Sustainable monitoring design and manual fallback | SEO-T003, SEO-T023 | 10–26 | PLANNED |
 | SEO-T025 | Monthly evidence and commercial outcome review | SEO-T023 | 27–30 | PLANNED |
@@ -355,3 +355,8 @@ and rank gaps remain open and are not release fixes. T018 IN_PROGRESS, selected 
 predecessor = T018. This explicit selection supersedes the earlier proposed-day
 windows for this approved copy scope, without activating unrelated tasks. No
 production promotion, tracking, new routes or infrastructure changes authorised.
+
+
+Staging completion checkpoint 2026-11-29: T018 and selected T022 staging tranche
+verified at 8ed76435a0f14fd8969192b41f7893a75261bbeb; details/limits in validation.md.
+Earlier started/pending notes are historical. Production remains separately gated.

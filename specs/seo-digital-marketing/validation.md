@@ -317,3 +317,30 @@ successfully. git diff --check passed, original checkout preservation fingerprin
 unchanged. No dependency/lockfile change. Staging SSH release check attempted but
 returned Permission denied (publickey); backend service/revision therefore remains
 unverified by SSH. CI and post-merge public staging verification pending.
+
+
+## Verified staging checkpoint — 2026-11-29
+
+PR #89 merged to repair-mvp at `8ed76435a0f14fd8969192b41f7893a75261bbeb`.
+Both head CI jobs passed; integration run
+https://github.com/izafar22/voltx/actions/runs/46276960074 passed test and automatic
+deploy-staging. Public /release.json returned that SHA, branch repair-mvp, run 619.
+Public /api/ returned 200. Deployment job success is pipeline evidence; dedicated
+SSH check failed publickey authentication, so backend SHA/service state was not
+independently verified via SSH. No production deployment performed.
+
+Rendered staging home/services verified in browser: reviewed copy, four vehicle
+headings, public address/daily hours/free pickup and qualified return terms; one H1,
+single expected production canonical and distinct page titles. Services at 375 px
+had no horizontal overflow; screenshot inspected, temporary viewport reset. Direct
+/repairs/new reached /login with phone/Google sign-in, no credentials or submission.
+An initial CTA click did not navigate in this browser; direct route boundary verified
+instead. CI booking-link/destination checks passed; do not call that one browser
+click independently successful. Services left open for owner review.
+
+T018 DONE for selected copy implementation and staging verification. T022 DONE for
+this selected T018 staging tranche only; no production promotion or claim that all
+SEO tasks are complete. T005/T006/T009/T012 gaps remain open; cases/images deferred.
+Next: owner visual staging review and separately scoped next SEO tranche. No ranking,
+traffic or conversion uplift claimed from deployment. Verification documentation is
+follow-up only and does not change the served application.
