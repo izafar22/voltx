@@ -38,7 +38,7 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T017 | Selected technical changes | SEO-T011 | 15–21 conditional | PLANNED |
 | SEO-T018 | Approved commercial page implementation | SEO-T013, SEO-T011 | 15–21 conditional | DONE (selected staging copy) |
 | SEO-T019 | Approved editorial implementation | SEO-T014 | 15–26 conditional | PLANNED |
-| SEO-T020 | Authorized local presence changes | SEO-T015 | 22–26 conditional | PLANNED |
+| SEO-T020 | Authorized local presence changes | SEO-T015 | 22–26 conditional | IN_PROGRESS (hours only) |
 | SEO-T021 | Approved conversion/measurement pilot | SEO-T012, SEO-T013 | 22–26 conditional | PLANNED |
 | SEO-T022 | Selected release and live verification | SEO-T011 | 15–26 conditional | DONE (T018 staging only) |
 | SEO-T023 | Manual weekly reports and checkpoint reconciliation | SEO-T002, SEO-T003 | weekly after activation | PLANNED |
@@ -365,3 +365,8 @@ Earlier started/pending notes are historical. Production remains separately gate
 Owner visual staging acceptance 2026-11-29: “seems good lets continue” accepts
 staging presentation, not production promotion. T015 started on satisfied T004/T008
 inputs; actual profile/eligibility fields pending, no T020 live action activated.
+
+
+Owner authorised verified-profile hours-only T020 tranche on 2026-11-29 following
+concrete T015 evidence/proposal. Daily 08:00–22:00 submitted, Google review pending;
+no full T015 completion or broader profile changes inferred. See validation.md.

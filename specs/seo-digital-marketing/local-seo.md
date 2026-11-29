@@ -179,3 +179,19 @@ Owner factual confirmation is not an instruction to Save. T020 remains unactivat
 Preserve verified entry and pending phone/chat edits; no resubmission or support
 message. Review official duplicate-handling guidance before proposing a specific
 operation on the unverified entry. Signage/name continuity still unresolved.
+
+
+## Authorised hours submission — 2026-11-29
+
+Owner “ok lets proceed” after exact verified-listing hours proposal authorises T020
+hours-only submission. Selected verified Jamia Nagar profile under owner-designated
+account, changed Open with no main hours to Open with main hours, entered and checked
+all seven daily intervals 08:00–22:00, then saved once. Google displayed Pending
+with Monday–Sunday 08:00–22:00 and “usually takes up to 10 minutes” review notice.
+Submission verified, approval/public publication not yet verified; do not infer
+approval after elapsed time. Existing phone/chat delayed pending notices remain.
+No other profile fields, duplicate entry, support submission, name/signage, service
+area, website or production application changed. T020 IN_PROGRESS for this hours-only
+tranche pending Google approval/public recheck; wider local work remains separate.
+No credentials/session URLs/private account IDs saved; documentation diff check
+passed. Next: recheck hours review/public state, do not resubmit while pending.
