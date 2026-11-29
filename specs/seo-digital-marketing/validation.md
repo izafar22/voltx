@@ -466,3 +466,15 @@ content-briefs.md revision 2. Owner technical review and mapping/publication rem
 required, not inferred. No content/CMS/profile/production mutation in this tranche.
 Checks: document links, privacy/unknown state and git diff --check; no application
 tests for documentation-only drafts. Current-head CI tracked separately.
+
+
+## Ads location dependency evidence — 2026-11-29
+
+Owner returned signed in; live read-only location associations now inspected.
+Account source: All locations selected; two enabled location assets (Jamia Nagar
+shop and “RUSH — India”). EV Charger Repair Performance Max campaign scoped
+view: shop asset only under enabled filter. See local-seo.md for limits and next
+action. Earlier access blocker no longer prevents this sampled inspection.
+Second asset identity remains unverified; do not infer safe duplicate deletion.
+No external setting changed, no private IDs/metrics retained. Documentation-only
+verification: reviewed diff and git diff --check; application tests not run.

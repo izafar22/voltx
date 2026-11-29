@@ -320,3 +320,28 @@ or browser protection disabled. Actual location-asset dependency remains UNKNOWN
 not absent. Prior GBP All locations link remains verified evidence, owner Delhi NCR
 statement is geographic intent, not a full campaign/asset audit. Duplicate removal
 stays deferred until authorised access/evidence resolves this risk.
+
+
+## Ads dependency audit resumed — 2026-11-29
+
+Supersedes the access-only checkpoint above. After owner sign-in/manual access
+resolution, read-only Assets → Associations → Location inspection reached the
+existing linked Ads account. Account view, enabled filter: Business Profile source
+uses “All locations selected”; an enabled campaign association also exists. The
+location asset table contains two enabled rows: rushx at the Jamia Nagar shop
+address and “RUSH — India”. Campaign-scoped view for “EV Charger Repair”
+(Performance Max) contains the shop location only under the enabled filter.
+
+This is evidence of existing location dependencies, not proof that the second
+asset is the unverified same-business profile: the name differs and no stable
+profile identity was matched. Enabled association is not proof of current ad
+serving. Removed/disabled assets, other campaign statuses and historical mapping
+were not exhaustively audited. Owner-reported Delhi NCR targeting was not
+independently checked in campaign geography settings. No private account IDs,
+financial/performance metrics or authenticated URLs retained in Git.
+
+Next action: identify the “RUSH — India” source profile and review whether the
+account should intentionally use only the verified shop before duplicate cleanup.
+No location source, campaign, budget, link or profile changed; duplicate removal
+remains deferred and requires exact-target approval. Advertiser verification UI
+shows a 28 December 2026 deadline; no identity documents submitted.
