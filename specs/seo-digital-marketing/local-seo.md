@@ -1,0 +1,87 @@
+# RushX local SEO plan — revision 1, 2026-11-29
+
+T015 IN_PROGRESS. Owner accepted rendered staging copy (“seems good lets continue”)
+and authorised continued planning. This does not authorise profile edits, a new
+listing, review outreach, public publication or production deployment. Existing
+canonical business facts: [design section 2](design.md#2-evidence-and-uncertainty).
+No second business-fact tracker or new account created.
+
+## Observed versus unresolved
+
+- Owner-confirmed shop/visits, daily hours and Delhi NCR pickup suggest a possible
+  hybrid model, not automatic verified eligibility. Permanent signage, staffed
+  reception during stated hours, actual listing identity and map pin remain unknown.
+- Owner reports existing GBP access. No profile opened or verification/role status
+  inspected in this tranche. No credential or permission requested.
+- Focused public web queries `"RushX" "Jamia Nagar" charger repair` and
+  `"evchargerrepair.in" "Rush" Google business` returned no results through this
+  provider. This is not proof no GBP/citation exists, no Maps visibility or rank zero.
+- No purpose-built GBP connector available in this session. Owner requested to share
+  the existing public Maps/GBP link and confirm permanent signage and reception
+  staffing. Pending reply is neither consent for edits nor ineligibility.
+- Staging verified copy is not production publication. Future profile website link
+  must use the production domain, never staging. Production business-copy consistency
+  must be rechecked after a separately selected production release.
+
+## Eligibility and consistency checks before proposed edits
+
+| Priority | Check | Acceptance / proposed action |
+|---|---|---|
+| 1 | Identify existing listing | Open owner-supplied public link; compare name/address/contact, check duplicate candidates without creating/deleting/merging a profile |
+| 1 | Storefront/hybrid evidence | Confirm permanent sign and staff/customer reception at real shop during posted hours. Hybrid is proposed only if actual model and Google guidance fit; pickup alone does not prove every eligibility detail |
+| 1 | Business name | Match actual consistent signage/real-world use; RushX versus Rush x spelling needs confirmation. No appended city/service keywords solely for ranking |
+| 1 | Hours | Confirm daily 08:00–22:00 Asia/Kolkata as actual shop reception; website enquiries 24/7 is a separate fact, not 24-hour business hours. Special hours handled when supplied |
+| 1 | Address/map pin | Owner address in design; verify physical entrance/pin, official address formatting and necessary landmark. No invented location/coordinates or NCR satellite shops |
+| 2 | Category/services | Inspect current primary/secondary categories and available Google category choices. Pick most specific truthful repair category; exact eligible category UNKNOWN, do not invent “EV charger repair” as an available category |
+| 2 | Website/contact | Verify production URL and working owner-controlled business contact. Public site WhatsApp is source evidence, not a freshly confirmed main listing phone. Do not expose private personal contact |
+| 2 | Service areas | Record actual pickup coverage as named supported areas after verification. No fake branches or radius promise; use supported Google area fields and limits. Do not auto-fill every NCR district from broad owner coverage |
+| 2 | Photos | Genuine shop/sign/workbench images deferred. Existing illustrative site assets are not proof of premises or completed work; no stock/generated “real workshop” gallery |
+| 3 | Services/description | Draft below requires eligibility/category/fact review before editing. No unsupported warranty, price, repair-success, certification or turnaround claims |
+| 3 | Genuine feedback | Only real customer experiences; neutral request after genuine service, no incentives, fabricated reviews, positive-only selection or employee impersonation. No request sent here |
+| 3 | Citation consistency | Compare known actual profiles/directories after listing identity is verified. Avoid mass submissions; correct verified inconsistent records through separately authorised actions |
+
+## Proposed business description (review only)
+
+“RushX is an independent, multi-brand EV charger repair service in Jamia Nagar,
+New Delhi, serving Delhi NCR. We assess chargers used with e-rickshaws, electric
+scooters, cars and trucks. Inspection helps establish the fault and repair
+feasibility; proposed work and quotations are shared for approval before repair.
+Customers can visit our shop or arrange pickup within Delhi NCR. Model compatibility,
+parts and safe testing determine repair acceptance. Manufacturer authorisation is
+not claimed.”
+
+Description intentionally contains no URL, price offer, fabricated results or
+24-hour staffing claim. Owner must review actual profile facts/category and exact
+text before use. Hours/address belong in their structured fields, not business name.
+No Product inventory, ratings or review markup manufactured for search features.
+
+## Sources and safeguards
+
+Official Google sources checked 2026-11-29:
+- [Represent your business accurately](https://support.google.com/business/answer/3038177):
+  real-world name/location, permanent signage for visible addresses and staffed
+  reception during stated hours for the discussed storefront/hybrid model.
+- [Service-area and hybrid profile guidance](https://support.google.com/business/answer/9157481):
+  address plus service area when receiving customers and serving an area; supported
+  named area entry, up to 20 areas and general driving-distance guidance. Do not
+  silently treat broad Delhi NCR coverage as an approved Google service-area list.
+- [Local ranking guidance](https://support.google.com/business/answer/7091):
+  relevance, distance and prominence affect results; accurate information does not
+  guarantee first-page/Maps coverage across NCR or a Google endorsement.
+
+No detailed eligibility conclusion is a legal determination or account audit.
+No profile edit, verification request, listing creation, review request, message,
+subscription or spend performed. Only non-sensitive plan/availability evidence in Git.
+
+## Next action and measurement
+
+Owner provides existing profile link and signage/staffing confirmation. Then inspect
+public profile and, only through the authorised account/session, available read-only
+identity/status facts. Proposed changes must list exact before/after fields for
+owner review; T020 is not activated by T015 research. Preserve current listing,
+review history and access controls; resolve duplicates only with separate authority.
+
+GBP aggregate performance (M12) remains NOT AVAILABLE to this run. Local pack ranks
+remain UNKNOWN, separate from organic web and GSC average position. Compare source
+windows/filters and privately approved retention before any metric extraction.
+Current website rankings, lead attribution and optional M17/M18 status unchanged.

@@ -344,3 +344,17 @@ SEO tasks are complete. T005/T006/T009/T012 gaps remain open; cases/images defer
 Next: owner visual staging review and separately scoped next SEO tranche. No ranking,
 traffic or conversion uplift claimed from deployment. Verification documentation is
 follow-up only and does not change the served application.
+
+
+## 2026-11-29 — owner staging acceptance and T015 local plan
+
+Owner “seems good lets continue” accepts staging presentation and authorises next
+planning tranche. [Local plan](local-seo.md) records owner model versus unresolved
+hybrid eligibility/signage/staffing/profile identity, exact public searches (no
+results, not absence proof), official Google sources, consistency gates and proposed
+business description. Existing public Maps/GBP link and staffing/signage confirmation
+requested. No private GBP read, edits, new/duplicate listing, outreach or production
+promotion. T015 IN_PROGRESS; M12 unavailable. No additional deployment performed.
+Documentation verification: relative links, task status, git diff --check; no app
+suites for plan-only changes. PR #90 includes the prior staging checkpoint plus
+local planning; CI reported separately.

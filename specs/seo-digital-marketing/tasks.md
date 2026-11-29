@@ -33,7 +33,7 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T012 | Enquiry qualification and attribution design | SEO-T003, SEO-T004 | 4–10 | IN_PROGRESS |
 | SEO-T013 | Commercial page copy and UX specifications | SEO-T010, SEO-T008 | 8–14 | PLANNED |
 | SEO-T014 | Repair-focused editorial briefs | SEO-T007, SEO-T010, SEO-T008 | 8–14 | PLANNED |
-| SEO-T015 | Local eligibility and presence plan | SEO-T004, SEO-T008 | 8–14 | PLANNED |
+| SEO-T015 | Local eligibility and presence plan | SEO-T004, SEO-T008 | 8–14 | IN_PROGRESS |
 | SEO-T016 | Legitimate link and citation opportunity research | SEO-T007, SEO-T008 | 10–20 | PLANNED |
 | SEO-T017 | Selected technical changes | SEO-T011 | 15–21 conditional | PLANNED |
 | SEO-T018 | Approved commercial page implementation | SEO-T013, SEO-T011 | 15–21 conditional | DONE (selected staging copy) |
@@ -189,7 +189,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: content-strategy.md or populated editorial briefs.
 
 ### SEO-T015 — Local eligibility and presence plan
-- Status: PLANNED. Proposed role(s): Owner: facts/account; Codex: read-only plan.
+- Status: IN_PROGRESS (2026-11-29: local-seo.md prepared; actual profile/signage/staffing evidence pending). Proposed role(s): Owner: facts/account; Codex: read-only plan.
 - Requirements: REQ-SEO-008.
 - Hard predecessors: SEO-T004, SEO-T008.
 - External gates: D08 ownership/eligibility; no profile edits.
@@ -360,3 +360,8 @@ production promotion, tracking, new routes or infrastructure changes authorised.
 Staging completion checkpoint 2026-11-29: T018 and selected T022 staging tranche
 verified at 8ed76435a0f14fd8969192b41f7893a75261bbeb; details/limits in validation.md.
 Earlier started/pending notes are historical. Production remains separately gated.
+
+
+Owner visual staging acceptance 2026-11-29: “seems good lets continue” accepts
+staging presentation, not production promotion. T015 started on satisfied T004/T008
+inputs; actual profile/eligibility fields pending, no T020 live action activated.
