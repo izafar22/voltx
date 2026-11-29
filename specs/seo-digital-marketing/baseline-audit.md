@@ -239,3 +239,48 @@ handling, fixed source-window baseline, robots exclusion review and remaining
 representative URL evidence. M01–M04 are accessible/observed, not a durable numeric
 baseline; M05 has scoped index evidence. No private metrics are fabricated or lost
 behind a false completion status.
+
+
+## Performance/search recheck — 2026-11-29, 17:19–17:21 IST
+
+Latest owner progression authorizes public measurement/research continuation.
+Mobile PSI default settings match earlier display: Moto G Power, Lighthouse 13.6.0,
+Slow 4G, initial single-page load, HeadlessChromium 157.0.8103.38. Datacenter/release
+revision unknown; no live release check. New publicly observed UI samples:
+
+| URL/report | Capture shown | Score/FCP/LCP/TBT/CLS/Speed Index |
+|---|---|---|
+| [Home A](https://pagespeed.web.dev/analysis/https-evchargerrepair-in/pcbqjnxwbjevy74yjq6daq?form_factor=mobile) | 17:19 IST | 69 / 2.0 s / 10.2 s / 140 ms / 0.044 / 4.5 s |
+| [Home B](https://pagespeed.web.dev/analysis/https-evchargerrepair-in/1hk44jva895y26bxaqa751?form_factor=mobile) | Still 17:19; report 17:20:18 | Same displayed metrics as A |
+| [Home C](https://pagespeed.web.dev/analysis/https-evchargerrepair-in/2im0gm82eaoxcp2a18xfnp?form_factor=mobile) | Still 17:19; report 17:20:38 | Same displayed metrics as A |
+| [Services](https://pagespeed.web.dev/analysis/https-evchargerrepair-in-services/ummscq6tutjv3z9syfqsf7?form_factor=mobile) | 17:20 IST | 71 / 1.8 s / 9.8 s / 100 ms / 0.001 / 4.1 s |
+
+Distinct report links do not establish distinct captures. Home B/C independence
+remains unverified; no median claimed and T006 remains IN_PROGRESS. Do not blend
+morning/afternoon samples into a controlled baseline with an unknown served revision.
+Home field view remained URL-level Failed, LCP 3.5 s, CLS 0, INP unavailable;
+services field view remained No Data. Historic field scope/window boundaries still
+not established beyond displayed latest 28-day period.
+
+Home C expanded LCP breakdown identifies the workshop hero image. Displayed subparts:
+TTFB 0 ms, resource delay 2,210 ms, load duration 600 ms, render delay 10 ms.
+These diagnostic phase timings are recorded as displayed, not summed/relabelled as
+the simulated 10.2 s metric. Image snippet already shows loading=eager,
+fetchpriority=high, responsive srcset/sizes. Discovery audit lists initial-document
+discoverability text, but inspected raw HTTP previously showed React shell; without
+trace/indicator validation this does not prove server initial-HTML discovery.
+Proposed investigation: actual request initiator/critical path, blocking CSS/fonts,
+JS execution and image selection, before selecting an approved fix. No trace exported.
+One document-latency insight displayed Error; no successful latency result inferred.
+
+Google observation: exact `EV charger repair Delhi`, signed-out IAB, English/India
+URL parameters, default desktop browser. Page heading Delhi, footer Patna Rural.
+Selecting the visible New Delhi area option changed the exact query to
+`EV charger repair near New Delhi, Delhi`; footer then Bhagalpur, Bihar (IP).
+Therefore no controlled exact-query Delhi observation was achieved. No personal
+location permission, home address, spoofed location or account change used. No
+organic/local-pack position or absence-through-depth recorded. Directory/workshop,
+training, AI overview and local charging-station features appeared; result presence
+is intent research only, not verified competitor service claims or M06 baseline.
+Concrete next route for ranks: approved location-capable provider or documented
+Delhi-controlled manual collector; no paid tool/subscription authorized by this note.

@@ -63,3 +63,15 @@ GSC performance remains separate: source-defined average position is not exact
 keyword rank or a Delhi-local pack position. Search visibility is diagnostic;
 qualified organic enquiries remain the commercial objective. First-page targets
 are objectives, never guarantees.
+
+
+## Research completion reconciliation — 2026-11-29
+
+Current tasks.md supersedes earlier progress wording. T007 candidate research and
+T008 claims inventory are scoped DONE against their stated acceptance criteria;
+unknown ranks/volumes and deferred case/images remain explicit, not filled in.
+T009 protocol/cohort and T010 draft page mapping are now IN_PROGRESS. Actual
+cohort/mapping approval, controlled ranks and technical review of publishable copy
+remain outstanding. Research completion is not publication or implementation approval.
+Draft map: [keyword-page-map.csv](keyword-page-map.csv), one proposal per keyword;
+register assignments remain UNASSIGNED pending review.

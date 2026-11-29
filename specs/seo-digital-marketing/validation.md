@@ -252,3 +252,18 @@ T012 IN_PROGRESS; D04/D05 and detailed review/maturity rules unresolved. T005–
 remain IN_PROGRESS; no optional case evidence or target approval fabricated.
 Checks: documentation diff/status/links and approved requirements unchanged. No
 app tests for design-only changes; current-head CI tracked separately. No rollout.
+
+
+## 2026-11-29 — repeat evidence and scoped research completion
+
+Public PSI/search recheck recorded in baseline: home/services current sample,
+three home report links but repeated capture; no independent median. Google area
+selector altered query and location remained inconsistent; ranks UNKNOWN. T006
+IN_PROGRESS. Reconciled T007/T008 against actual acceptance: candidate research and
+claim classification complete, not successful ranking or case verification.
+Unmeasured ranks are T009 work; deferred optional case material blocks case claims
+only. T009/T010 IN_PROGRESS with cohort/protocol and canonical draft map; no target
+approval or assignment inferred. Owner prioritisation question pending at drafting.
+Checks: CSV stable-ID/map referential integrity, unknown ranks/unassigned pages,
+26-task/status consistency, unchanged requirements, documentation diff check.
+No application tests locally for evidence-only changes. No deployment or live data.

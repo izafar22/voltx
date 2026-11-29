@@ -7,7 +7,7 @@ Prepared 2026-11-29 (Asia/Kolkata) from [approved requirements](requirements.md)
 
 The owner said “ok lets move ahead to the next stage” after the concrete strategy review packet. This is recorded as acceptance of strategy direction for task planning and authorization to prepare this backlog. Subsequent owner “ok proceed” accepted this task plan for the initial public-only T001–T004 tranche; see validation.md for provenance. It is not approval of unresolved operational defaults, merge, publication, accounts, private collection, code implementation or deployment. Independent strategy review has not been supplied. PR #89 is still open; no merge is performed here.
 
-Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. T005 is IN_PROGRESS after authenticated access and T006 IN_PROGRESS following owner continuation; T007 is IN_PROGRESS with candidate-only research and T008 with claims assessment; T012 is IN_PROGRESS on its satisfied T003/T004 prerequisites; other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
+Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. T005 is IN_PROGRESS after authenticated access and T006 IN_PROGRESS following owner continuation; T007/T008 are DONE for research/assessment; T009/T010 are IN_PROGRESS on proposals; T012 is IN_PROGRESS on its satisfied T003/T004 prerequisites; other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
 
 ## Owners, states and evidence rules
 
@@ -25,10 +25,10 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T004 | Business facts and reviewer confirmation | SEO-T001 | 1–3 | DONE |
 | SEO-T005 | Authorized GSC indexing and search baseline | SEO-T003 | 2–5 | IN_PROGRESS |
 | SEO-T006 | Mobile and performance baseline | SEO-T002 | 2–5 | IN_PROGRESS |
-| SEO-T007 | Keyword, intent and competitor research | SEO-T002, SEO-T004 | 4–7 | IN_PROGRESS |
-| SEO-T008 | Trust and claims evidence assessment | SEO-T002, SEO-T004 | 4–7 | IN_PROGRESS |
-| SEO-T009 | Primary keyword register and rank protocol | SEO-T007 | 6–10 | PLANNED |
-| SEO-T010 | Canonical page mapping and research-backed design checkpoint | SEO-T007, SEO-T008 | 8–10 | PLANNED |
+| SEO-T007 | Keyword, intent and competitor research | SEO-T002, SEO-T004 | 4–7 | DONE |
+| SEO-T008 | Trust and claims evidence assessment | SEO-T002, SEO-T004 | 4–7 | DONE |
+| SEO-T009 | Primary keyword register and rank protocol | SEO-T007 | 6–10 | IN_PROGRESS |
+| SEO-T010 | Canonical page mapping and research-backed design checkpoint | SEO-T007, SEO-T008 | 8–10 | IN_PROGRESS |
 | SEO-T011 | Prioritized findings and scoped change selection | SEO-T002, SEO-T006, SEO-T010 | 8–14 | PLANNED |
 | SEO-T012 | Enquiry qualification and attribution design | SEO-T003, SEO-T004 | 4–10 | IN_PROGRESS |
 | SEO-T013 | Commercial page copy and UX specifications | SEO-T010, SEO-T008 | 8–14 | PLANNED |
@@ -117,7 +117,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: technical-findings.md and validation.md; safe performance aggregates.
 
 ### SEO-T007 — Keyword, intent and competitor research
-- Status: IN_PROGRESS (2026-11-29: 16 candidate terms and five directly inspected providers; controlled Google observations and target approval outstanding). Proposed role(s): Codex researcher; owner confirms service relevance.
+- Status: DONE for candidate research (2026-11-29: source/intent/settings/unknowns recorded; controlled ranks and cohort approval belong to T009, not research completion). Proposed role(s): Codex researcher; owner confirms service relevance.
 - Requirements: REQ-SEO-004.
 - Hard predecessors: SEO-T002, SEO-T004.
 - External gates: D01/D06 before target approval; evidence tool permissions.
@@ -126,7 +126,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: keyword-research.csv and competitor-analysis.md when populated.
 
 ### SEO-T008 — Trust and claims evidence assessment
-- Status: IN_PROGRESS (2026-11-29: claims/source inventory recorded; permitted real-case/shop evidence and specific technical review pending). Proposed role(s): Owner/technical reviewer: evidence; Codex: inventory.
+- Status: DONE for claims assessment (2026-11-29: all claims classified; case/images deferred and excluded. Specific future copy/case review remains a publication gate). Proposed role(s): Owner/technical reviewer: evidence; Codex: inventory.
 - Requirements: REQ-SEO-009/018.
 - Hard predecessors: SEO-T002, SEO-T004.
 - External gates: D07 permissions and technical review; no customer PII.
@@ -135,16 +135,16 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: [trust-claims-assessment.md](trust-claims-assessment.md) and validation.md.
 
 ### SEO-T009 — Primary keyword register and rank protocol
-- Status: PLANNED. Proposed role(s): Owner: approve cohort/objectives; Codex: register.
+- Status: IN_PROGRESS (2026-11-29: protocol/cohort proposal; owner target decision and reproducible rank configuration pending). Proposed role(s): Owner: approve cohort/objectives; Codex: register.
 - Requirements: REQ-SEO-002/004/013.
 - Hard predecessors: SEO-T007.
 - External gates: D02/D06/D10 and fixed-cohort approval before target measurement claims.
 - Work: Define stable query/config IDs and all required register fields; propose primary/secondary set for owner review. Link safe rank observations, cohort version, depth, landing reference and availability.
 - Acceptance: Owner decision/provenance recorded before calling a term primary. Baseline/current/best are derived from same-config history; organic/local-pack separate; unknown versus outside-depth distinguished.
-- Evidence: keyword-research.csv, metrics rank observations and approved mapping references. Preparatory [rank-measurement-protocol.md](rank-measurement-protocol.md) is unapproved; T009 remains PLANNED.
+- Evidence: keyword-research.csv, metrics rank observations and approved mapping references. Preparatory [rank-measurement-protocol.md](rank-measurement-protocol.md) is unapproved; T009 is IN_PROGRESS.
 
 ### SEO-T010 — Canonical page mapping and research-backed design checkpoint
-- Status: PLANNED. Proposed role(s): Codex: mapping; owner/reviewer: design decisions.
+- Status: IN_PROGRESS (2026-11-29: candidate-only draft map prepared; target/mapping review pending). Proposed role(s): Codex: mapping; owner/reviewer: design decisions.
 - Requirements: REQ-SEO-005/006/007.
 - Hard predecessors: SEO-T007, SEO-T008.
 - External gates: D01/D07 and reviewed clusters; new routes/architecture require design review.

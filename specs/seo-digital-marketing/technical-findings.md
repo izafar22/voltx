@@ -68,3 +68,10 @@ See baseline authenticated follow-up. Crawled-currently-not-indexed public examp
 need content/index investigation, not automatic request-indexing or route changes.
 Services discovery metadata reports a temporary sitemap processing error despite
 indexed status; scope/freshness investigation remains. No source anomaly was fixed.
+
+
+F008 recheck at 17:19–17:21 IST: new mobile lab samples home LCP 10.2 s/services
+9.8 s; homepage hero identified as LCP element and already eager/high priority.
+Repeat links reused the displayed capture, so no three-run median. Critical-path
+trace needed before implementation; see dated baseline. Do not prescribe adding
+existing loading attributes or claim precise root cause from savings estimates.
