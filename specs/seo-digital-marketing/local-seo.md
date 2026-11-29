@@ -85,3 +85,21 @@ GBP aggregate performance (M12) remains NOT AVAILABLE to this run. Local pack ra
 remain UNKNOWN, separate from organic web and GSC average position. Compare source
 windows/filters and privately approved retention before any metric extraction.
 Current website rankings, lead attribution and optional M17/M18 status unchanged.
+
+
+## Owner signage update — 2026-11-29
+
+Canonical new fact/provenance is in design.md: current sign “Care Services”; planned
+replacement “RushX | Care Services”; no installed permanent RushX signage yet.
+Earlier signage UNKNOWN is superseded by this owner report, not independent imagery.
+Do not present planned branding as current or declare RushX storefront/hybrid
+eligibility verified. Need existing public profile link and continuity/real-world
+name evidence before recommending rebrand versus any other listing action. Do not
+create a duplicate or rename an existing Care Services listing without review.
+A pipe separator/planned sign alone does not establish Google's accepted profile
+name; use consistent real-world name and applicable naming guidance. No automatic
+switch to address-hidden service-area profile: actual operating model must fit.
+
+Next: read-only existing-profile review; owner can supply signage evidence after
+installation. Staffing confirmation remains pending. Organic website work can
+continue with truthful facts; no GBP edit or website-brand change performed here.

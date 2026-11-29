@@ -358,3 +358,11 @@ promotion. T015 IN_PROGRESS; M12 unavailable. No additional deployment performed
 Documentation verification: relative links, task status, git diff --check; no app
 suites for plan-only changes. PR #90 includes the prior staging checkpoint plus
 local planning; CI reported separately.
+
+
+### Owner signage checkpoint — 2026-11-29
+
+Owner reports current Care Services board and planned RushX | Care Services
+replacement; no permanent RushX sign yet. Canonical design/local-plan evidence
+updated. Official Google representation guidance rechecked; naming/eligibility
+remain unresolved, no profile edit or duplicate created. git diff --check passed.
