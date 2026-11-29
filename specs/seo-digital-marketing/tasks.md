@@ -344,3 +344,14 @@ T023 reports weekly after activation using available data; it need not wait for 
 ## Verification of this planning change
 
 Documentation-only: validate every task ID, reference, predecessor, topological order, selected-release candidate edges, 14-workstream coverage, links, authorization/status boundaries, original local-edit preservation and git diff whitespace. Relevant application/SEO tests are planned in future affected tasks, not claimed executed by this document. No operational data or secrets are included. CI evidence is tied to the exact PR head separately.
+
+
+## Owner-selected staging tranche — 2026-11-29
+
+Owner merge/staging instruction accepts design section 14 and primary-v1 /services
+mapping. T010 primary subset and T013 exact copy have owner review; broader secondary
+mapping remains IN_PROGRESS. T011 selects only T018 commercial copy; performance
+and rank gaps remain open and are not release fixes. T018 IN_PROGRESS, selected T022
+predecessor = T018. This explicit selection supersedes the earlier proposed-day
+windows for this approved copy scope, without activating unrelated tasks. No
+production promotion, tracking, new routes or infrastructure changes authorised.

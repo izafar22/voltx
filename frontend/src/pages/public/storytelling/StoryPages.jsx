@@ -39,20 +39,22 @@ export function HomeStory() {
     <div className="rx-wrap rx-story-home">
       <section className="rx-story-hero">
         <div>
-          <p className="rx-eyebrow">Independent EV charger repair enquiries</p>
+          <p className="rx-eyebrow">EV charger repair in Delhi NCR</p>
           <h1>
             Repair when possible.
             <br />
             <em>Replace when necessary.</em>
           </h1>
           <p className="rx-lead">
-            A charging fault doesn’t always mean replacing the charger. RushX
-            assesses multi-brand EV chargers and electronics to find a
-            technically sound next step.
+            RushX repairs and assesses EV chargers used with e-rickshaws, electric
+            scooters, cars and trucks. Visit our Jamia Nagar shop or request free
+            pickup within Delhi NCR. We assess the charger and explain the proposed
+            work before you approve a repair. Repair feasibility depends on the
+            model, fault, parts and safe testing.
           </p>
           <div className="rx-actions">
             <RepairLink />
-            <TextLink to="/services">Explore our services</TextLink>
+            <TextLink to="/services">Explore charger repair services</TextLink>
           </div>
         </div>
         <StoryImage asset="hero" priority />
@@ -67,8 +69,9 @@ export function HomeStory() {
             <h2 id="home-services-title">From the charger to the circuit.</h2>
           </div>
           <p>
-            Share the model and symptoms first. We confirm compatibility before
-            accepting equipment.
+            Tell us the vehicle type, charger brand/model if known, and what has
+            gone wrong. We confirm the next assessment step before you send
+            equipment or arrange pickup.
           </p>
         </div>
         <div className="rx-story-preview-grid">
@@ -100,9 +103,11 @@ export function HomeStory() {
             Approve the next step.
           </h2>
           <p>
-            Technical acceptance comes first. After inspection, review the
-            proposed scope and quotation before authorizing work. Repair and
-            testing follow the agreed scope.
+            Share the fault, review the assessment and quotation, and approve the
+            proposed work before repair. We keep you informed through the repair
+            workflow, with WhatsApp updates where enabled and consented to, and
+            repair progress in your account. Testing and return arrangements
+            follow the agreed scope.
           </p>
           <div className="rx-story-link-row">
             <TextLink to="/how-it-works">See the five steps</TextLink>
@@ -119,11 +124,34 @@ export function ServicesStory() {
     <div className="rx-wrap rx-story-services-page">
       <Intro
         label="RushX / Services"
-        title="Different equipment. A focused assessment."
+        title="EV charger repair services in Delhi NCR"
       >
-        Independent assessment for EV chargers, control boards and supporting
-        electronics. Start with your equipment details, not a replacement order.
+        A charger fault can interrupt your work or daily travel. RushX assesses
+        multi-brand EV chargers and carries out repairs where technically feasible.
+        Share the charger details and symptoms so we can confirm compatibility,
+        inspection and pickup arrangements. An assessment may recommend replacement
+        when repair is unsuitable.
       </Intro>
+      <section className="rx-story-intro" aria-labelledby="vehicle-repair-heading">
+        <h2 id="vehicle-repair-heading">Charger repair by vehicle type</h2>
+        <h3>E-rickshaw charger repair</h3>
+        <p>Repair enquiries for chargers used with e-rickshaws. Tell us the charger
+          brand, model or output rating if known, and describe the fault. We assess
+          the equipment before confirming the repair scope.</p>
+        <h3>Electric scooter charger repair</h3>
+        <p>Assessment of chargers used with electric scooters. Share any indicator
+          changes, charging interruptions or visible damage. We check the reported
+          charger problem; a charging symptom alone does not establish that the
+          charger is the cause.</p>
+        <h3>EV car charger repair</h3>
+        <p>Repair enquiries for compatible EV car charging equipment. Tell us the
+          exact charger model and type so we can confirm what can be inspected and
+          safely tested. Acceptance is specific to the equipment and fault.</p>
+        <h3>EV truck charger repair</h3>
+        <p>We also consider chargers used with electric trucks. Contact us with
+          equipment details before transport so we can confirm assessment, handling
+          and testing options.</p>
+      </section>
       <nav className="rx-service-jumps" aria-label="Service categories">
         {services.map((s) => (
           <a key={s.id} href={`#${s.id}`}>
@@ -153,6 +181,22 @@ export function ServicesStory() {
           </div>
         </section>
       ))}
+      <section className="rx-story-intro" aria-labelledby="pickup-heading">
+        <h2 id="pickup-heading">Free pickup in Delhi NCR, or visit our shop</h2>
+        <p>Customers can visit our Jamia Nagar shop every day from 8 am to 10 pm.
+          Pickup within Delhi NCR has no pickup charge. Contact us to coordinate
+          timing and equipment arrangements before handing over a charger. Return
+          arrangements and any related charges are confirmed separately.</p>
+        <h2>Know the proposed work before you approve it</h2>
+        <p>Inspection helps establish the fault and whether repair is feasible.
+          We explain the proposed scope and quotation for your approval. Repair and
+          testing follow the accepted scope; any warranty terms must be stated in
+          your quotation.</p>
+        <div className="rx-actions">
+          <RepairLink />
+          <TextLink to="/how-it-works">See the repair process</TextLink>
+        </div>
+      </section>
       <aside className="rx-story-safety">
         <Check aria-hidden="true" size={22} />
         <p>

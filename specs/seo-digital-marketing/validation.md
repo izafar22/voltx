@@ -293,3 +293,27 @@ keyword priority. Mapping/copy still pending owner technical review; T010 IN_PRO
 T013 preparatory draft only. No app change, new routes/schema or deployment.
 Checks: diff check, document links, approved primary IDs and requirements unchanged.
 No application suites run for draft-only documentation; CI tracked separately.
+
+
+## 2026-11-29 — owner authorises reviewed copy implementation/merge/staging
+
+Owner “ok lets merge the code and see on the staging” after section 14 review
+packet accepts the primary /services mapping and exact qualified copy, and authorises
+implementation, merge to repair-mvp and automatic staging verification. PR #89 was
+documentation-only at prior head; code added transparently before merge, PR scope
+rewritten to final result. Production is not authorised. Selection: T018 commercial
+copy only, T022 selected predecessor T018; no performance/framework/tracking fix.
+T011 selection is scoped to these copy findings; incomplete performance/rank research
+does not establish or approve technical changes. T010 primary mapping and T013
+section-14 copy reviewed by owner; secondary mapping remains proposed. T018 started;
+verification/CI/staging results follow, never inferred from authorisation.
+Changes preserve public routes/equipment anchors, CTA/auth journey, image disclosure,
+backend/provider gates and design tokens. Shared pickup disclaimer updated consistently.
+
+Local implementation checks: frozen-lockfile dependency installation succeeded;
+`CI=true corepack yarn test --watchAll=false --runInBand` passed 20 suites/208 tests,
+including category/equipment-anchor/CTA regression; `corepack yarn build` compiled
+successfully. git diff --check passed, original checkout preservation fingerprint
+unchanged. No dependency/lockfile change. Staging SSH release check attempted but
+returned Permission denied (publickey); backend service/revision therefore remains
+unverified by SSH. CI and post-merge public staging verification pending.
