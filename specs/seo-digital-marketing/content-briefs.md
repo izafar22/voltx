@@ -74,3 +74,95 @@ first-hand repair experience. No manufactured credentials or Google approval.
 Next: owner technical edits; assign page role in canonical map only after design
 review. T019 content implementation/publication stays PLANNED. Brief preparation
 is not a launched article, indexed page, ranking improvement or completed T014.
+
+
+## Editorial review and concrete draft packet — revision 2, 2026-11-29
+
+Codex editorial review of EB01–03 completed for structure, source boundaries,
+keyword/page overlap and CTA purpose. This is not owner technical sign-off.
+No content in Studio or production changed. T014 remains IN_PROGRESS until
+technical review/page-role decisions; T019 remains PLANNED.
+
+| Brief | Editorial finding | Revised scope / approval still needed |
+|---|---|---|
+| EB01 | Useful informational intent, distinct from transactional services | Draft below limits itself to enquiry preparation; exact checklist reviewed by owner; route/mapping still UNASSIGNED |
+| EB02 | Generic separate article risks overlap with existing repair-first message | Prefer reviewed FAQ/process expansion initially; postpone standalone route until original technical substance exists |
+| EB03 | Facts already confirmed and largely present in staging | Prepare FAQ/process additions below; no new city or pickup landing page; handling/holiday/packaging details remain unknown |
+
+### EB01 review draft — not published
+
+Title proposal: **EV charger not charging? What to share before a repair assessment**
+
+A charging problem does not by itself identify the faulty part. Before arranging
+an assessment, describe what happened and share the charger information you already
+have. This helps RushX understand the enquiry without asking you to open or test
+faulty equipment yourself.
+
+**Information to prepare**
+- Vehicle category: e-rickshaw, electric scooter, car or truck.
+- Charger brand and model, if known. A readable existing label or document can
+  help; do not dismantle equipment or expose wiring to obtain details.
+- What you noticed: for example, charging did not begin, stopped unexpectedly or
+  an indicator changed. Describe observations rather than assuming a diagnosis.
+- When the problem began and any displayed message you already recorded safely.
+- Your general locality so pickup or shop-visit arrangements can be discussed.
+
+Share only photos and details you can obtain safely. Do not open, modify or energise
+faulty equipment to collect information. This guide is for preparing an enquiry,
+not an electrical troubleshooting or repair procedure.
+
+**What happens after an enquiry?**
+RushX reviews the information and confirms the assessment arrangements. Inspection
+helps establish the fault and whether repair is feasible. The proposed scope and
+quotation are shared for approval before repair. Model compatibility, condition,
+parts and safe testing determine what can be accepted; replacement may be advised.
+
+**Arranging assessment in Delhi NCR**
+You can visit the Jamia Nagar shop or arrange free pickup within Delhi NCR. Confirm
+timing and equipment arrangements before handing over a charger. Return arrangements
+and any related charges are confirmed separately.
+
+CTA/link proposals: [Explore repair services](https://evchargerrepair.in/services),
+[see the process](https://evchargerrepair.in/how-it-works), and existing
+[Book a Repair](https://evchargerrepair.in/repairs/new). No form submitted here.
+
+Technical review questions: Is each requested detail useful and non-mandatory where
+unknown? Does this accurately describe assessment/quotation/acceptance? Is any
+category-specific caveat needed? No fault diagnosis, test procedure or manufacturer
+claim should be introduced without a verified source and review.
+
+### EB02 proposed FAQ additions — not published
+
+**Does a charger fault always mean I need a replacement?**
+No. The next step depends on the equipment and the fault. An assessment may identify
+a feasible repair, or recommend replacement when repair is unsuitable. Ask what was
+assessed, what work is proposed and which limitations apply before deciding.
+
+**What should I check in a repair quotation?**
+Ask which work and parts are included, what testing is proposed, how return will be
+arranged and whether any warranty applies. Any warranty scope, duration and exclusions
+must be specified in the quotation. Do not assume a standard price or turnaround.
+
+Owner review must confirm these are questions RushX can answer and what documentation
+is actually supplied; no test certificate, warranty entitlement or savings promised.
+
+### EB03 proposed FAQ additions — not published
+
+**Can I visit RushX instead of arranging pickup?**
+Yes. Customers can visit C-29/184, behind Zakir Nagar Post Office, Jamia Nagar,
+New Delhi 110025. The shop is staffed every day from 8 am to 10 pm. Share your
+charger details first so assessment and any equipment arrangements can be confirmed.
+
+**Is pickup free, and does that include return delivery?**
+Pickup within Delhi NCR has no pickup charge. Timing and equipment arrangements
+must be coordinated. Return arrangements and any related charges are confirmed
+separately; free pickup is not a promise of free return delivery.
+
+**Can I send an enquiry outside shop hours?**
+Online enquiries can be submitted 24/7. Shop reception hours are 8 am to 10 pm
+every day. Website availability does not mean round-the-clock staffing or pickup.
+
+Publication gate: owner approves exact revisions and FAQ/page placement, then
+implement through existing components/Studio as appropriate with relevant checks.
+Keep protected booking/auth routes unchanged, preserve image disclosures, do not
+turn this review packet into a live page or schema claim without that approval.

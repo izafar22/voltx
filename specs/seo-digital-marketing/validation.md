@@ -454,3 +454,15 @@ report populated using existing harness conventions. Source investigation found
 multiple external font CSS paths; no root-cause/gain claim or app fix. Checks:
 relative links, CSV IDs, task count/status, approved requirements unchanged,
 diff/privacy scope. Application suites not run for documentation-only tranche.
+
+
+## Priority batch follow-up — 2026-11-29
+
+Read-only Ads audit attempted; correct identity selected but access stopped at
+Google's ad-blocker screen. No protection disabled, no asset/campaign evidence
+fabricated, no private metrics retained. Editorial review of three briefs completed;
+EB01 concrete enquiry-preparation draft and EB02/03 FAQ drafts added to existing
+content-briefs.md revision 2. Owner technical review and mapping/publication remain
+required, not inferred. No content/CMS/profile/production mutation in this tranche.
+Checks: document links, privacy/unknown state and git diff --check; no application
+tests for documentation-only drafts. Current-head CI tracked separately.

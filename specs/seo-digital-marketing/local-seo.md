@@ -307,3 +307,16 @@ WhatsAppChatLink.jsx and prior public observations. Existing Google in-product
 support link is the intended destination; no email/community post, identity proof,
 screenshot or appeal submitted. Account/session IDs and customer data stay outside
 Git. Support submission needs explicit recipient/purpose authority before sending.
+
+
+## Ads dependency audit access checkpoint — 2026-11-29
+
+Owner continuation authorises read-only Ads location-asset dependency review.
+Official Ads sign-in/account chooser used to select existing business identity.
+Google Ads then displayed “Turn off ad blockers” and said it cannot work while
+an ad blocker is used. No existing Ads account dashboard/assets/campaigns reached.
+No new account, offer, billing, spend, link or campaign change performed; no blocker
+or browser protection disabled. Actual location-asset dependency remains UNKNOWN,
+not absent. Prior GBP All locations link remains verified evidence, owner Delhi NCR
+statement is geographic intent, not a full campaign/asset audit. Duplicate removal
+stays deferred until authorised access/evidence resolves this risk.
