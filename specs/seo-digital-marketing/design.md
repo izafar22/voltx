@@ -74,7 +74,7 @@ verification, and not approval of this complete strategy or public copy.
 |---|---|---|
 | Vehicle categories | RushX handles EV charger repair across e-rickshaws, scooters, cars and trucks | Broad vehicle coverage is not a guarantee that every individual fault/model is repairable. Confirm equipment compatibility, parts, inspection/testing limits and repair feasibility per enquiry; do not infer every power rating, connector, onboard architecture or brand authorization |
 | Facilities | RushX has a physical shop | Public address, hours, customer visitation, genuine permitted images and applicable GBP eligibility remain to be established |
-| Logistics | Pickup service is provided | Confirm serviceable pickup areas, availability, booking process, charges and transport constraints before making detailed promises; no free, immediate or universal-doorstep claim |
+| Logistics | Pickup service is provided; owner subsequently confirms Delhi NCR pickup with no pickup charges on 2026-11-29 | Scheduling, equipment-handling constraints and special arrangements unspecified; no immediate/same-day/24-hour or nationwide pickup promise |
 | Geography | Delhi NCR is the current target market | No expansion beyond Delhi NCR; specific area availability/limitations still need recording |
 | Customer communication | Existing transparent workflow provides consistent WhatsApp updates at repair lifecycle stages | Owner-reported operation; no new live message or runtime test. Preserve consent, current event/template contracts, delivery limitations and dashboard fallback; do not promise guaranteed delivery of every message |
 
@@ -95,24 +95,26 @@ statements describe the earlier evidence boundary and are superseded only as bel
 |---|---|---|
 | Business name | Owner supplied “Rush x”; repository branding is RushX | Confirm exact real-world/GBP display spelling before any listing edit; no keyword-stuffed rename |
 | Public shop address | C-29/184, behind Zakir Nagar Post Office, Jamia Nagar, New Delhi 110025 | Owner-reported business address; no coordinates, map pin, signage or postal/GBP verification performed |
-| Shop visiting hours | 08:00–22:00, Asia/Kolkata | Days of operation, weekly closures and holiday exceptions not specified; do not silently assert seven-day opening |
+| Shop visiting hours | Every day, 08:00–22:00, Asia/Kolkata; daily operation explicitly confirmed by owner on 2026-11-29 | Special/holiday exceptions not supplied; no 24-hour shop/staffing claim |
 | Website hours | Website available 24/7 | Describe online enquiry availability, not 24/7 staffed repair/pickup/support, emergency response or a measured uptime SLA |
 | Customer visits | Customers can visit the physical shop | Appointment requirements and any intake restrictions remain unspecified |
 | Technical content reviewer | Owner will verify technical content | Nomination is confirmed; specific articles/claims still require actual review. No credential/certification/expertise claim invented |
 | GSC and GBP | Owner confirms access to both, associated with the already-public business contact rushx779@gmail.com | Property/profile identifiers, role/verification status and agent read access not established; no account opened, credential collected or permission/configuration changed |
 
 This partially resolves D01/D02/D07/D08 inputs: address/visits, hours window,
-reviewer nomination and owner platform access. It does not resolve pickup coverage,
-charges/handling, weekday/holiday hours, GBP eligibility/profile accuracy or D03–D05
-lead/attribution/privacy decisions. T004 remains blocked only on its unresolved
-scope, rather than repeatedly requesting facts already provided. Specific read-only
+reviewer nomination and owner platform access. A further 2026-11-29 reply explicitly
+confirms daily operation, Delhi NCR pickup coverage and no pickup charges. Business-
+fact intake T004 is now complete as owner-reported facts with remaining limitations
+labelled; holiday exceptions, scheduling/handling specifics, GBP eligibility/profile
+accuracy and D03–D05 remain subject to their own applicable gates. Specific read-only
 GSC inspection still needs an authorized access path and scope; no password/token
 should be sent in chat or committed. M17/M18 remain disabled.
 
 Proposed local copy direction (not published): “Visit our Jamia Nagar shop, or
-request pickup subject to confirmed arrangements. Shop hours: 8 am–10 pm on
-confirmed operating days. Online enquiries: 24/7.” Days/pickup terms must be finalized
-before a definitive opening-hours/pickup claim is implemented. Link any future real
+request free pickup within Delhi NCR. Shop hours: 8 am–10 pm every day. Online
+enquiries: 24/7.” Pickup timing and equipment arrangements still require coordination;
+this is not a promise of immediate collection or 24/7 staffed service. Publication
+remains separately authorized. Link any future real
 business identity/structured data to this fact record, without duplicating it into
 multiple trackers or confusing source confirmation with platform validation.
 
@@ -138,8 +140,9 @@ Each commercial destination should answer:
 5. What fees, timelines and warranty terms are genuinely known? Otherwise say they
    are confirmed for the quotation; never invent fixed pricing or turnaround.
 6. Where is the service available, where is the physical shop, and how is pickup
-   arranged? The owner confirms a shop and pickup; public address, visits, limits
-   and charges still need confirmation. No free/immediate/nationwide promises.
+   arranged? Owner-confirmed public address, visits, daily hours and free Delhi NCR
+   pickup are recorded in section 2. Confirm timing/equipment arrangements per
+   request; do not add immediate, 24-hour or nationwide service promises.
 7. What clear next step can the customer take, with expectations set before sign-in?
 
 Use accurate descriptive headings and metadata, readable internal links and an
@@ -529,3 +532,17 @@ statements describe pre-activation revisions, not this checkpoint. No implementa
 private collection, publication, account, merge or release approval is inferred.
 The sampled article's Mumbai sentence differs from current FAQ/llms/owner acquisition
 scope; it is an open claims review, not authority to change CMS content.
+
+
+## 12. Owner completion of hours and pickup inputs — 2026-11-29
+
+Direct owner reply: operating days every day; pickup areas Delhi NCR; no pickup
+charges. Canonical facts in section 2 updated, with no inference of pickup timing,
+24-hour staffing, repairs guaranteed or handling capability for every equipment
+size. Shop hours remain 08:00–22:00 daily; online enquiries 24/7. This supports the
+proposed free-pickup statement, superseding earlier “charges/coverage unknown” notes.
+
+T004 owner business-fact/reviewer intake is now complete with unresolved limits
+explicitly qualified, not stalled on invented mandatory questions. Independent shop,
+claim/case evidence, GBP eligibility/identity, GSC access path, privacy and future
+implementation/publication gates remain separate. No account or public page changed.

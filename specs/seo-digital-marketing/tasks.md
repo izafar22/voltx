@@ -7,13 +7,13 @@ Prepared 2026-11-29 (Asia/Kolkata) from [approved requirements](requirements.md)
 
 The owner said “ok lets move ahead to the next stage” after the concrete strategy review packet. This is recorded as acceptance of strategy direction for task planning and authorization to prepare this backlog. Subsequent owner “ok proceed” accepted this task plan for the initial public-only T001–T004 tranche; see validation.md for provenance. It is not approval of unresolved operational defaults, merge, publication, accounts, private collection, code implementation or deployment. Independent strategy review has not been supplied. PR #89 is still open; no merge is performed here.
 
-Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets; none has started. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T003 now record scoped completion and T004 is blocked on missing owner inputs. Other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
+Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets; none has started. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. Other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
 
 ## Owners, states and evidence rules
 
 Roles below are proposed; no unnamed operator/reviewer is assumed available. Owner confirms capacity and any delegated authority before activation. Use existing statuses PLANNED / IN_PROGRESS / BLOCKED / DONE / PARKED. Record blocked reason, responsible role, missing input, next action and last check date; do not claim DONE from a draft artifact. Preserve RA/RC/DA/IC/VP/DV/BM distinctions from requirements. Evidence targets are future populated files/sections, not files created now. No second tracker or state engine.
 
-D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi NCR/workflow facts in design section 2. The owner has supplied public address/visits, shop-hour window, 24/7 website availability, technical-reviewer nomination and GSC/GBP access (design section 2). Pickup terms, operating weekdays/closures, exact property/profile and agent access, qualification/attribution and other detailed decisions remain unresolved. M17/M18 remain optional and disabled. Relative days are planning windows, not calendar commitments or automatic future work. Day 1 starts only after plan/scope activation, not this document commit.
+D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi NCR/workflow facts in design section 2. The owner has supplied public address/visits, shop-hour window, 24/7 website availability, technical-reviewer nomination and GSC/GBP access (design section 2). The owner also confirmed daily shop opening and free Delhi NCR pickup. Exact property/profile and agent access, appointment/handling/scheduling/holiday exceptions, qualification/attribution and other detailed decisions remain unresolved where applicable. M17/M18 remain optional and disabled. Relative days are planning windows, not calendar commitments or automatic future work. Day 1 starts only after plan/scope activation, not this document commit.
 
 ## Sequence and hard dependencies
 
@@ -22,7 +22,7 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T001 | Plan activation and execution checkpoint | — | 1 | DONE |
 | SEO-T002 | Public URL, rendering and funnel baseline | SEO-T001 | 1–3 | DONE |
 | SEO-T003 | Source access inventory and privacy classification | SEO-T001 | 1–3 | DONE |
-| SEO-T004 | Business facts and reviewer confirmation | SEO-T001 | 1–3 | BLOCKED |
+| SEO-T004 | Business facts and reviewer confirmation | SEO-T001 | 1–3 | DONE |
 | SEO-T005 | Authorized GSC indexing and search baseline | SEO-T003 | 2–5 | PLANNED |
 | SEO-T006 | Mobile and performance baseline | SEO-T002 | 2–5 | PLANNED |
 | SEO-T007 | Keyword, intent and competitor research | SEO-T002, SEO-T004 | 4–7 | PLANNED |
@@ -88,15 +88,15 @@ Scoped completion/evidence: [validation.md](validation.md); completion does not 
 Scoped completion/evidence: [validation.md](validation.md); completion does not establish later operational gates.
 
 ### SEO-T004 — Business facts and reviewer confirmation
-- Status: BLOCKED. Proposed role(s): Owner: facts/reviewer; Codex: safe claims inventory.
+- Status: DONE. Proposed role(s): Owner: facts/reviewer; Codex: safe claims inventory.
 - Requirements: REQ-SEO-006/008/009/018.
 - Hard predecessors: SEO-T001.
 - External gates: D01/D07/D08 facts and permissions; no inferred address.
 - Work: Confirm public shop details/visitation/hours, pickup terms/areas, supported charger distinctions, permitted real evidence and technical reviewer. Preserve owner-confirmed vehicle categories/Delhi NCR/WhatsApp workflow as owner-reported.
-- Acceptance: Each claim is confirmed, qualified or UNKNOWN with provenance; no universal repair guarantee, free pickup, all-brand authorization or GBP eligibility inferred. Missing facts block affected claims only.
+- Acceptance: Each claim is confirmed, qualified or UNKNOWN with provenance; no universal repair guarantee, unsupported pickup terms, all-brand authorization or GBP eligibility inferred. Free Delhi NCR pickup is explicitly owner-confirmed, not inferred. Missing facts block affected claims only.
 - Evidence: design.md owner-input/decision references and supporting claims research when populated.
 
-Blocker after 2026-11-29 owner update: pickup coverage/charges/handling, operating days/closures and specific technical evidence/claim review. Address/visits/hour window/reviewer nomination are supplied, not still missing. Updated evidence is in [validation.md](validation.md); no inferred defaults.
+Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 08:00–22:00 shop hours, 24/7 website availability, free Delhi NCR pickup, owner technical-reviewer nomination and owner GSC/GBP access. Remaining case/technical review, profile verification, agent access and specific handling/timing/holiday exceptions are UNKNOWN or separate downstream gates, not fabricated facts. Evidence: [validation.md](validation.md).
 
 ### SEO-T005 — Authorized GSC indexing and search baseline
 - Status: PLANNED. Proposed role(s): Owner: access; Codex: approved read-only analysis.
@@ -334,9 +334,9 @@ T023 reports weekly after activation using available data; it need not wait for 
 ## Current execution checkpoint
 
 - Activation: owner “ok proceed” after the concrete task plan; scoped Day 1 is 2026-11-29 IST. Evidence/provenance: [validation.md](validation.md).
-- Completed: T001 activation, T002 public sample baseline, T003 availability/privacy inventory. Not a completed full audit, analytics foundation, or implementation.
-- Current blocked task: T004 remaining pickup coverage/charges/handling, operating days/closures and technical evidence review. Owner supplied address/visits/shop-hour window/website availability/reviewer nomination; do not re-request those as missing. No fabricated defaults.
-- Other tasks: PLANNED, not activated. T005 private GSC requires scoped read-only authorization; T006 public performance not run; T007/T008 depend on T004 facts.
+- Completed: T001 activation, T002 public sample baseline, T003 availability/privacy inventory and T004 owner business-fact/reviewer intake. Not a completed full audit, analytics foundation, independent premises/capability verification or implementation.
+- No remaining missing owner input blocks the T004 fact inventory. Daily shop opening and free Delhi NCR pickup are now explicit. Downstream technical claim review, account authorization and any task-specific scheduling/handling/holiday questions retain their applicable gates.
+- Other tasks: PLANNED, not activated. T005 private GSC requires scoped read-only authorization; T006 public performance not run; T007/T008 owner-fact predecessor T004 is satisfied; their research scope and technical/claims evidence gates still apply.
 - Evidence: [public baseline](baseline-audit.md), [findings](technical-findings.md), [source/business/validation record](validation.md). HTTP snapshot is linked from baseline.
 - Plan accepted for the initial public tranche only; independent review/PR merge and all future operational scope approvals remain separate. M17/M18 disabled; no scheduler or automatic calendar commitment.
 - Next safe action: resolve outstanding facts/source availability; review findings, then continue specifically authorized tasks without bypassing their gates. No website/account/publishing/outreach/private-data/release change is authorized by the research checkpoint.

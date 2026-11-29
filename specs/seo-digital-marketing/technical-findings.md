@@ -35,3 +35,10 @@ These resolve missing owner inputs only: prior public-page observations remain
 historical evidence, public copy has not changed, and independent shop/profile/
 claim verification is not complete. GSC/GBP owner access is now confirmed as
 owner-reported, not actual agent access or measured source data.
+
+
+Second owner follow-up on 2026-11-29 confirms every-day shop hours and free Delhi NCR
+pickup. F003 now has explicit owner evidence for pickup area/price and F005 for the
+daily hours window, with canonical facts in design section 2. Existing public-page
+wording and baseline snapshots are unchanged. Contextual scheduling/handling and
+claim/profile verification remain separate, not reasons to erase the supplied facts.

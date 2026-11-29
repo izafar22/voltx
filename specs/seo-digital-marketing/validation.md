@@ -18,11 +18,11 @@ and documentation; owner remains decision source. No background schedule is enab
 | SEO-T001 | DONE | Activation, scope, roles, blockers and recovery checkpoint recorded here/tasks.md. No implementation or future task activation inferred |
 | SEO-T002 | DONE for scoped public sample | 20 HTTP observations, 15 sitemap URLs, seven rendered React pages, one rendered Studio article, FAQ answer and signed-out repair-entry boundary. Findings/limitations recorded; not full SEO/Google/CWV/lead audit |
 | SEO-T003 | DONE for availability/privacy inventory | M01–M18 source availability and safe handling below; no private system inspected. Inventory completion does not mean tracking/source access is operational |
-| SEO-T004 | BLOCKED after updated partial reconciliation | Owner has now supplied public address/visits, 08:00–22:00 shop-hour window, 24/7 website availability and reviewer nomination. Remaining: pickup terms/areas/handling, operating days/closures and specific technical evidence/claim review; see dated follow-up below |
+| SEO-T004 | DONE for owner-fact/reviewer intake | Owner supplied address/visits, daily 08:00–22:00 shop opening, 24/7 website availability, free Delhi NCR pickup, technical reviewer nomination and GSC/GBP access. Unknown downstream handling/scheduling/exceptions and actual technical/profile/access verification remain qualified; see dated follow-ups |
 
-Current next action: obtain unresolved business/source inputs; review findings and
+Current next action: review findings and permitted next research scope, establish the authorized source-access path, and
 continue only within authorized task scopes. T005 needs explicit GSC read-only access;
-T007/T008 depend on required business confirmation. Public performance T006 remains
+T007/T008 now have T004 owner-fact intake satisfied, with specific technical review/scope gates retained. Public performance T006 remains
 PLANNED, not performed in this tranche. Code/content/profile/publishing/outreach/
 private-data and release tasks remain unactivated and separately gated. PR #89 is
 still draft; this work does not merge it.
@@ -96,12 +96,15 @@ shop-hour window, 24/7 website availability, owner technical-reviewer nomination
 GSC/GBP access. Canonical details are in design section 2; no account was opened.
 No professional credentials or independent premises verification is inferred.
 
-Still unresolved: pickup coverage/charges/handling; operating weekdays/closures and
-holiday hours; appointment/intake restrictions; actual technical claim/case evidence;
+Further owner reply on 2026-11-29 confirms daily opening, Delhi NCR pickup and no
+pickup charges. T004 fact intake is complete, with those facts recorded canonically
+in design section 2. Still unspecified: equipment handling/scheduling and holiday
+exceptions; appointment/intake restrictions; actual technical claim/case evidence;
 exact GSC property/GBP profile identity, role/eligibility and authorized agent access.
 D01/D02/D07/D08 are partially resolved only for supplied facts. D03–D05 and other
-unresolved decisions retain gates. Do not label T004 DONE merely from nomination;
-its remaining acceptance needs confirmation. Do not repeat the already-answered
+unresolved decisions retain gates. T004 completion records a claim inventory of confirmed/qualified/unknown inputs,
+not a claim that every technical article, facility fact or platform state is independently
+verified. Do not repeat the already-answered
 address/visit/reviewer/account-existence questions as though unanswered.
 
 ## 5. Documentation verification and PR boundaries
@@ -137,3 +140,20 @@ validation of every article. No content, website, maps listing or structured dat
 was published by recording these facts. Checks cover input consistency, links,
 unchanged measured HTTP evidence/requirements, unrelated progress and local edits;
 new-head CI is reported separately in PR #89.
+
+
+## 7. Owner-confirmed daily hours and free pickup — 2026-11-29
+
+Direct owner clarification: shop operates every day; pickup covers Delhi NCR; no
+pickup charges. Canonical section 2 business facts updated. T004 owner-fact intake
+now DONE because required owner facts/reviewer are supplied and other claim limits
+are expressly qualified/UNKNOWN; the acceptance does not require invented handling
+or holiday policies. Earlier blocked checkpoints are historical and superseded.
+
+Free pickup and daily opening are not assumptions. Immediate/24-hour pickup, repair
+success, return-delivery charges, holiday exceptions and every equipment-handling
+scenario are not asserted. No duplicate policy/default or independent verification
+claim. This clarification changes documentation only; no website, GBP, GSC, accounts,
+private data, provider actions or deployment touched. Link/status/input consistency,
+protected baseline/requirements, unrelated tracker/local edits and whitespace are
+checked for this update; exact-head CI remains separate.
