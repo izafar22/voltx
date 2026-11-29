@@ -317,3 +317,164 @@ successfully. git diff --check passed, original checkout preservation fingerprin
 unchanged. No dependency/lockfile change. Staging SSH release check attempted but
 returned Permission denied (publickey); backend service/revision therefore remains
 unverified by SSH. CI and post-merge public staging verification pending.
+
+
+## Verified staging checkpoint — 2026-11-29
+
+PR #89 merged to repair-mvp at `8ed76435a0f14fd8969192b41f7893a75261bbeb`.
+Both head CI jobs passed; integration run
+https://github.com/izafar22/voltx/actions/runs/46276960074 passed test and automatic
+deploy-staging. Public /release.json returned that SHA, branch repair-mvp, run 619.
+Public /api/ returned 200. Deployment job success is pipeline evidence; dedicated
+SSH check failed publickey authentication, so backend SHA/service state was not
+independently verified via SSH. No production deployment performed.
+
+Rendered staging home/services verified in browser: reviewed copy, four vehicle
+headings, public address/daily hours/free pickup and qualified return terms; one H1,
+single expected production canonical and distinct page titles. Services at 375 px
+had no horizontal overflow; screenshot inspected, temporary viewport reset. Direct
+/repairs/new reached /login with phone/Google sign-in, no credentials or submission.
+An initial CTA click did not navigate in this browser; direct route boundary verified
+instead. CI booking-link/destination checks passed; do not call that one browser
+click independently successful. Services left open for owner review.
+
+T018 DONE for selected copy implementation and staging verification. T022 DONE for
+this selected T018 staging tranche only; no production promotion or claim that all
+SEO tasks are complete. T005/T006/T009/T012 gaps remain open; cases/images deferred.
+Next: owner visual staging review and separately scoped next SEO tranche. No ranking,
+traffic or conversion uplift claimed from deployment. Verification documentation is
+follow-up only and does not change the served application.
+
+
+## 2026-11-29 — owner staging acceptance and T015 local plan
+
+Owner “seems good lets continue” accepts staging presentation and authorises next
+planning tranche. [Local plan](local-seo.md) records owner model versus unresolved
+hybrid eligibility/signage/staffing/profile identity, exact public searches (no
+results, not absence proof), official Google sources, consistency gates and proposed
+business description. Existing public Maps/GBP link and staffing/signage confirmation
+requested. No private GBP read, edits, new/duplicate listing, outreach or production
+promotion. T015 IN_PROGRESS; M12 unavailable. No additional deployment performed.
+Documentation verification: relative links, task status, git diff --check; no app
+suites for plan-only changes. PR #90 includes the prior staging checkpoint plus
+local planning; CI reported separately.
+
+
+### Owner signage checkpoint — 2026-11-29
+
+Owner reports current Care Services board and planned RushX | Care Services
+replacement; no permanent RushX sign yet. Canonical design/local-plan evidence
+updated. Official Google representation guidance rechecked; naming/eligibility
+remain unresolved, no profile edit or duplicate created. git diff --check passed.
+
+
+## 2026-11-29 — GBP read-only source verified
+
+Owner signed in. Chrome manager/account chooser and verified Jamia Nagar profile
+inspected; two rushx entries, one verified and one verification-required. Saved
+name/category/address/website/hours/service-area fields and delayed pending
+phone/chat state recorded in local-seo.md. No account/session/private IDs or customer
+analytics retained. No field edits, verification, deletion/merge, support submission,
+review request, provider message or export. Profile existence/access now verified;
+eligibility/branding consistency is not inferred. Owner questions: entry relationship
+and staffed reception hours. T015 IN_PROGRESS; no T020 activation. Documentation
+diff/status/link check only; application suites not run for evidence-only update.
+
+
+Owner follow-up 2026-11-29: both rushx entries represent same business; reception
+staffed daily 08:00–22:00. Canonical design/local plan updated, exact hours proposal
+prepared but not saved. No live profile action/duplicate removal or merge. Diff check
+passed.
+
+
+## Authorised hours submission — 2026-11-29
+
+Owner “ok lets proceed” after exact verified-listing hours proposal authorises T020
+hours-only submission. Selected verified Jamia Nagar profile under owner-designated
+account, changed Open with no main hours to Open with main hours, entered and checked
+all seven daily intervals 08:00–22:00, then saved once. Google displayed Pending
+with Monday–Sunday 08:00–22:00 and “usually takes up to 10 minutes” review notice.
+Submission verified, approval/public publication not yet verified; do not infer
+approval after elapsed time. Existing phone/chat delayed pending notices remain.
+No other profile fields, duplicate entry, support submission, name/signage, service
+area, website or production application changed. T020 IN_PROGRESS for this hours-only
+tranche pending Google approval/public recheck; wider local work remains separate.
+No credentials/session URLs/private account IDs saved; documentation diff check
+passed. Next: recheck hours review/public state, do not resubmit while pending.
+
+
+Hours recheck 2026-11-29: owner-authorised read-only manager inspection shows all
+seven 08:00–22:00 intervals as current, no pending hours label. Phone/chat still
+pending/delayed. No new edits or submission. Official duplicate/removal/edit-status
+guidance reviewed; local plan records next checks and unsent support draft. No
+independent public Maps propagation check, deletion/merge, appeal or support contact.
+Documentation diff check passed.
+
+
+## Unverified-entry inspection — 2026-11-29
+
+Owner authorised read-only duplicate investigation. Selected the unverified
+service-area-style rushx entry, not verified Jamia Nagar. Its owner dashboard states
+“Your business is not visible to customers” and “Not publicly visible”. It lists
+Repair service, business phone/website and broad service areas; no hours. This is
+explicit platform status, not an inference from missing search results. It does
+not establish that a second independent public Maps record exists.
+
+Reviews panel requires verification to get first reviews; no customer reviews
+inspected/copied. Photos panel says photos not visible until verified and displays
+add-cover/add-logo/add-photo prompts, no uploaded media cards in inspected view.
+People/access lists current business account as primary owner; no additional direct
+profile people listed. It also references linked Business Manager administration;
+linked administrators/apps were not fully audited. No private IDs/session URLs or
+individual personal identities retained in Git. Posts/drafts/linked-app content
+not inventoried; do not claim the entry is completely empty or removal risk-free.
+
+Recommendation: retain verified Jamia Nagar profile as canonical; redundant
+unverified account-entry cleanup is more appropriate to investigate than Maps merge
+based on current visibility evidence. Before final removal: check posts/drafts and
+linked access/content; preview exact removal dialog and obtain specific action-time
+owner confirmation for permanent content/manager removal. Do not mark the operating
+business permanently closed, verify the redundant entry, remove the verified shop,
+or promise removal from Maps based on account deletion. No removal/merge, access
+change, verification or support message performed. T015 investigation continues.
+Documentation diff check passed; no application changes/tests for this evidence.
+
+
+## Batched actionable preparation — 2026-11-29
+
+Owner asks to cover multiple steps together; continuation does not authorise
+permanent removal/support sending. Read-only duplicate Posts = No posts yet; account
+Linked accounts = Google Ads linked All locations, no pending requests. Owner says
+ads target Delhi NCR; actual campaign/asset use not inferred. Removal option preview
+only; no deletion, access/campaign change or support submission. Initial generic
+iframe selector became ambiguous after page loaded other frames; observed profile
+iframe selector used for read-only settings navigation. No page scripts mutated.
+Three content briefs, named-area proposal, exact unsent support draft and first
+report populated using existing harness conventions. Source investigation found
+multiple external font CSS paths; no root-cause/gain claim or app fix. Checks:
+relative links, CSV IDs, task count/status, approved requirements unchanged,
+diff/privacy scope. Application suites not run for documentation-only tranche.
+
+
+## Priority batch follow-up — 2026-11-29
+
+Read-only Ads audit attempted; correct identity selected but access stopped at
+Google's ad-blocker screen. No protection disabled, no asset/campaign evidence
+fabricated, no private metrics retained. Editorial review of three briefs completed;
+EB01 concrete enquiry-preparation draft and EB02/03 FAQ drafts added to existing
+content-briefs.md revision 2. Owner technical review and mapping/publication remain
+required, not inferred. No content/CMS/profile/production mutation in this tranche.
+Checks: document links, privacy/unknown state and git diff --check; no application
+tests for documentation-only drafts. Current-head CI tracked separately.
+
+
+## Ads location dependency evidence — 2026-11-29
+
+Owner returned signed in; live read-only location associations now inspected.
+Account source: All locations selected; two enabled location assets (Jamia Nagar
+shop and “RUSH — India”). EV Charger Repair Performance Max campaign scoped
+view: shop asset only under enabled filter. See local-seo.md for limits and next
+action. Earlier access blocker no longer prevents this sampled inspection.
+Second asset identity remains unverified; do not infer safe duplicate deletion.
+No external setting changed, no private IDs/metrics retained. Documentation-only
+verification: reviewed diff and git diff --check; application tests not run.

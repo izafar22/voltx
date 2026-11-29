@@ -775,3 +775,23 @@ Check no duplicate canonical/metadata on navigation and no unintended auth/repai
 regression. Performance fixes stay a distinct measured proposal. Merge/deployment
 remain separately authorised. Until then T010 IN_PROGRESS, T013 PLANNED/preparatory
 draft only; no implementation-stage completion inferred.
+
+
+### Owner branding/signage clarification — 2026-11-29
+
+Current physical sign reads “Care Services”, per owner. There is no permanent RushX
+signboard yet; planned replacement reads “RushX | Care Services”. Replacement is
+planned, not installed or verified. Relationship/rebranding continuity between the
+existing business/profile and RushX needs review before any listing rename/new
+profile/address-display decision. No website rename or deployed-copy change is
+inferred. Staffing during all stated visiting hours remains unconfirmed separately.
+
+
+### Owner profile relationship/reception clarification — 2026-11-29
+
+Owner confirms the verified Jamia Nagar and unverified service-area rushx entries
+represent the same business. Owner also confirms staff receive customers every day
+throughout 08:00–22:00 Asia/Kolkata. This supersedes earlier staffing/relationship
+UNKNOWNs, not the current Care Services sign/planned RushX replacement distinction.
+No duplicate deletion/merge, profile verification or live field change authorised
+by this factual confirmation alone.
