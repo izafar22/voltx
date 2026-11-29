@@ -438,3 +438,19 @@ business permanently closed, verify the redundant entry, remove the verified sho
 or promise removal from Maps based on account deletion. No removal/merge, access
 change, verification or support message performed. T015 investigation continues.
 Documentation diff check passed; no application changes/tests for this evidence.
+
+
+## Batched actionable preparation — 2026-11-29
+
+Owner asks to cover multiple steps together; continuation does not authorise
+permanent removal/support sending. Read-only duplicate Posts = No posts yet; account
+Linked accounts = Google Ads linked All locations, no pending requests. Owner says
+ads target Delhi NCR; actual campaign/asset use not inferred. Removal option preview
+only; no deletion, access/campaign change or support submission. Initial generic
+iframe selector became ambiguous after page loaded other frames; observed profile
+iframe selector used for read-only settings navigation. No page scripts mutated.
+Three content briefs, named-area proposal, exact unsent support draft and first
+report populated using existing harness conventions. Source investigation found
+multiple external font CSS paths; no root-cause/gain claim or app fix. Checks:
+relative links, CSV IDs, task count/status, approved requirements unchanged,
+diff/privacy scope. Application suites not run for documentation-only tranche.

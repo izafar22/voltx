@@ -75,3 +75,20 @@ F008 recheck at 17:19–17:21 IST: new mobile lab samples home LCP 10.2 s/servic
 Repeat links reused the displayed capture, so no three-run median. Critical-path
 trace needed before implementation; see dated baseline. Do not prescribe adding
 existing loading attributes or claim precise root cause from savings estimates.
+
+
+## F008 source-backed investigation shortlist — 2026-11-29
+
+Batch source inspection: frontend/public/index.html loads an external Inter 600
+stylesheet; frontend/src/index.css imports Outfit, Manrope and IBM Plex Mono via
+Google Fonts; design tokens select those latter three families. This identifies
+multiple external font stylesheet paths, not proof that Inter is unused everywhere
+or a quantified LCP cause. StoryImage already supplies eager/high priority for hero,
+responsive sources, dimensions and async decoding. Do not add duplicate attributes.
+Next scoped experiment proposal: inspect request initiators/font usage and simulate
+one minimal font-delivery change on staging/local; compare independently captured
+same-revision/template medians before selecting a production fix. Image selection,
+CSS/JS critical path and actual delivered cache headers remain hypotheses to test.
+No font removed, preloaded, self-hosted or deployment/header setting changed.
+This advances source diagnosis while T006 repeat independence is unresolved; T017
+implementation remains PLANNED. Existing app visual/theme/accessibility gates apply.

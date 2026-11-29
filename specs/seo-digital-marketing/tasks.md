@@ -29,10 +29,10 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T008 | Trust and claims evidence assessment | SEO-T002, SEO-T004 | 4–7 | DONE |
 | SEO-T009 | Primary keyword register and rank protocol | SEO-T007 | 6–10 | IN_PROGRESS |
 | SEO-T010 | Canonical page mapping and research-backed design checkpoint | SEO-T007, SEO-T008 | 8–10 | IN_PROGRESS |
-| SEO-T011 | Prioritized findings and scoped change selection | SEO-T002, SEO-T006, SEO-T010 | 8–14 | PLANNED |
+| SEO-T011 | Prioritized findings and scoped change selection | SEO-T002, SEO-T006, SEO-T010 | 8–14 | IN_PROGRESS (copy subset selected; technical gaps open) |
 | SEO-T012 | Enquiry qualification and attribution design | SEO-T003, SEO-T004 | 4–10 | IN_PROGRESS |
-| SEO-T013 | Commercial page copy and UX specifications | SEO-T010, SEO-T008 | 8–14 | PLANNED |
-| SEO-T014 | Repair-focused editorial briefs | SEO-T007, SEO-T010, SEO-T008 | 8–14 | PLANNED |
+| SEO-T013 | Commercial page copy and UX specifications | SEO-T010, SEO-T008 | 8–14 | IN_PROGRESS (home/services accepted; broader copy pending) |
+| SEO-T014 | Repair-focused editorial briefs | SEO-T007, SEO-T010, SEO-T008 | 8–14 | IN_PROGRESS (selected draft briefs) |
 | SEO-T015 | Local eligibility and presence plan | SEO-T004, SEO-T008 | 8–14 | IN_PROGRESS |
 | SEO-T016 | Legitimate link and citation opportunity research | SEO-T007, SEO-T008 | 10–20 | PLANNED |
 | SEO-T017 | Selected technical changes | SEO-T011 | 15–21 conditional | PLANNED |
@@ -41,7 +41,7 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T020 | Authorized local presence changes | SEO-T015 | 22–26 conditional | IN_PROGRESS (hours only) |
 | SEO-T021 | Approved conversion/measurement pilot | SEO-T012, SEO-T013 | 22–26 conditional | PLANNED |
 | SEO-T022 | Selected release and live verification | SEO-T011 | 15–26 conditional | DONE (T018 staging only) |
-| SEO-T023 | Manual weekly reports and checkpoint reconciliation | SEO-T002, SEO-T003 | weekly after activation | PLANNED |
+| SEO-T023 | Manual weekly reports and checkpoint reconciliation | SEO-T002, SEO-T003 | weekly after activation | IN_PROGRESS |
 | SEO-T024 | Sustainable monitoring design and manual fallback | SEO-T003, SEO-T023 | 10–26 | PLANNED |
 | SEO-T025 | Monthly evidence and commercial outcome review | SEO-T023 | 27–30 | PLANNED |
 | SEO-T026 | Next-cycle prioritization and handoff | SEO-T025 | 30 | PLANNED |
@@ -180,7 +180,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: supporting populated commercial brief; design.md approval reference.
 
 ### SEO-T014 — Repair-focused editorial briefs
-- Status: PLANNED. Proposed role(s): Codex: briefs; technical reviewer/owner: approve.
+- Status: IN_PROGRESS (three selected draft briefs; technical/page review pending). Proposed role(s): Codex: briefs; technical reviewer/owner: approve.
 - Requirements: REQ-SEO-010.
 - Hard predecessors: SEO-T007, SEO-T010, SEO-T008.
 - External gates: D07 reviewer and D09 capacity before committed cadence.
@@ -216,7 +216,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: implementation PRs to repair-mvp and validation.md commands/results.
 
 ### SEO-T018 — Approved commercial page implementation
-- Status: PLANNED. Proposed role(s): Codex engineer; owner/technical reviewer approve copy.
+- Status: DONE for selected staging copy; see verified release checkpoint. Proposed role(s): Codex engineer; owner/technical reviewer approve copy.
 - Requirements: REQ-SEO-006/012/017.
 - Hard predecessors: SEO-T013, SEO-T011.
 - External gates: Exact copy/design/task scope approval and evidence-backed claims.
@@ -234,7 +234,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: content review evidence and validation.md; no empty placeholders.
 
 ### SEO-T020 — Authorized local presence changes
-- Status: PLANNED. Proposed role(s): Owner/authorized operator.
+- Status: IN_PROGRESS (authorised hours saved-state verified; other local actions unactivated). Proposed role(s): Owner/authorized operator.
 - Requirements: REQ-SEO-008/017/018.
 - Hard predecessors: SEO-T015.
 - External gates: Specific account/profile/citation-change authorization, facts and permissions.
@@ -261,7 +261,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: validation.md deployment history/run/component/rollback references.
 
 ### SEO-T023 — Manual weekly reports and checkpoint reconciliation
-- Status: PLANNED. Proposed role(s): Reporting owner TBD; Codex drafts approved aggregates.
+- Status: IN_PROGRESS (initial checkpoint populated; recurring full-window reports pending). Proposed role(s): Reporting owner TBD; Codex drafts approved aggregates.
 - Requirements: REQ-SEO-013/015/016.
 - Hard predecessors: SEO-T002, SEO-T003.
 - External gates: Public/manual reporting scope; source-specific access/privacy approval.
@@ -370,3 +370,11 @@ inputs; actual profile/eligibility fields pending, no T020 live action activated
 Owner authorised verified-profile hours-only T020 tranche on 2026-11-29 following
 concrete T015 evidence/proposal. Daily 08:00–22:00 submitted, Google review pending;
 no full T015 completion or broader profile changes inferred. See validation.md.
+
+
+Batched continuation 2026-11-29: T015 duplicate/posts/link preflight and support/
+area proposals, T014 three selected draft briefs and T023 initial checkpoint
+prepared under owner request to advance multiple actions. Primary mapping and claims
+inputs are available for these drafts; no new URL assignment approved. T017/T019
+remain PLANNED; T020 hours saved-state verified only, other local mutations pending.
+Actual Ads dependency checks and permanent-removal confirmation remain separate.

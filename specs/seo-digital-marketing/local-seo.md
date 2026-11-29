@@ -259,3 +259,51 @@ business permanently closed, verify the redundant entry, remove the verified sho
 or promise removal from Maps based on account deletion. No removal/merge, access
 change, verification or support message performed. T015 investigation continues.
 Documentation diff check passed; no application changes/tests for this evidence.
+
+
+## Batched local execution preparation — 2026-11-29
+
+Owner asked to cover multiple actionable steps together. Continued read-only
+unverified-entry checks: Posts panel explicitly says “No posts yet”; photo/review
+findings remain as above. Settings offers “Remove profile content and managers”,
+explicitly permanent; this was viewed only, not activated. Account-level Linked
+accounts screen shows a Google Ads link applying to All locations, no pending link
+requests. No account numbers, private identity details or campaign data persisted.
+Owner says ads target Delhi NCR; this is geographic intent, not proof of current
+campaign activation or which profile/location assets are attached. No Ads settings
+or link changed. Business Manager access beyond directly listed owner is not fully
+audited. Recommendation: preserve the link and verified shop; assess actual location
+asset dependencies before removal. No second verification/Maps merge is justified
+by the nonpublic entry alone. Destructive action remains unperformed.
+
+### Service-area proposal, exact field scope for future review
+
+Target: verified Jamia Nagar listing only. Current saved Service area: Add.
+Candidate named areas: Delhi, Noida, Greater Noida, Ghaziabad, Faridabad, Gurugram.
+These represent proposed operational pickup coverage within owner-confirmed NCR,
+not six premises or approved Google selectable labels. Confirm actual extent,
+equipment-handling limits and Google's selectable locality boundaries before Save;
+large labels can exceed practical coverage. Google area limits/driving guidance in
+sources above remain applicable. Do not select India/all India, create a radius,
+promise immediate/onsite repair or assume area entry guarantees local-pack ranking.
+Status: proposed only; no edit performed. Name/address/category stay unchanged.
+
+### Ready-to-review contact support message — revision 1 (NOT sent)
+
+Subject: Delayed phone and WhatsApp review on verified RushX profile
+
+“Hello Google Business Profile Support, I manage the verified rushx electronics
+repair shop at C-29/184, behind Zakir Nagar Post Office, Jamia Nagar, New Delhi
+110025, linked to https://evchargerrepair.in/. The phone update to +91 8528077908
+and WhatsApp link https://wa.me/918528077908 remain Pending. Both fields display
+‘Your edit is taking longer than expected’ and direct us to support. Please advise
+the appropriate review process and what evidence is required to confirm these
+business contact details. We have not repeatedly resubmitted these edits.”
+
+Preparation checks still needed: owner confirms control of number and original
+submission date; date is unknown, so no claim of 30 days or rejection included.
+Website public chat link uses same number; source frontend/src/components/
+WhatsAppChatLink.jsx and prior public observations. Existing Google in-product
+support link is the intended destination; no email/community post, identity proof,
+screenshot or appeal submitted. Account/session IDs and customer data stay outside
+Git. Support submission needs explicit recipient/purpose authority before sending.
