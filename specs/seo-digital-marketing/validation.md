@@ -267,3 +267,16 @@ approval or assignment inferred. Owner prioritisation question pending at drafti
 Checks: CSV stable-ID/map referential integrity, unknown ranks/unassigned pages,
 26-task/status consistency, unchanged requirements, documentation diff check.
 No application tests locally for evidence-only changes. No deployment or live data.
+
+
+## Owner target priority decision — 2026-11-29
+
+Owner explicitly selected the recommended first set: Delhi/Delhi NCR charger
+repair plus e-rickshaw, scooter and car charger repair. Canonical register primary-v1
+contains KW-001, KW-002, KW-006, KW-007, KW-008 (five exact existing queries).
+Truck, individual NCR cities and equipment-specific terms remain secondary research;
+near-me and Hindi variants also remain research candidates, not silently added to
+the approved primary denominator. Earlier candidate-only statements are historical.
+This approves targeting priority, not measured rank, location configuration, page
+assignment, specific public copy or publication. First-page objective remains
+non-guaranteed. All ranks UNKNOWN; T009/T010 remain IN_PROGRESS.

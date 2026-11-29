@@ -135,7 +135,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: [trust-claims-assessment.md](trust-claims-assessment.md) and validation.md.
 
 ### SEO-T009 — Primary keyword register and rank protocol
-- Status: IN_PROGRESS (2026-11-29: protocol/cohort proposal; owner target decision and reproducible rank configuration pending). Proposed role(s): Owner: approve cohort/objectives; Codex: register.
+- Status: IN_PROGRESS (2026-11-29: protocol/cohort proposal; owner approved five-query primary-v1; reproducible rank configuration pending). Proposed role(s): Owner: approve cohort/objectives; Codex: register.
 - Requirements: REQ-SEO-002/004/013.
 - Hard predecessors: SEO-T007.
 - External gates: D02/D06/D10 and fixed-cohort approval before target measurement claims.
