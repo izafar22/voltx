@@ -25,12 +25,12 @@ const nav = [
 ];
 const meta = {
   "/": [
-    "Transparent EV charger repair in Delhi NCR",
-    "See how RushX records each EV charger repair milestone in Delhi NCR, from enquiry and inspection acceptance to estimate approval and return.",
+    "RushX EV Charger Repair | Jamia Nagar, Delhi NCR",
+    "EV charger repair for e-rickshaws, scooters, cars and trucks. Visit RushX in Jamia Nagar, New Delhi, or arrange free pickup within Delhi NCR.",
   ],
   "/services": [
-    "EV charger repair services",
-    "Explore PCB, AC charger, DC fast charger and power-electronics repair enquiries, including symptoms and technical eligibility.",
+    "EV Charger Repair in Delhi NCR",
+    "Charger repair for e-rickshaws, electric scooters, cars and trucks in Delhi NCR. Inspection, repair approval and free pickup arranged with RushX.",
   ],
   "/how-it-works": [
     "How EV charger repair works in Delhi NCR",
@@ -71,7 +71,7 @@ export default function PublicPage() {
   const previous = useRef(pathname);
   useEffect(() => {
     const [title, description] = meta[pathname];
-    document.title = `${title} | RushX`;
+    document.title = title.startsWith("RushX ") ? title : `${title} | RushX`;
     const managed = [];
     const set = (tag, attr, key, content) => {
       let el = document.head.querySelector(`${tag}[${attr}="${key}"]`);
@@ -93,7 +93,7 @@ export default function PublicPage() {
     set("meta", "name", "description", description);
     set("link", "rel", "canonical", canonical);
     Object.entries({
-      "og:title": `${title} | RushX`,
+      "og:title": title.startsWith("RushX ") ? title : `${title} | RushX`,
       "og:description": description,
       "og:url": canonical,
       "og:type": "website",
@@ -202,13 +202,13 @@ export default function PublicPage() {
             className="rx-story-coverage"
             aria-labelledby="coverage-heading"
           >
-            <h2 id="coverage-heading">Where we consider enquiries</h2>
+            <h2 id="coverage-heading">Visit RushX or arrange pickup</h2>
             <p>
-              This acquisition phase serves Delhi and the National Capital
-              Region. Technical acceptance, logistics and safe transport must
-              be confirmed first; wait for approved hand-off or shipping
-              instructions. Doorstep collection, fixed service radius and
-              nationwide onsite service are not promised.
+              Visit RushX: C-29/184, behind Zakir Nagar Post Office, Jamia Nagar,
+              New Delhi 110025. Shop open every day, 8 am–10 pm. Online enquiries
+              can be submitted 24/7. Free pickup within Delhi NCR; timing and
+              equipment arrangements are confirmed with you. Return arrangements
+              and any related charges are confirmed separately.
             </p>
           </section>
           <p className="rx-story-global-note">

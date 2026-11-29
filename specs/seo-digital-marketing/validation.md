@@ -1,0 +1,319 @@
+# SEO verification and execution evidence
+
+## 1. Authorization and checkpoint — 2026-11-29 IST
+
+Owner progression: “ok lets move ahead to the next stage” authorized task planning;
+then “ok proceed” followed the concrete task plan and proposed first tranche,
+with “continue” steering completion. Record task-plan acceptance for the initial
+public-only SEO-T001–T004 scope at prior PR #89 head
+`aab0f834979de1e63ee85141a40d25ad6c7bf1a0`. This is owner instruction provenance,
+not an independent review PASS or merge/release authorization.
+
+Day 1: 2026-11-29 IST for this scoped public research tranche. Later calendar
+commitments/capacity remain unconfirmed. Authorized actor: Codex for public evidence
+and documentation; owner remains decision source. No background schedule is enabled.
+
+| Task | Result | Acceptance boundary / next action |
+|---|---|---|
+| SEO-T001 | DONE | Activation, scope, roles, blockers and recovery checkpoint recorded here/tasks.md. No implementation or future task activation inferred |
+| SEO-T002 | DONE for scoped public sample | 20 HTTP observations, 15 sitemap URLs, seven rendered React pages, one rendered Studio article, FAQ answer and signed-out repair-entry boundary. Findings/limitations recorded; not full SEO/Google/CWV/lead audit |
+| SEO-T003 | DONE for availability/privacy inventory | M01–M18 source availability and safe handling below; no private system inspected. Inventory completion does not mean tracking/source access is operational |
+| SEO-T004 | DONE for owner-fact/reviewer intake | Owner supplied address/visits, daily 08:00–22:00 shop opening, 24/7 website availability, free Delhi NCR pickup, technical reviewer nomination and GSC/GBP access. Unknown downstream handling/scheduling/exceptions and actual technical/profile/access verification remain qualified; see dated follow-ups |
+
+Current next action: complete T006 independent repeat/template coverage and resume T005
+following authenticated source inspection. Latest owner “ok lets proceed” authorizes these read-only
+checks; T005 is IN_PROGRESS after owner sign-in, T006 IN_PROGRESS with partial public
+measurements. See the dated baseline follow-up for sources, unavailable metrics and
+repeat-run limitations. Code/content/profile/publishing/outreach and release tasks
+remain separately gated; PR #89 stays draft.
+
+## 2. Executed public checks
+
+| Method / command | Actual result | Evidence / limitation |
+|---|---|---|
+| `python3 /tmp/rushx-public-baseline.py` | 20 public GET response observations; 15 sitemap destinations all 200, unknown sample 404 | [HTTP snapshot](public-baseline-2026-11-29.json); script uses stdlib urllib/HTMLParser/ElementTree, max 3 concurrent requests, public endpoints only |
+| Browser navigation and DOM-backed metadata/AX inspection | Seven React pages and one Studio article have rendered title, canonical and one H1 | [Baseline](baseline-audit.md); normal desktop browser, not Googlebot or mobile/performance test |
+| Browser FAQ expansion | Service-area answer states Delhi/NCR | Non-mutating UI expansion; no account action |
+| Browser signed-out `/repairs/new` | Navigated to `/login` with phone/Google choices | No entered credentials/phone, OTP, sign-in or form submission |
+| Sitemap/robots/llms source inspection | Live public files available; sitemap URL set parsed; llms area Delhi/NCR | No search-engine submission/revalidation request |
+| Main article link/content sample | Mumbai geography mention and no contextual main-body service/repair-entry link observed | F002/F004; sampling does not establish whole-site commercial effect |
+
+HTTP timestamps are 2026-11-28 19:30:04–06 UTC / 2026-11-29 01:00:04–06 IST.
+Browser inspection completed later on 2026-11-29 IST. Sanitized HTTP metadata/hash
+records are durable; full HTML, cookies, credentials and private state are not committed.
+Main content excerpts were inspected in browser; public business contact details
+were not copied as customer records. No rank or traffic baseline was fabricated.
+
+No application/backend/frontend/browser regression suites, mobile/CWV/Lighthouse,
+Rich Results/schema validation, authenticated funnel/provider acceptance or live SSH
+release check were run. Browser inspection is evidence collection, not a claim that
+those test suites passed. No production records or settings were changed.
+
+## 3. Source availability and privacy inventory — SEO-T003
+
+At baseline collection, account existence/ownership/access was **UNKNOWN**. On
+2026-11-29 the owner confirmed GSC and GBP access (see follow-up); agent access,
+property/profile identity and measured data remain unverified. No private
+GSC/analytics/GBP/CRM/finance system was opened, queried or configured. Previously
+removed runtime tracking is source context, not proof that no analytics exists.
+
+| Metric contracts | Candidate source / this run's availability | Required next input |
+|---|---|---|
+| M01–M04 | GSC Search Results; NOT AVAILABLE to this run | Owner confirms access; still need exact property, scoped agent authorization/access path and safe collection; keep PT/source windows |
+| M05 | GSC indexing/URL Inspection; NOT AVAILABLE. Public sitemap inventory available but not Google index state | Authorized read-only property evidence |
+| M06 | Controlled keyword observation protocol not activated; earlier Patna-IP search is historical only | Approved cohort/configuration and comparable Delhi/NCR samples |
+| M07 | NOT AVAILABLE; no approved fixed cohort/ranks | Approved M06 series and cohort denominator |
+| M08–M09 | Organic analytics source/account UNKNOWN; NOT AVAILABLE | D02/D04/D05 approved source/privacy/channel/timezone definitions |
+| M10 | Public CrUX/PSI field source is a candidate; no field measurement collected | T006 public scope and provider coverage; do not substitute HTTP timings |
+| M11 | Controlled mobile lab sample NOT RUN | T006 reproducible settings and repetitions |
+| M12 | Owner reports existing GBP access; role/profile verification/eligibility unverified, metrics NOT AVAILABLE | Identify exact profile and authorize scoped read-only access; owner shop facts supplied but not platform-verified |
+| M13 | Backlink index NOT COLLECTED; provider access UNKNOWN | T016 research scope/tool choice; existing/free options first |
+| M14 | Aggregate real repair enquiries NOT ACCESSED | D03 exclusions/dedup and specifically authorized safe aggregate report |
+| M15 | Qualified-lead source/definition/maturity UNKNOWN | D03 owner qualification/reviewer policy; authorized safe aggregates |
+| M16 | Organic conversion attribution/denominator NOT AVAILABLE | Feasible approved D04/D05 model and M08/M14/M15 coverage |
+| M17 | OPTIONAL — DISABLED; no customer outcome data | Separate opt-in plus attribution/dedup/maturity approval |
+| M18 | OPTIONAL — DISABLED; no finance data | Separate opt-in, finance/attribution/privacy approval |
+
+Current safe evidence class: public first-party URL/status/metadata/link findings,
+read-only content observations and owner-reported business facts with provenance.
+No source credentials, private customer-level events, session recordings, sensitive
+query exports, payment details or customer identifiers may be committed. Query
+parameters and small/sensitive aggregate cells require source-specific review.
+External private evidence destination, retention and suppression thresholds remain
+D05 decisions; no numeric policy/default is invented. Do not collect private exports
+and rely on later redaction. Data access failures/missing measurements are not zero.
+
+## 4. Business fact reconciliation — SEO-T004 partial
+
+Canonical owner facts remain in [design section 2](design.md#2-evidence-and-uncertainty).
+The owner confirms vehicle-category scope, a physical shop, pickup, Delhi NCR and
+WhatsApp lifecycle updates. Normal public inspection supports the existence of
+process presentation/opt-in explanations, not independently verified repair skill,
+workshop identity or real message delivery. No visit or live message test conducted.
+
+Follow-up owner clarification on 2026-11-29 supplies address/customer visitation,
+shop-hour window, 24/7 website availability, owner technical-reviewer nomination and
+GSC/GBP access. Canonical details are in design section 2; no account was opened.
+No professional credentials or independent premises verification is inferred.
+
+Further owner reply on 2026-11-29 confirms daily opening, Delhi NCR pickup and no
+pickup charges. T004 fact intake is complete, with those facts recorded canonically
+in design section 2. Still unspecified: equipment handling/scheduling and holiday
+exceptions; appointment/intake restrictions; actual technical claim/case evidence;
+exact GSC property/GBP profile identity, role/eligibility and authorized agent access.
+D01/D02/D07/D08 are partially resolved only for supplied facts. D03–D05 and other
+unresolved decisions retain gates. T004 completion records a claim inventory of confirmed/qualified/unknown inputs,
+not a claim that every technical article, facility fact or platform state is independently
+verified. Do not repeat the already-answered
+address/visit/reviewer/account-existence questions as though unanswered.
+
+## 5. Documentation verification and PR boundaries
+
+Executed `python3 /tmp/check-rushx-seo-baseline.py`: PASS for snapshot count/statuses,
+local links, task table/detail consistency and dependency ordering, 14-workstream
+coverage, eight-file incremental scope allowlist, secret-pattern checks, unchanged
+approved requirements/unrelated progress and preserved original customer-profile
+diff fingerprint. `git diff --check` passed; staged checks also run before commit.
+These one-off temporary checks are not a new committed harness. PR #89 records results;
+exact-head CI is distinct from previously passed head checks.
+
+All changes in this tranche are populated SEO evidence/checkpoint documents and
+canonical context references. No second harness, credential store, scheduler or
+operational tracking platform. Existing workflow can deploy staging after an approved
+integration merge; no merge/deployment workflow is dispatched by this task.
+
+
+## 6. Owner-input update — 2026-11-29
+
+Recorded from direct chat reply, not external research: public shop/visit/hour inputs,
+technical-reviewer nomination and owner GSC/GBP access. Exact business facts are
+canonical in [design section 2](design.md#2-evidence-and-uncertainty), with no duplicate
+account store. Public business email was already present in repository/public policy
+copy; no credentials or customer information supplied/stored. Existing D02 account-
+availability inventory updated, but M01–M05/M12 remain NOT AVAILABLE for measurement
+until an authorized read-only access path/identifiers are established. No login,
+URL inspection, profile edit, account permission or private query performed.
+
+Store hours versus website availability are separate. No operating weekdays or
+24/7 staffing/pickup/repair SLA inferred. Technical reviewer nomination is not
+validation of every article. No content, website, maps listing or structured data
+was published by recording these facts. Checks cover input consistency, links,
+unchanged measured HTTP evidence/requirements, unrelated progress and local edits;
+new-head CI is reported separately in PR #89.
+
+
+## 7. Owner-confirmed daily hours and free pickup — 2026-11-29
+
+Direct owner clarification: shop operates every day; pickup covers Delhi NCR; no
+pickup charges. Canonical section 2 business facts updated. T004 owner-fact intake
+now DONE because required owner facts/reviewer are supplied and other claim limits
+are expressly qualified/UNKNOWN; the acceptance does not require invented handling
+or holiday policies. Earlier blocked checkpoints are historical and superseded.
+
+Free pickup and daily opening are not assumptions. Immediate/24-hour pickup, repair
+success, return-delivery charges, holiday exceptions and every equipment-handling
+scenario are not asserted. No duplicate policy/default or independent verification
+claim. This clarification changes documentation only; no website, GBP, GSC, accounts,
+private data, provider actions or deployment touched. Link/status/input consistency,
+protected baseline/requirements, unrelated tracker/local edits and whitespace are
+checked for this update; exact-head CI remains separate.
+
+
+## 2026-11-29 — T005/T006 follow-up verification
+
+Executed: public unauthenticated PSI API GET (429), public PSI UI home/services
+mobile tests, one homepage repeat (independence unverified), and GSC navigation to
+sign-in. No credentials/private reports collected. Partial results and report links
+are in [baseline follow-up](baseline-audit.md#read-only-measurement-follow-up--2026-11-29-ist).
+No median or completed T006 acceptance claimed. T005 owner action: sign in; T006
+Codex action: obtain independent comparable repeats and remaining template coverage.
+Fetched origin/repair-mvp remained `89120ad767e032b231198107b6389d8f31d3970c`;
+PR #89 base verified repair-mvp. Original checkout binary diff SHA256 remained
+`d32abf8526d6347ae77d21efe5894fca59f0cf77892d5ca50a940bc510091f18`.
+Documentation-only verification: git diff --check and scope/status consistency.
+Application suites not run locally for this evidence-only update; CI tracked separately.
+
+
+## 2026-11-29 — authenticated GSC checkpoint supersedes access blocker
+
+Owner “signed in” returned browser control. Chrome domain property access verified;
+Performance, Page indexing and indexed URL Inspection for home/services inspected.
+See [baseline follow-up](baseline-audit.md#authenticated-gsc-follow-up--2026-11-29-ist)
+for reproducible scope, dates, technical evidence and explicit limitations. Earlier
+NOT AVAILABLE / no-private-source statements describe their dated initial tranche.
+Current M01–M04: accessible and observed, numeric history not persisted in Git;
+M05: sampled Google index/canonical evidence available. No private exports retained.
+T005 IN_PROGRESS: D05 external evidence handling and remaining coverage outstanding.
+M17/M18 remain disabled. No live test/indexing request/validation/configuration action.
+Checks for this documentation-only update: git diff --check, task count/status and
+approved-requirements unchanged. Current-head CI must be checked after push.
+
+
+## 2026-11-29 — T007 initial research checkpoint
+
+Owner “lets proceed with the next” authorized continuation into public keyword/
+competitor research. Six provider searches and five direct publisher page reads;
+methods/queries/source links/limits in [competitor analysis](competitor-analysis.md).
+[Canonical register](keyword-research.csv): 16 stable candidate IDs, no approved
+primary targets, assigned pages, volumes, difficulty or measured ranks. T007 remains
+IN_PROGRESS; no controlled Google rank baseline. T006 performance gaps unchanged;
+no new samples this tranche. Next: claims inventory and proposed rank protocol before
+page assignments/implementation. Private source rows remain outside Git.
+Documentation checks: CSV schema/unique IDs/candidate/unknown fields, 26 task records,
+relative links, unchanged requirements and git diff --check. No app tests run locally
+for research-only artifacts; current-head CI tracked separately.
+
+
+## 2026-11-29 — claims assessment and protocol preparation
+
+Owner “lets proceed with the plan” authorizes continued research/design. T008
+IN_PROGRESS: 12 claim/evidence topics assessed against owner facts, public source
+copy and asset provenance. Real imagery/case/reviewer details requested; no customer
+PII requested. Sources, editorial limits and next actions are in
+[claims assessment](trust-claims-assessment.md). Official Google local-ranking and
+review-snippet guidance checked. [Rank protocol](rank-measurement-protocol.md) is
+preparatory, not T009 activation; T007 hard predecessor remains unfinished. No
+new ranks, target approvals, page assignments, live GBP/provider actions or release.
+T005/T006/T007 remain IN_PROGRESS, T008 IN_PROGRESS, T009/T010 PLANNED.
+Checks: documentation links/statuses, candidate metrics/requirements unchanged,
+git diff --check. No app suites run locally for research-only documentation.
+Current-head CI remains separate; PR #89 stays draft targeting repair-mvp.
+
+
+### Owner case availability follow-up — 2026-11-29
+
+Owner confirms a workflow-following repair example exists; images not yet available.
+Claims assessment updated with owner-reported availability and pending anonymised
+facts/permission. No case outcome or publication approval inferred. Text-only
+verified case is allowed as a proposal; no image requirement added. T008 remains
+IN_PROGRESS. Documentation diff check passed; no app change or tests required.
+
+
+### Superseding case checkpoint — 2026-11-29
+
+Owner: genuine repair details will be provided later. Case evidence is DEFERRED,
+not verified available; earlier availability note is historical. Claims inventory
+corrected. Continue independent work without case/testimonial/outcome claims;
+no customer information collected or publication authorized. git diff --check
+passed for this documentation-only correction.
+
+
+## 2026-11-29 — T012 qualification decision and attribution design
+
+Owner continuation authorizes preparatory T012 design; T003/T004 satisfied.
+Owner selected serviceable EV charger repair enquiry with enough details for
+assessment as qualification threshold, before technical acceptance. Canonical
+D03 provenance/design in [design section 13](design.md#13-enquiry-qualification-and-attribution-design--2026-11-29).
+Inspected RepairNew payload, RepairCreate/create_repair idempotency, repairApi and
+repairDestination; focused source search found no acquisition attribution contract.
+An initial search used nonexistent guessed paths; file discovery corrected them
+before source assessment. No live data inspected, lead count or organic join claimed.
+T012 IN_PROGRESS; D04/D05 and detailed review/maturity rules unresolved. T005–T008
+remain IN_PROGRESS; no optional case evidence or target approval fabricated.
+Checks: documentation diff/status/links and approved requirements unchanged. No
+app tests for design-only changes; current-head CI tracked separately. No rollout.
+
+
+## 2026-11-29 — repeat evidence and scoped research completion
+
+Public PSI/search recheck recorded in baseline: home/services current sample,
+three home report links but repeated capture; no independent median. Google area
+selector altered query and location remained inconsistent; ranks UNKNOWN. T006
+IN_PROGRESS. Reconciled T007/T008 against actual acceptance: candidate research and
+claim classification complete, not successful ranking or case verification.
+Unmeasured ranks are T009 work; deferred optional case material blocks case claims
+only. T009/T010 IN_PROGRESS with cohort/protocol and canonical draft map; no target
+approval or assignment inferred. Owner prioritisation question pending at drafting.
+Checks: CSV stable-ID/map referential integrity, unknown ranks/unassigned pages,
+26-task/status consistency, unchanged requirements, documentation diff check.
+No application tests locally for evidence-only changes. No deployment or live data.
+
+
+## Owner target priority decision — 2026-11-29
+
+Owner explicitly selected the recommended first set: Delhi/Delhi NCR charger
+repair plus e-rickshaw, scooter and car charger repair. Canonical register primary-v1
+contains KW-001, KW-002, KW-006, KW-007, KW-008 (five exact existing queries).
+Truck, individual NCR cities and equipment-specific terms remain secondary research;
+near-me and Hindi variants also remain research candidates, not silently added to
+the approved primary denominator. Earlier candidate-only statements are historical.
+This approves targeting priority, not measured rank, location configuration, page
+assignment, specific public copy or publication. First-page objective remains
+non-guaranteed. All ranks UNKNOWN; T009/T010 remain IN_PROGRESS.
+
+
+## 2026-11-29 — exact commercial-copy review packet
+
+Owner “lets proceed” authorizes mapping review and concrete draft preparation.
+Source PublicPage metadata, HomeStory and current canonical map inspected. Exact
+home/services copy, metadata, links, category/business blocks, shared-coverage
+consistency and future verification scope are in design.md section 14 revision 1.
+Five primary terms retained; truck service coverage preserved despite secondary
+keyword priority. Mapping/copy still pending owner technical review; T010 IN_PROGRESS,
+T013 preparatory draft only. No app change, new routes/schema or deployment.
+Checks: diff check, document links, approved primary IDs and requirements unchanged.
+No application suites run for draft-only documentation; CI tracked separately.
+
+
+## 2026-11-29 — owner authorises reviewed copy implementation/merge/staging
+
+Owner “ok lets merge the code and see on the staging” after section 14 review
+packet accepts the primary /services mapping and exact qualified copy, and authorises
+implementation, merge to repair-mvp and automatic staging verification. PR #89 was
+documentation-only at prior head; code added transparently before merge, PR scope
+rewritten to final result. Production is not authorised. Selection: T018 commercial
+copy only, T022 selected predecessor T018; no performance/framework/tracking fix.
+T011 selection is scoped to these copy findings; incomplete performance/rank research
+does not establish or approve technical changes. T010 primary mapping and T013
+section-14 copy reviewed by owner; secondary mapping remains proposed. T018 started;
+verification/CI/staging results follow, never inferred from authorisation.
+Changes preserve public routes/equipment anchors, CTA/auth journey, image disclosure,
+backend/provider gates and design tokens. Shared pickup disclaimer updated consistently.
+
+Local implementation checks: frozen-lockfile dependency installation succeeded;
+`CI=true corepack yarn test --watchAll=false --runInBand` passed 20 suites/208 tests,
+including category/equipment-anchor/CTA regression; `corepack yarn build` compiled
+successfully. git diff --check passed, original checkout preservation fingerprint
+unchanged. No dependency/lockfile change. Staging SSH release check attempted but
+returned Permission denied (publickey); backend service/revision therefore remains
+unverified by SSH. CI and post-merge public staging verification pending.

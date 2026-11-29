@@ -152,3 +152,14 @@ test("every approved runtime asset matches its review manifest, is local WebP, a
     }
   }
 });
+
+
+test("services distinguish all vehicle categories while retaining equipment anchors and booking", () => {
+  render(ServicesStory);
+  for (const title of ["E-rickshaw charger repair", "Electric scooter charger repair", "EV car charger repair", "EV truck charger repair"]) {
+    expect([...el.querySelectorAll("h3")].some((h) => h.textContent === title)).toBe(true);
+  }
+  for (const id of ["pcb", "ac", "dc", "power"]) expect(el.querySelector(`#${id}`)).not.toBeNull();
+  expect(el.textContent).toContain("Return arrangements and any related charges are confirmed separately.");
+  expect(el.querySelector('a[href="/repairs/new"]')).not.toBeNull();
+});
