@@ -401,3 +401,11 @@ area, website or production application changed. T020 IN_PROGRESS for this hours
 tranche pending Google approval/public recheck; wider local work remains separate.
 No credentials/session URLs/private account IDs saved; documentation diff check
 passed. Next: recheck hours review/public state, do not resubmit while pending.
+
+
+Hours recheck 2026-11-29: owner-authorised read-only manager inspection shows all
+seven 08:00–22:00 intervals as current, no pending hours label. Phone/chat still
+pending/delayed. No new edits or submission. Official duplicate/removal/edit-status
+guidance reviewed; local plan records next checks and unsent support draft. No
+independent public Maps propagation check, deletion/merge, appeal or support contact.
+Documentation diff check passed.

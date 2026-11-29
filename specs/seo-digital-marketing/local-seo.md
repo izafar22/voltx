@@ -195,3 +195,38 @@ area, website or production application changed. T020 IN_PROGRESS for this hours
 tranche pending Google approval/public recheck; wider local work remains separate.
 No credentials/session URLs/private account IDs saved; documentation diff check
 passed. Next: recheck hours review/public state, do not resubmit while pending.
+
+
+## Hours/contact review and duplicate guidance — 2026-11-29
+
+Read-only recheck authorised by owner continuation. Verified Jamia Nagar profile
+now displays Open with main hours, Monday–Sunday 08:00–22:00 as current saved
+values, with no hours pending label. Phone/chat still display delayed Pending and
+contact-support notices. No field saved/resubmitted during recheck. Independent
+signed-out public Maps display not inspected; distinguish current manager state
+from fully replicated public visibility. T020 hours-only saved-state verification
+complete; no broader local action completion inferred.
+
+Official sources reviewed:
+- [Duplicate profiles](https://support.google.com/business/answer/12756178):
+  mistaken duplicate versus two public Maps profiles have different handling.
+- [Account/profile removal](https://support.google.com/business/answer/4669092):
+  content/manager removal is permanent and may not remove a public Maps record.
+- [Edit review status](https://support.google.com/business/answer/3038311):
+  pending is still review, not approved; no assumed elapsed submission date.
+
+Decision proposal: preserve verified Jamia Nagar listing. Before any operation on
+the owner-confirmed same-business unverified entry, inspect its actual content,
+linked managers and whether a second public Maps record exists. Removal is not
+synonymous with public duplicate resolution; do not mark real business closed.
+No removal/merge/verification initiated. A destructive removal requires exact-target
+owner confirmation at action time, after reviewing effects. No generic continuation
+is treated as approval to permanently remove content/access.
+
+Proposed contact support draft (NOT sent): “Our verified Jamia Nagar rushx profile
+shows the business phone and WhatsApp edits as pending with a notice that review is
+taking longer than expected. Please advise the appropriate review process and any
+evidence needed. The number matches our business website.” Verify actual phone
+ownership/website consistency and original submission date before sending; include
+only required business details privately, no invented wait duration or case number.
+Current task authorises research only, not support messages or appeals.
