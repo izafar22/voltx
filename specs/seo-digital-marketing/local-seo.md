@@ -103,3 +103,61 @@ switch to address-hidden service-area profile: actual operating model must fit.
 Next: read-only existing-profile review; owner can supply signage evidence after
 installation. Staffing confirmation remains pending. Organic website work can
 continue with truthful facts; no GBP edit or website-brand change performed here.
+
+
+## Authenticated profile inspection — 2026-11-29
+
+Owner signed in and authorised read-only inspection. Selected the owner-designated
+account via visible chooser, then Business Profile Manager. Earlier unavailable/
+not-opened statements are historical. No credentials, private session URLs, account
+IDs, shop codes, customer reviews or performance aggregates are committed here.
+
+Manager displays two entries named `rushx`:
+- A Jamia Nagar shop matching owner address, status **Verified**.
+- A service-area-style entry, status **Verification required**, displaying India,
+  Delhi and other areas in its summary. Full areas not inspected.
+
+These are two entries, not yet proven duplicates; owner asked whether same business
+or separate operation. Verification status is Google's current UI label, not
+independent signage compliance, owner identity, service quality or ranking evidence.
+Neither entry was removed, merged, renamed, verified or otherwise changed.
+
+Verified shop public map link exposed by its knowledge panel:
+[Jamia Nagar rushx](https://www.google.com/maps/place/rushx/data=!4m2!3m1!1s0x0:0x95522ea524e041e3).
+It opened from the manager's verified-address entry. Public address panel includes
+Google locality formatting beyond the saved address; physical map pin not independently
+checked. Do not silently rewrite owner address from formatted labels alone.
+
+| Saved field, inspected in Business information | Actual observed state | Proposed next action (not performed) |
+|---|---|---|
+| Name | `rushx` | Keep unchanged during this audit; reconcile real-world Care Services branding/planned sign and existing-business continuity before any rename |
+| Category | Electronics repair shop | Existing category confirmed; no new category search/selection or more specific availability claimed |
+| Website | https://evchargerrepair.in/ | Correct production-domain destination; staging is not used in profile |
+| Location | C-29/184, behind zakir nagar post office, Jamia Nagar, New Delhi, Delhi 110025 | Matches key owner address facts; entrance/pin/signage/staffing review still needed |
+| Phone | Pending update to public business number 085280 77908 | Google reports edit taking longer than expected and offers support; do not resubmit/delete pending edit or infer approval |
+| Chat | Pending update to public business WhatsApp link wa.me/918528077908 | Same delayed-review notice; no link edited or customer message sent |
+| Hours | Open with no main hours | Proposed daily 08:00–22:00 only after staffing/reception confirmation. Not 24/7 shop hours |
+| Service area | Add / no saved area displayed | Propose actual named pickup areas after scope/eligibility review; no silent all-India/NCR-radius fill |
+| Description | Existing EV charger diagnostics/troubleshooting/repair description with individuals/business/operator audience and communication focus | Existing description is present; replacement draft remains proposal, no need to add an absent field |
+
+Business information panel opened to read values; no individual field editor,
+Save, verification or support submission invoked. No performance report opened;
+a manager interaction summary appeared incidentally but is not copied into Git or
+a baseline because period/definitions were not established. M12 stays unavailable
+as a reproducible measurement; account access itself is now verified in this session.
+
+### Prioritised proposed work after decisions
+
+1. Establish whether both entries represent one business; preserve both while
+   evaluating legitimate duplicate handling. No deletion/merge recommendation yet.
+2. Confirm staffed reception hours; then prepare exact main-hours update for review.
+3. Resolve branding/signage evidence before name/address-display decisions. A verified
+   badge does not settle the current Care Services/RushX mismatch.
+4. For already pending phone/chat edits, review Google's official support route and
+   elapsed submission history with owner; no automatic re-edit/support message.
+5. Review accurate service areas and category/description with real operations; any
+   live change is a separate T020-authorised action with before/after verification.
+
+T015 remains IN_PROGRESS with concrete profile evidence; ownership role, permanent
+signage, staffed reception and two-entry relationship still not fully established.
+No new listing is needed merely because the earlier public web search found none.

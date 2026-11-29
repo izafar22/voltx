@@ -366,3 +366,16 @@ Owner reports current Care Services board and planned RushX | Care Services
 replacement; no permanent RushX sign yet. Canonical design/local-plan evidence
 updated. Official Google representation guidance rechecked; naming/eligibility
 remain unresolved, no profile edit or duplicate created. git diff --check passed.
+
+
+## 2026-11-29 — GBP read-only source verified
+
+Owner signed in. Chrome manager/account chooser and verified Jamia Nagar profile
+inspected; two rushx entries, one verified and one verification-required. Saved
+name/category/address/website/hours/service-area fields and delayed pending
+phone/chat state recorded in local-seo.md. No account/session/private IDs or customer
+analytics retained. No field edits, verification, deletion/merge, support submission,
+review request, provider message or export. Profile existence/access now verified;
+eligibility/branding consistency is not inferred. Owner questions: entry relationship
+and staffed reception hours. T015 IN_PROGRESS; no T020 activation. Documentation
+diff/status/link check only; application suites not run for evidence-only update.
