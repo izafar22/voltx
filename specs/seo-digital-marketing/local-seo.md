@@ -230,3 +230,32 @@ evidence needed. The number matches our business website.” Verify actual phone
 ownership/website consistency and original submission date before sending; include
 only required business details privately, no invented wait duration or case number.
 Current task authorises research only, not support messages or appeals.
+
+
+## Unverified-entry inspection — 2026-11-29
+
+Owner authorised read-only duplicate investigation. Selected the unverified
+service-area-style rushx entry, not verified Jamia Nagar. Its owner dashboard states
+“Your business is not visible to customers” and “Not publicly visible”. It lists
+Repair service, business phone/website and broad service areas; no hours. This is
+explicit platform status, not an inference from missing search results. It does
+not establish that a second independent public Maps record exists.
+
+Reviews panel requires verification to get first reviews; no customer reviews
+inspected/copied. Photos panel says photos not visible until verified and displays
+add-cover/add-logo/add-photo prompts, no uploaded media cards in inspected view.
+People/access lists current business account as primary owner; no additional direct
+profile people listed. It also references linked Business Manager administration;
+linked administrators/apps were not fully audited. No private IDs/session URLs or
+individual personal identities retained in Git. Posts/drafts/linked-app content
+not inventoried; do not claim the entry is completely empty or removal risk-free.
+
+Recommendation: retain verified Jamia Nagar profile as canonical; redundant
+unverified account-entry cleanup is more appropriate to investigate than Maps merge
+based on current visibility evidence. Before final removal: check posts/drafts and
+linked access/content; preview exact removal dialog and obtain specific action-time
+owner confirmation for permanent content/manager removal. Do not mark the operating
+business permanently closed, verify the redundant entry, remove the verified shop,
+or promise removal from Maps based on account deletion. No removal/merge, access
+change, verification or support message performed. T015 investigation continues.
+Documentation diff check passed; no application changes/tests for this evidence.
