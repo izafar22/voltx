@@ -478,3 +478,51 @@ action. Earlier access blocker no longer prevents this sampled inspection.
 Second asset identity remains unverified; do not infer safe duplicate deletion.
 No external setting changed, no private IDs/metrics retained. Documentation-only
 verification: reviewed diff and git diff --check; application tests not run.
+
+
+## Owner-authorised production frontend promotion — 2026-11-29
+
+Owner merged PR #90 and explicitly approved production promotion in chat.
+Release ref: release_20261129_version1.4.1 at
+8689b3b96e1750ff619455af20fa8f9d74085401, exact latest fetched repair-mvp.
+Frontend source differs from former production 0d82d7a only in PublicPage.jsx,
+StoryPages.jsx and its regression test: the approved home/services copy tranche.
+No unrelated frontend selection or backend promotion.
+
+Tested artifact: integration Tests run 46288438471, test and staging deployment
+jobs successful. Backend/frontend unit suites, production build, public browser
+and Storybook checks passed on that exact source. Downloaded staging-release
+artifact, validated tar entries/manifest references and extracted only frontend
+files without rebuilding; confirmed SEO copy and no CI localhost API origin.
+Frontend tar SHA256: 3826a9dffef7b9b037af9bf5846bfd94e54922c20d29175a9f7ba2ca18099e7c;
+local and transferred archive hashes matched.
+
+Operator SSH key documented in RUSHX_PROJECT_STATE.md provided access after
+restricted release-check accounts failed. Existing installed release helper hash
+matched repository source. Existing frontend symlink, rollback target, Nginx
+routing/configuration and disk capacity checked. Ran existing atomic frontend
+deploy script as rushx-deploy through the operator account; promotion, switch
+and local/public homepage smoke checks succeeded. Script printed non-fatal find
+working-directory warnings because inherited /home/ubuntu was inaccessible to
+rushx-deploy; both asset validation and final deployment completed successfully.
+No permission, hosting, DNS, TLS, environment or auto-deploy setting changed.
+
+Live frontend release directory: /var/www/rushx/releases/
+8689b3b96e1750ff619455af20fa8f9d74085401. Live asset-manifest bytes equal tested
+artifact; SHA256 2f83126581779dad038eb1460bf616e461cc2e1766621c272853d26ca2e3bce8.
+Backend unchanged: /opt/rushx/releases/
+0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1/backend, rushx-backend active,
+MainPID 143931 before and after deployment. Neither backend restart nor database
+operation performed.
+
+External HTTPS /, /services, /api/ and asset manifest returned 200. Browser
+rendered approved category, pickup, address and hours copy on home/services; each
+page has one H1, expected unique title and correct production canonical. No live
+repair submission, OTP, payment or WhatsApp send exercised. CI covered isolated
+flows; full live authenticated acceptance is not claimed.
+
+Previous frontend retained for rollback: 0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1.
+Use installed restricted switch helper to restore that exact release if required;
+no rollback was necessary. Automatic production deployment remains disabled.
+This establishes selected commercial-copy release only, not Google recrawl,
+ranking or traffic improvement, editorial publication or completion of all SEO.
