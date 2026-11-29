@@ -218,3 +218,12 @@ T005/T006/T007 remain IN_PROGRESS, T008 IN_PROGRESS, T009/T010 PLANNED.
 Checks: documentation links/statuses, candidate metrics/requirements unchanged,
 git diff --check. No app suites run locally for research-only documentation.
 Current-head CI remains separate; PR #89 stays draft targeting repair-mvp.
+
+
+### Owner case availability follow-up — 2026-11-29
+
+Owner confirms a workflow-following repair example exists; images not yet available.
+Claims assessment updated with owner-reported availability and pending anonymised
+facts/permission. No case outcome or publication approval inferred. Text-only
+verified case is allowed as a proposal; no image requirement added. T008 remains
+IN_PROGRESS. Documentation diff check passed; no app change or tests required.
