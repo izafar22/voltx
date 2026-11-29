@@ -236,3 +236,19 @@ not verified available; earlier availability note is historical. Claims inventor
 corrected. Continue independent work without case/testimonial/outcome claims;
 no customer information collected or publication authorized. git diff --check
 passed for this documentation-only correction.
+
+
+## 2026-11-29 — T012 qualification decision and attribution design
+
+Owner continuation authorizes preparatory T012 design; T003/T004 satisfied.
+Owner selected serviceable EV charger repair enquiry with enough details for
+assessment as qualification threshold, before technical acceptance. Canonical
+D03 provenance/design in [design section 13](design.md#13-enquiry-qualification-and-attribution-design--2026-11-29).
+Inspected RepairNew payload, RepairCreate/create_repair idempotency, repairApi and
+repairDestination; focused source search found no acquisition attribution contract.
+An initial search used nonexistent guessed paths; file discovery corrected them
+before source assessment. No live data inspected, lead count or organic join claimed.
+T012 IN_PROGRESS; D04/D05 and detailed review/maturity rules unresolved. T005–T008
+remain IN_PROGRESS; no optional case evidence or target approval fabricated.
+Checks: documentation diff/status/links and approved requirements unchanged. No
+app tests for design-only changes; current-head CI tracked separately. No rollout.

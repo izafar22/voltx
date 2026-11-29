@@ -546,3 +546,94 @@ T004 owner business-fact/reviewer intake is now complete with unresolved limits
 explicitly qualified, not stalled on invented mandatory questions. Independent shop,
 claim/case evidence, GBP eligibility/identity, GSC access path, privacy and future
 implementation/publication gates remain separate. No account or public page changed.
+
+
+## 13. Enquiry qualification and attribution design — 2026-11-29
+
+T012 IN_PROGRESS; owner “lets proceed” authorizes design/source inspection only.
+This section is the canonical measurement decision extension, not a new lead
+tracker. M17/M18 remain disabled. No live customer query, collection, consent change
+or tracker installation performed. Source inspection is branch evidence, not proof
+of current deployed behavior.
+
+### D03 owner decision: qualification
+
+Owner explicitly selected “Serviceable repair enquiry with enough details” in this
+session. Adopt: a genuine EV charger repair enquiry within current Delhi NCR scope
+with enough information for initial assessment. Technical acceptance is a separate
+later milestone, not the qualification threshold. This approves that definition;
+reviewer capacity, detailed deduplication/maturity and operational reporting gates
+below are proposals unless separately approved. No lead count is claimed.
+
+| Stage | Proposed counting contract | Evidence / limitation |
+|---|---|---|
+| Website visit | Page/session observation only if permitted existing source supports it | Not an enquiry; GSC clicks are search interactions, not measured sessions |
+| CTA interaction | Click to booking/WhatsApp/call if separately measurable | Not a submitted request or conversation; no new click tracking installed |
+| Submitted repair enquiry (M14) | Distinct genuine persisted repair request; source creation time; exclude known tests/spam/idempotent retries | Inspected POST /repairs supports persistence/idempotency. No live totals queried |
+| Qualified enquiry (M15) | Owner-approved serviceability/assessment definition above; manually reviewed from existing authorised operational source | Pending and insufficient-information states remain separate; not automatically derived from form validity or acceptance |
+| Technical acceptance | Existing operational acceptance decision | Separate later milestone; do not silently redefine qualification |
+| Paid/completed customer | Optional business outcome | M17/M18 disabled; no revenue/customer data collection implied |
+
+Enough details (proposed checklist): charger/vehicle category or meaningful description,
+reported symptom, usable way to respond through the existing authorised channel,
+and service location sufficient to establish Delhi NCR. Brand/model/rating are
+requested when known; inability to name a model alone must not force rejection.
+Do not collect precise location/contact data in SEO Git evidence. Hardware/model
+feasibility remains a technical assessment, not an assumed universal repair guarantee.
+
+### Proposed review, exclusions and maturity
+
+- Use existing request identity privately to avoid counting idempotent retries twice.
+  Multiple genuine separate repairs from one person are not automatically duplicates;
+  reviewer assesses same-equipment/same-fault repeats before excluding them.
+- Explicit classes: PENDING_REVIEW, NEEDS_INFORMATION, QUALIFIED, OUT_OF_SCOPE,
+  SPAM_TEST_DUPLICATE. These are analytical proposals, not new application states.
+  No operational repair status or database enum changed.
+- Propose owner review within seven days where feasible; this is a capacity proposal,
+  not an SLA or approved reporting window. Publish report cutoff and unresolved ages.
+  Pending is never automatically unqualified at cutoff. Show matured and pending
+  cohorts separately; later review updates versioned reports without silent rewrites.
+- Qualification rate uses qualified / reviewed eligible genuine submissions under
+  the same approved cohort/window. Show numerator/denominator and pending exclusions;
+  never divide a weekly lead count by unrelated GSC clicks as a conversion rate.
+  Missing collection is NOT AVAILABLE, not zero enquiries.
+
+### D04 attribution feasibility and decision still required
+
+Inspected source:
+`frontend/src/pages/customer/RepairNew.jsx` constructs charger/problem/consent and
+address-reference payloads; its `source` state means saved-versus-other charger,
+NOT acquisition channel. `backend/server.py` RepairCreate declares no organic/
+referrer/UTM field. `frontend/src/lib/repairDestination.js` retains only allowlisted
+repair destinations through sign-in. Focused source search found no UTM/referrer
+collection in the inspected frontend/backend application paths; this is not proof
+that no external analytics exists. No raw referrer or third-party records accessed.
+
+Consequently M16 organic lead attribution is NOT AVAILABLE from this evidence.
+GSC query clicks cannot be linked to individual repair identities. Do not infer
+organic leads by matching date, customer geography, landing URL or search totals.
+GBP interactions, Google Maps, organic web, paid search, direct and referral are
+separate channels; no default merging into “Google”.
+
+First investigate any existing authorised analytics/CRM source without creating a
+parallel system. If none supports the join, propose a separately reviewed minimal
+collection design later: channel taxonomy, model/window, authentication continuity,
+WhatsApp/call coverage, consent and retention must be decided before implementation.
+Optional manual “how did you find us” would be self-reported discovery, not verified
+web attribution; no field or operator process has been added. Unknown stays unknown.
+No first/last-touch window approved in this session.
+
+### D05 storage and operational acceptance
+
+Private records, contact/location data, session identifiers, raw queries/referrers,
+repair IDs and small sensitive aggregates stay outside Git. Existing approved
+controlled storage, permitted aggregate schema, retention/access roles and minimum
+cell rules remain unresolved. No numeric threshold or storage tool is invented.
+Git records definitions, approval provenance, source availability and non-sensitive
+technical checks only. A user response choosing qualification does not approve
+private exports, joins, storage or a tracking rollout.
+
+Before calling T012 DONE: owner approves detailed review/dedup/maturity contracts,
+attribution model or explicit unavailable fallback, and privacy/retention destination;
+confirm feasible operator/source ownership. Later T021 has its own pilot gate.
+No existing repair/auth/WhatsApp behavior is changed by this design.

@@ -7,7 +7,7 @@ Prepared 2026-11-29 (Asia/Kolkata) from [approved requirements](requirements.md)
 
 The owner said “ok lets move ahead to the next stage” after the concrete strategy review packet. This is recorded as acceptance of strategy direction for task planning and authorization to prepare this backlog. Subsequent owner “ok proceed” accepted this task plan for the initial public-only T001–T004 tranche; see validation.md for provenance. It is not approval of unresolved operational defaults, merge, publication, accounts, private collection, code implementation or deployment. Independent strategy review has not been supplied. PR #89 is still open; no merge is performed here.
 
-Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. T005 is IN_PROGRESS after authenticated access and T006 IN_PROGRESS following owner continuation; T007 is IN_PROGRESS with candidate-only research and T008 with claims assessment; other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
+Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. T005 is IN_PROGRESS after authenticated access and T006 IN_PROGRESS following owner continuation; T007 is IN_PROGRESS with candidate-only research and T008 with claims assessment; T012 is IN_PROGRESS on its satisfied T003/T004 prerequisites; other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
 
 ## Owners, states and evidence rules
 
@@ -30,7 +30,7 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T009 | Primary keyword register and rank protocol | SEO-T007 | 6–10 | PLANNED |
 | SEO-T010 | Canonical page mapping and research-backed design checkpoint | SEO-T007, SEO-T008 | 8–10 | PLANNED |
 | SEO-T011 | Prioritized findings and scoped change selection | SEO-T002, SEO-T006, SEO-T010 | 8–14 | PLANNED |
-| SEO-T012 | Enquiry qualification and attribution design | SEO-T003, SEO-T004 | 4–10 | PLANNED |
+| SEO-T012 | Enquiry qualification and attribution design | SEO-T003, SEO-T004 | 4–10 | IN_PROGRESS |
 | SEO-T013 | Commercial page copy and UX specifications | SEO-T010, SEO-T008 | 8–14 | PLANNED |
 | SEO-T014 | Repair-focused editorial briefs | SEO-T007, SEO-T010, SEO-T008 | 8–14 | PLANNED |
 | SEO-T015 | Local eligibility and presence plan | SEO-T004, SEO-T008 | 8–14 | PLANNED |
@@ -162,7 +162,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: tasks.md selected tranche; technical-findings.md; validation.md.
 
 ### SEO-T012 — Enquiry qualification and attribution design
-- Status: PLANNED. Proposed role(s): Owner: definitions/privacy; Codex: feasible design.
+- Status: IN_PROGRESS (2026-11-29: owner qualification definition approved; source feasibility/design in design.md section 13; D04/D05 and detailed operational rules pending). Proposed role(s): Owner: definitions/privacy; Codex: feasible design.
 - Requirements: REQ-SEO-002/012/013/016.
 - Hard predecessors: SEO-T003, SEO-T004.
 - External gates: D03–D05; no production data query or tracking changes.
