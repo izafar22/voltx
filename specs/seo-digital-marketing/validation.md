@@ -280,3 +280,16 @@ the approved primary denominator. Earlier candidate-only statements are historic
 This approves targeting priority, not measured rank, location configuration, page
 assignment, specific public copy or publication. First-page objective remains
 non-guaranteed. All ranks UNKNOWN; T009/T010 remain IN_PROGRESS.
+
+
+## 2026-11-29 — exact commercial-copy review packet
+
+Owner “lets proceed” authorizes mapping review and concrete draft preparation.
+Source PublicPage metadata, HomeStory and current canonical map inspected. Exact
+home/services copy, metadata, links, category/business blocks, shared-coverage
+consistency and future verification scope are in design.md section 14 revision 1.
+Five primary terms retained; truck service coverage preserved despite secondary
+keyword priority. Mapping/copy still pending owner technical review; T010 IN_PROGRESS,
+T013 preparatory draft only. No app change, new routes/schema or deployment.
+Checks: diff check, document links, approved primary IDs and requirements unchanged.
+No application suites run for draft-only documentation; CI tracked separately.

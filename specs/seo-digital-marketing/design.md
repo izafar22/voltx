@@ -637,3 +637,141 @@ Before calling T012 DONE: owner approves detailed review/dedup/maturity contract
 attribution model or explicit unavailable fallback, and privacy/retention destination;
 confirm feasible operator/source ownership. Later T021 has its own pilot gate.
 No existing repair/auth/WhatsApp behavior is changed by this design.
+
+
+## 14. Homepage/services copy review packet — revision 1, 2026-11-29
+
+Owner continuation authorizes a concrete draft, not publication or app changes.
+Preparatory copy for T013; T010 mapping review remains pending. Canonical primary
+keywords are KW-001/002/006/007/008. No rank/volume evidence or guaranteed outcome
+added. Owner technical review applies to this exact revision. Cases/images remain
+deferred and are not used as proof. No schema/routing change proposed here.
+
+### Mapping recommendation and editorial review
+
+Keep `/services` as the preferred page proposal for all five primary terms, supported
+by category-specific sections on that page. Homepage explains RushX/location and
+routes visitors to services or the existing repair form. This avoids near-identical
+city/category pages. Separate titles and page purpose reduce duplication; they do
+not guarantee avoidance of search cannibalisation. Draft mapping remains in
+keyword-page-map.csv; register canonical assignments stay UNASSIGNED until approval.
+Secondary station/DC/OBC terms require equipment-specific review and are not generic
+claims of onsite station maintenance or universal compatibility. Truck receives a
+service section despite secondary keyword priority; lower search priority does not
+remove owner-confirmed service coverage.
+
+### Exact homepage draft
+
+Document title: **RushX EV Charger Repair | Jamia Nagar, Delhi NCR**
+
+Meta description: **EV charger repair for e-rickshaws, scooters, cars and trucks.
+Visit RushX in Jamia Nagar, New Delhi, or arrange free pickup within Delhi NCR.**
+
+Eyebrow: **EV charger repair in Delhi NCR**
+
+H1 (preserve brand promise): **Repair when possible. Replace when necessary.**
+
+Intro: **RushX repairs and assesses EV chargers used with e-rickshaws, electric
+scooters, cars and trucks. Visit our Jamia Nagar shop or request free pickup within
+Delhi NCR. We assess the charger and explain the proposed work before you approve
+a repair. Repair feasibility depends on the model, fault, parts and safe testing.**
+
+Primary CTA: **Book a Repair** → existing `/repairs/new`.
+Supporting link: **Explore charger repair services** → `/services`.
+No auth flow, destination preservation or submission contract change.
+
+Service preview supporting text: **Tell us the vehicle type, charger brand/model
+if known, and what has gone wrong. We confirm the next assessment step before you
+send equipment or arrange pickup.**
+
+Business details block:
+**Visit RushX: C-29/184, behind Zakir Nagar Post Office, Jamia Nagar, New Delhi 110025.
+Shop open every day, 8 am–10 pm. Online enquiries can be submitted 24/7.
+Free pickup within Delhi NCR; timing and equipment arrangements are confirmed
+with you.**
+
+Process supporting copy: **Share the fault, review the assessment and quotation,
+and approve the proposed work before repair. We keep you informed through the
+repair workflow, with WhatsApp updates where enabled and consented to, and repair
+progress in your account. Testing and return arrangements follow the agreed scope.**
+
+WhatsApp operation is owner-reported; wording must not imply guaranteed message
+delivery. No repair-result/certification/testimonial/case count appears in this draft.
+
+### Exact services draft
+
+Document title: **EV Charger Repair in Delhi NCR | RushX**
+
+Meta description: **Charger repair for e-rickshaws, electric scooters, cars and
+trucks in Delhi NCR. Inspection, repair approval and free pickup arranged with RushX.**
+
+H1: **EV charger repair services in Delhi NCR**
+
+Intro: **A charger fault can interrupt your work or daily travel. RushX assesses
+multi-brand EV chargers and carries out repairs where technically feasible. Share
+the charger details and symptoms so we can confirm compatibility, inspection and
+pickup arrangements. An assessment may recommend replacement when repair is unsuitable.**
+
+H2: **Charger repair by vehicle type**
+
+H3: **E-rickshaw charger repair**
+**Repair enquiries for chargers used with e-rickshaws. Tell us the charger brand,
+model or output rating if known, and describe the fault. We assess the equipment
+before confirming the repair scope.**
+
+H3: **Electric scooter charger repair**
+**Assessment of chargers used with electric scooters. Share any indicator changes,
+charging interruptions or visible damage. We check the reported charger problem;
+a charging symptom alone does not establish that the charger is the cause.**
+
+H3: **EV car charger repair**
+**Repair enquiries for compatible EV car charging equipment. Tell us the exact
+charger model and type so we can confirm what can be inspected and safely tested.
+Acceptance is specific to the equipment and fault.**
+
+H3: **EV truck charger repair**
+**We also consider chargers used with electric trucks. Contact us with equipment
+details before transport so we can confirm assessment, handling and testing options.**
+
+Retain existing PCB/AC/DC/power-electronics sections and existing anchors only after
+technical review; category sections describe users, existing sections describe
+equipment. Do not invent kW limits, OBC capability or new route/anchor names here.
+
+H2: **Free pickup in Delhi NCR, or visit our shop**
+**Customers can visit our Jamia Nagar shop every day from 8 am to 10 pm. Pickup
+within Delhi NCR has no pickup charge. Contact us to coordinate timing and equipment
+arrangements before handing over a charger. Return arrangements and any related
+charges are confirmed separately.**
+
+H2: **Know the proposed work before you approve it**
+**Inspection helps establish the fault and whether repair is feasible. We explain
+the proposed scope and quotation for your approval. Repair and testing follow the
+accepted scope; any warranty terms must be stated in your quotation.**
+
+Primary CTA: **Book a Repair** → existing `/repairs/new`.
+Supporting link: **See the repair process** → existing `/how-it-works`.
+
+### Consistency fixes included in proposed scope
+
+Current shared coverage copy says doorstep collection is not promised, conflicting
+with the newer owner-confirmed free pickup offer. If this packet is approved, update
+that shared coverage wording consistently to the qualified pickup/location text
+above. This is part of the future copy change, not a claim that live text was fixed.
+The earlier Mumbai blog discrepancy remains separately reviewed; do not silently
+change unrelated articles through this packet. Preserve illustrative-image disclosure.
+
+### Review and implementation acceptance
+
+Owner reviews: mapping `/services` for primary terms; exact service/category wording;
+address/hours/pickup text; WhatsApp qualification and quotation-specific warranty.
+Approval must reference this revision and any requested edits. No assumed personal
+reviewer name/title is published. Lack of case photos does not block this packet.
+
+After mapping/copy approval and selection under T011/T013/T018: implement only the
+reviewed text/metadata/link changes using existing components/design tokens; keep
+routes/canonicals/auth unchanged. Validate responsive appearance, one H1, metadata,
+internal/CTA links, shared coverage consistency and existing public-page tests/build.
+Check no duplicate canonical/metadata on navigation and no unintended auth/repair
+regression. Performance fixes stay a distinct measured proposal. Merge/deployment
+remain separately authorised. Until then T010 IN_PROGRESS, T013 PLANNED/preparatory
+draft only; no implementation-stage completion inferred.
