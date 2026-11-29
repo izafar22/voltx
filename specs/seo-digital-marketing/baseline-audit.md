@@ -129,3 +129,59 @@ customer/finance data, field CWV/lab performance, full mobile/accessibility test
 complete backlink/competitor research, site-wide content safety or schema audit,
 host redirect/security audit and production release identity. Private-source
 availability and business gaps are recorded in [validation.md](validation.md).
+
+
+## Read-only measurement follow-up — 2026-11-29 IST
+
+Owner “ok lets proceed” activated T005 read-only source-access inspection and T006
+public performance measurement. No settings/indexing request, account creation,
+tracker installation, publication or release was authorized or performed.
+
+### Public PageSpeed evidence
+
+The unauthenticated PSI v5 API returned HTTP 429 / RESOURCE_EXHAUSTED at
+2026-11-29T05:24:41Z. No key was supplied or retained. The public PSI browser UI
+subsequently returned the following mobile results:
+
+| URL | Report time IST | Field data (latest 28-day period shown) | Single lab sample |
+|---|---|---|---|
+| `/` | 10:54:56 | This URL selected; assessment Failed; p75 LCP 3.5 s, CLS 0, INP N/A; FCP 3.1 s, TTFB 1.2 s | Performance 70; FCP 2.0 s, LCP 10.2 s, TBT 120 ms, CLS 0, Speed Index 4.4 s |
+| `/services` | 10:55:15 | No Data; no URL/origin field pass inferred | Performance 72; FCP 1.8 s, LCP 10.1 s, TBT 70 ms, CLS 0, Speed Index 4.0 s |
+
+Sources: [homepage first report](https://pagespeed.web.dev/analysis/https-evchargerrepair-in/nv9sav8z254dbqja7u07f5?form_factor=mobile),
+[homepage repeat](https://pagespeed.web.dev/analysis/https-evchargerrepair-in/rzdexb254qrvizbhc3ddph?form_factor=mobile),
+[services report](https://pagespeed.web.dev/analysis/https-evchargerrepair-in-services/dz89ynz0vo4b6n0rq86864?form_factor=mobile).
+The homepage repeat displayed report time 10:55:31 but retained capture time
+10:54 and identical lab values. Independence could not be established, so it is
+not counted as a second independent lab run. No three-run median is claimed.
+
+Both displayed Emulated Moto G Power, Lighthouse 13.6.0, Slow 4G, initial page
+load, single-page session, HeadlessChromium 157.0.8103.38. Test datacenter was not
+established. Services capture time: 10:55 IST. Public UI observations, not retained
+Lighthouse JSON/trace exports. Raw millisecond precision is not inferred from
+rounded displayed seconds. Exact field collection date boundaries/sample count
+were not exposed in the inspected view. Field data is historical, lab data synthetic;
+TBT is not INP. [Google PSI methodology](https://developers.google.com/speed/docs/insights/v5/about)
+explains p75 and the trailing window. Lighthouse SEO 100 on both pages is a basic
+check result, not evidence of indexing, authority, rankings or lead generation.
+
+Suggested investigations from both reports: caching, render-blocking requests,
+image delivery and unused JavaScript/CSS. Their estimated savings are diagnostic
+hypotheses, not measured gains or approved changes. Inspect LCP element and network
+waterfall/source before selecting any implementation. T006 remains IN_PROGRESS:
+three independently captured comparable runs per selected template and remaining
+representative-template/mobile checks are outstanding. Missing field coverage is
+recorded rather than fabricated.
+
+### Search Console access checkpoint
+
+No purpose-built GSC connector was available in this session. The available browser
+had no existing tabs/authenticated GSC session. Opening Search Console reached its
+public about page; Start now reached Google's email sign-in screen. No account
+identifier, password or OTP was entered, and no private property/report was inspected.
+T005 is BLOCKED on owner sign-in to the existing authorized account, then confirmation
+of the actual property. Next: inspect read-only aggregate search/indexing evidence
+with source window/filters and safe-storage review; never commit sensitive queries,
+personal URL parameters, account/session data or raw private exports. Owner access
+reported earlier does not establish agent access. No indexing request or new
+ownership verification should be performed. M01–M05 remain unavailable.

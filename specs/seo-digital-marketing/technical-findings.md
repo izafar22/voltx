@@ -42,3 +42,16 @@ pickup. F003 now has explicit owner evidence for pickup area/price and F005 for 
 daily hours window, with canonical facts in design section 2. Existing public-page
 wording and baseline snapshots are unchanged. Contextual scheduling/handling and
 claim/profile verification remain separate, not reasons to erase the supplied facts.
+
+
+## SEO-F008 — Mobile loading performance (2026-11-29)
+
+Verified public PSI homepage URL-level field p75 LCP 3.5 s, CLS 0, INP unavailable;
+UI assessment Failed. Single mobile lab LCP: home 10.2 s, services 10.1 s.
+Services field view: No Data. HIGH confidence in displayed results; root cause and
+ranking/conversion impact UNKNOWN. P1 performance investigation, not a release or
+ranking-penalty claim. [Sources/settings/limitations](baseline-audit.md#read-only-measurement-follow-up--2026-11-29-ist).
+Next: complete T006 comparable independent repeats, inspect LCP element/waterfall,
+then T011 selects scoped fixes. Target field p75 LCP <=2.5 s, CLS <=0.1, INP <=200 ms
+where available; validate lab improvements against comparable medians separately.
+Never turn unavailable INP or field data into a pass, or lab TBT into field INP.

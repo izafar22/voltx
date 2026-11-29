@@ -20,12 +20,12 @@ and documentation; owner remains decision source. No background schedule is enab
 | SEO-T003 | DONE for availability/privacy inventory | M01–M18 source availability and safe handling below; no private system inspected. Inventory completion does not mean tracking/source access is operational |
 | SEO-T004 | DONE for owner-fact/reviewer intake | Owner supplied address/visits, daily 08:00–22:00 shop opening, 24/7 website availability, free Delhi NCR pickup, technical reviewer nomination and GSC/GBP access. Unknown downstream handling/scheduling/exceptions and actual technical/profile/access verification remain qualified; see dated follow-ups |
 
-Current next action: review findings and permitted next research scope, establish the authorized source-access path, and
-continue only within authorized task scopes. T005 needs explicit GSC read-only access;
-T007/T008 now have T004 owner-fact intake satisfied, with specific technical review/scope gates retained. Public performance T006 remains
-PLANNED, not performed in this tranche. Code/content/profile/publishing/outreach/
-private-data and release tasks remain unactivated and separately gated. PR #89 is
-still draft; this work does not merge it.
+Current next action: complete T006 independent repeat/template coverage and resume T005
+following owner sign-in. Latest owner “ok lets proceed” authorizes these read-only
+checks; T005 is BLOCKED on authentication, T006 IN_PROGRESS with partial public
+measurements. See the dated baseline follow-up for sources, unavailable metrics and
+repeat-run limitations. Code/content/profile/publishing/outreach and release tasks
+remain separately gated; PR #89 stays draft.
 
 ## 2. Executed public checks
 
@@ -157,3 +157,18 @@ claim. This clarification changes documentation only; no website, GBP, GSC, acco
 private data, provider actions or deployment touched. Link/status/input consistency,
 protected baseline/requirements, unrelated tracker/local edits and whitespace are
 checked for this update; exact-head CI remains separate.
+
+
+## 2026-11-29 — T005/T006 follow-up verification
+
+Executed: public unauthenticated PSI API GET (429), public PSI UI home/services
+mobile tests, one homepage repeat (independence unverified), and GSC navigation to
+sign-in. No credentials/private reports collected. Partial results and report links
+are in [baseline follow-up](baseline-audit.md#read-only-measurement-follow-up--2026-11-29-ist).
+No median or completed T006 acceptance claimed. T005 owner action: sign in; T006
+Codex action: obtain independent comparable repeats and remaining template coverage.
+Fetched origin/repair-mvp remained `89120ad767e032b231198107b6389d8f31d3970c`;
+PR #89 base verified repair-mvp. Original checkout binary diff SHA256 remained
+`d32abf8526d6347ae77d21efe5894fca59f0cf77892d5ca50a940bc510091f18`.
+Documentation-only verification: git diff --check and scope/status consistency.
+Application suites not run locally for this evidence-only update; CI tracked separately.
