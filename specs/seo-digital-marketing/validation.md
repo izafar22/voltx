@@ -187,3 +187,18 @@ T005 IN_PROGRESS: D05 external evidence handling and remaining coverage outstand
 M17/M18 remain disabled. No live test/indexing request/validation/configuration action.
 Checks for this documentation-only update: git diff --check, task count/status and
 approved-requirements unchanged. Current-head CI must be checked after push.
+
+
+## 2026-11-29 — T007 initial research checkpoint
+
+Owner “lets proceed with the next” authorized continuation into public keyword/
+competitor research. Six provider searches and five direct publisher page reads;
+methods/queries/source links/limits in [competitor analysis](competitor-analysis.md).
+[Canonical register](keyword-research.csv): 16 stable candidate IDs, no approved
+primary targets, assigned pages, volumes, difficulty or measured ranks. T007 remains
+IN_PROGRESS; no controlled Google rank baseline. T006 performance gaps unchanged;
+no new samples this tranche. Next: claims inventory and proposed rank protocol before
+page assignments/implementation. Private source rows remain outside Git.
+Documentation checks: CSV schema/unique IDs/candidate/unknown fields, 26 task records,
+relative links, unchanged requirements and git diff --check. No app tests run locally
+for research-only artifacts; current-head CI tracked separately.

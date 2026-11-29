@@ -7,7 +7,7 @@ Prepared 2026-11-29 (Asia/Kolkata) from [approved requirements](requirements.md)
 
 The owner said “ok lets move ahead to the next stage” after the concrete strategy review packet. This is recorded as acceptance of strategy direction for task planning and authorization to prepare this backlog. Subsequent owner “ok proceed” accepted this task plan for the initial public-only T001–T004 tranche; see validation.md for provenance. It is not approval of unresolved operational defaults, merge, publication, accounts, private collection, code implementation or deployment. Independent strategy review has not been supplied. PR #89 is still open; no merge is performed here.
 
-Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. T005 is IN_PROGRESS after authenticated access and T006 IN_PROGRESS following owner continuation; other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
+Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. T005 is IN_PROGRESS after authenticated access and T006 IN_PROGRESS following owner continuation; T007 is IN_PROGRESS with candidate-only research; other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
 
 ## Owners, states and evidence rules
 
@@ -25,7 +25,7 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T004 | Business facts and reviewer confirmation | SEO-T001 | 1–3 | DONE |
 | SEO-T005 | Authorized GSC indexing and search baseline | SEO-T003 | 2–5 | IN_PROGRESS |
 | SEO-T006 | Mobile and performance baseline | SEO-T002 | 2–5 | IN_PROGRESS |
-| SEO-T007 | Keyword, intent and competitor research | SEO-T002, SEO-T004 | 4–7 | PLANNED |
+| SEO-T007 | Keyword, intent and competitor research | SEO-T002, SEO-T004 | 4–7 | IN_PROGRESS |
 | SEO-T008 | Trust and claims evidence assessment | SEO-T002, SEO-T004 | 4–7 | PLANNED |
 | SEO-T009 | Primary keyword register and rank protocol | SEO-T007 | 6–10 | PLANNED |
 | SEO-T010 | Canonical page mapping and research-backed design checkpoint | SEO-T007, SEO-T008 | 8–10 | PLANNED |
@@ -117,7 +117,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: technical-findings.md and validation.md; safe performance aggregates.
 
 ### SEO-T007 — Keyword, intent and competitor research
-- Status: PLANNED. Proposed role(s): Codex researcher; owner confirms service relevance.
+- Status: IN_PROGRESS (2026-11-29: 16 candidate terms and five directly inspected providers; controlled Google observations and target approval outstanding). Proposed role(s): Codex researcher; owner confirms service relevance.
 - Requirements: REQ-SEO-004.
 - Hard predecessors: SEO-T002, SEO-T004.
 - External gates: D01/D06 before target approval; evidence tool permissions.
