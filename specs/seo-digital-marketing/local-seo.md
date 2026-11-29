@@ -161,3 +161,21 @@ as a reproducible measurement; account access itself is now verified in this ses
 T015 remains IN_PROGRESS with concrete profile evidence; ownership role, permanent
 signage, staffed reception and two-entry relationship still not fully established.
 No new listing is needed merely because the earlier public web search found none.
+
+
+## Owner resolution — same business and staffed hours, 2026-11-29
+
+Owner confirms both entries are the same business and staff receive customers
+every day 08:00–22:00 Asia/Kolkata; canonical provenance in design.md. Earlier
+relationship/staffing unknowns are historical. Two account entries are now
+owner-confirmed duplication of the same business, but the unverified entry's public
+publication/Maps status is unestablished. Do not infer two live Maps duplicates or
+choose deletion versus merge without Google's specific handling review.
+
+Exact proposed live-hours change, not applied: verified Jamia Nagar profile,
+Hours: replace “Open with no main hours” with daily Monday–Sunday 08:00–22:00,
+Asia/Kolkata. Do not set 24-hour shop hours; online enquiries remain distinct.
+Owner factual confirmation is not an instruction to Save. T020 remains unactivated.
+Preserve verified entry and pending phone/chat edits; no resubmission or support
+message. Review official duplicate-handling guidance before proposing a specific
+operation on the unverified entry. Signage/name continuity still unresolved.

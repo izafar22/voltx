@@ -379,3 +379,9 @@ review request, provider message or export. Profile existence/access now verifie
 eligibility/branding consistency is not inferred. Owner questions: entry relationship
 and staffed reception hours. T015 IN_PROGRESS; no T020 activation. Documentation
 diff/status/link check only; application suites not run for evidence-only update.
+
+
+Owner follow-up 2026-11-29: both rushx entries represent same business; reception
+staffed daily 08:00–22:00. Canonical design/local plan updated, exact hours proposal
+prepared but not saved. No live profile action/duplicate removal or merge. Diff check
+passed.
