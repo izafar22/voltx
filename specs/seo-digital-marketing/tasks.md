@@ -7,7 +7,7 @@ Prepared 2026-11-29 (Asia/Kolkata) from [approved requirements](requirements.md)
 
 The owner said “ok lets move ahead to the next stage” after the concrete strategy review packet. This is recorded as acceptance of strategy direction for task planning and authorization to prepare this backlog. Subsequent owner “ok proceed” accepted this task plan for the initial public-only T001–T004 tranche; see validation.md for provenance. It is not approval of unresolved operational defaults, merge, publication, accounts, private collection, code implementation or deployment. Independent strategy review has not been supplied. PR #89 is still open; no merge is performed here.
 
-Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. T005 is BLOCKED on sign-in and T006 IN_PROGRESS following owner continuation; other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
+Parent IDs SEO-001–SEO-014 remain workstreams. SEO-T001–SEO-T026 below are proposed executable tickets. Requirements evidence dependencies are not copied as full-workstream completion blockers. Hard task edges below are independently checked acyclic. T001–T004 now record scoped completion; T004 is the owner-fact intake, not independent capability/profile verification. T005 is IN_PROGRESS after authenticated access and T006 IN_PROGRESS following owner continuation; other tasks remain PLANNED and unactivated; external gates may block activation without blocking authorized independent work.
 
 ## Owners, states and evidence rules
 
@@ -23,7 +23,7 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T002 | Public URL, rendering and funnel baseline | SEO-T001 | 1–3 | DONE |
 | SEO-T003 | Source access inventory and privacy classification | SEO-T001 | 1–3 | DONE |
 | SEO-T004 | Business facts and reviewer confirmation | SEO-T001 | 1–3 | DONE |
-| SEO-T005 | Authorized GSC indexing and search baseline | SEO-T003 | 2–5 | BLOCKED |
+| SEO-T005 | Authorized GSC indexing and search baseline | SEO-T003 | 2–5 | IN_PROGRESS |
 | SEO-T006 | Mobile and performance baseline | SEO-T002 | 2–5 | IN_PROGRESS |
 | SEO-T007 | Keyword, intent and competitor research | SEO-T002, SEO-T004 | 4–7 | PLANNED |
 | SEO-T008 | Trust and claims evidence assessment | SEO-T002, SEO-T004 | 4–7 | PLANNED |
@@ -99,7 +99,7 @@ Scoped completion/evidence: [validation.md](validation.md); completion does not 
 Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 08:00–22:00 shop hours, 24/7 website availability, free Delhi NCR pickup, owner technical-reviewer nomination and owner GSC/GBP access. Remaining case/technical review, profile verification, agent access and specific handling/timing/holiday exceptions are UNKNOWN or separate downstream gates, not fabricated facts. Evidence: [validation.md](validation.md).
 
 ### SEO-T005 — Authorized GSC indexing and search baseline
-- Status: BLOCKED (2026-11-29: owner sign-in required; no authenticated browser/source access). Proposed role(s): Owner: access; Codex: approved read-only analysis.
+- Status: IN_PROGRESS (2026-11-29: authenticated domain access and sampled index/search evidence verified; safe private baseline retention/window and remaining coverage outstanding). Proposed role(s): Owner: access; Codex: approved read-only analysis.
 - Requirements: REQ-SEO-001/002/007/013.
 - Hard predecessors: SEO-T003.
 - External gates: Read-only GSC authorization and permitted aggregate extraction; no account setup/submission.

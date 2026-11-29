@@ -21,8 +21,8 @@ and documentation; owner remains decision source. No background schedule is enab
 | SEO-T004 | DONE for owner-fact/reviewer intake | Owner supplied address/visits, daily 08:00–22:00 shop opening, 24/7 website availability, free Delhi NCR pickup, technical reviewer nomination and GSC/GBP access. Unknown downstream handling/scheduling/exceptions and actual technical/profile/access verification remain qualified; see dated follow-ups |
 
 Current next action: complete T006 independent repeat/template coverage and resume T005
-following owner sign-in. Latest owner “ok lets proceed” authorizes these read-only
-checks; T005 is BLOCKED on authentication, T006 IN_PROGRESS with partial public
+following authenticated source inspection. Latest owner “ok lets proceed” authorizes these read-only
+checks; T005 is IN_PROGRESS after owner sign-in, T006 IN_PROGRESS with partial public
 measurements. See the dated baseline follow-up for sources, unavailable metrics and
 repeat-run limitations. Code/content/profile/publishing/outreach and release tasks
 remain separately gated; PR #89 stays draft.
@@ -172,3 +172,18 @@ PR #89 base verified repair-mvp. Original checkout binary diff SHA256 remained
 `d32abf8526d6347ae77d21efe5894fca59f0cf77892d5ca50a940bc510091f18`.
 Documentation-only verification: git diff --check and scope/status consistency.
 Application suites not run locally for this evidence-only update; CI tracked separately.
+
+
+## 2026-11-29 — authenticated GSC checkpoint supersedes access blocker
+
+Owner “signed in” returned browser control. Chrome domain property access verified;
+Performance, Page indexing and indexed URL Inspection for home/services inspected.
+See [baseline follow-up](baseline-audit.md#authenticated-gsc-follow-up--2026-11-29-ist)
+for reproducible scope, dates, technical evidence and explicit limitations. Earlier
+NOT AVAILABLE / no-private-source statements describe their dated initial tranche.
+Current M01–M04: accessible and observed, numeric history not persisted in Git;
+M05: sampled Google index/canonical evidence available. No private exports retained.
+T005 IN_PROGRESS: D05 external evidence handling and remaining coverage outstanding.
+M17/M18 remain disabled. No live test/indexing request/validation/configuration action.
+Checks for this documentation-only update: git diff --check, task count/status and
+approved-requirements unchanged. Current-head CI must be checked after push.

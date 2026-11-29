@@ -185,3 +185,57 @@ with source window/filters and safe-storage review; never commit sensitive queri
 personal URL parameters, account/session data or raw private exports. Owner access
 reported earlier does not establish agent access. No indexing request or new
 ownership verification should be performed. M01–M05 remain unavailable.
+
+
+## Authenticated GSC follow-up — 2026-11-29 IST
+
+Owner returned “signed in”; authorized read-only inspection resumed in Chrome using
+the owner-designated RushX account. Domain property `sc-domain:evchargerrepair.in`
+was selected from the property chooser. Earlier sign-in blocker is resolved for this
+session; future sessions must recheck actual access, not assume persistent credentials.
+No account permissions/settings, live tests, indexing requests or validation submissions
+were changed. No exports/screenshots/cookies or private analytics rows saved to Git.
+
+Search Results report was accessible: selected “3 months”, Web (text), no additional
+country/device/page/query filter displayed, daily chart. Chart described available
+observations from 11 November through 27 November 2026; last update “3 hours ago”.
+This is a partial available history, not evidence of a complete three-month baseline.
+Totals and query samples were reviewed in the authenticated source and summarized
+to the owner in chat; they remain outside Git pending D05 external-storage/retention
+and aggregate-suppression decisions. No rank cohort or Delhi-only rank was inferred
+from property-wide average position; clicks are not qualified enquiries. Recovery:
+open the domain property > Performance, reproduce the stated filters and record
+current source dates before comparing; rolling totals may change.
+
+Page indexing: All known pages selected; header last update 23/11/2026. Exclusion
+categories displayed “Blocked by robots.txt” and “Crawled - currently not indexed”.
+The latter's inspected examples were `/privacy-policy`, `/data-deletion` and
+`/blog/ev-charger-types-india`, with last crawls displayed 25 November. Header date,
+first detection 24 November and later example crawl dates disagree chronologically;
+record source discrepancy, do not manufacture one consistent freshness date. Robots
+exclusion examples were not inspected; do not assume they are unwanted exclusions
+or recommend unblocking protected app routes. No validate-fix action performed.
+
+Indexed URL Inspection (stored Google record, NOT live test):
+
+| Public URL | Result | Crawl/allowance | Canonical / discovery |
+|---|---|---|---|
+| `/` | URL is on Google; Page is indexed | Googlebot smartphone; fetch Successful; crawl/indexing allowed Yes; displayed last crawl 28 Nov 2026 22:01:32 (timezone not established) | User canonical self; Google canonical Inspected URL; sitemap listed |
+| `/services` | URL is on Google; Page is indexed | Googlebot smartphone; fetch Successful; crawl/indexing allowed Yes; displayed last crawl 13 Nov 2026 09:49:18 (timezone not established) | User canonical self; Google canonical Inspected URL; referring page homepage; Sitemaps field Temporary processing error |
+
+Homepage “View crawled page” HTML contained its specific title, canonical, H1,
+service content and internal links. This narrows F001: Google rendered substantive
+content for this historical sample. It does not prove every React URL is indexed,
+all resources loaded, current live rendering, rankings or need for an SSR migration.
+Services sitemap processing message coexists with indexed status; investigate
+freshness/discovery before interpreting it as an indexing failure.
+GSC Overview showed no mobile/desktop CWV data; earlier public PSI homepage field
+sample had data. Scope/source/timing differ; neither is substituted for the other.
+
+T005 now IN_PROGRESS: source identity/access and representative index evidence
+verified, but private baseline persistence/source windows and remaining coverage
+must be resolved before complete acceptance. Next: D05 safe external evidence
+handling, fixed source-window baseline, robots exclusion review and remaining
+representative URL evidence. M01–M04 are accessible/observed, not a durable numeric
+baseline; M05 has scoped index evidence. No private metrics are fabricated or lost
+behind a false completion status.

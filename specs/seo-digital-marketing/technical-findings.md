@@ -55,3 +55,16 @@ Next: complete T006 comparable independent repeats, inspect LCP element/waterfal
 then T011 selects scoped fixes. Target field p75 LCP <=2.5 s, CLS <=0.1, INP <=200 ms
 where available; validate lab improvements against comparable medians separately.
 Never turn unavailable INP or field data into a pass, or lab TBT into field INP.
+
+
+## F001 Google-evidence follow-up — 2026-11-29
+
+Homepage/services indexed records show successful smartphone crawls and self canonical
+selection. Homepage crawled HTML contains rendered content/metadata. The broad
+hypothesis that Google cannot render this site is unsupported for this sample.
+Raw-shell dependency remains an implementation characteristic; no blanket SSR
+migration is justified by it. Historical crawls do not prove current/all-page success.
+See baseline authenticated follow-up. Crawled-currently-not-indexed public examples
+need content/index investigation, not automatic request-indexing or route changes.
+Services discovery metadata reports a temporary sitemap processing error despite
+indexed status; scope/freshness investigation remains. No source anomaly was fixed.
