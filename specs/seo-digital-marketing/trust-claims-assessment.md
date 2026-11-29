@@ -18,7 +18,7 @@ classifies evidence and publication limits rather than creating a second fact st
 | CL06 | Inspection, quotation, approval, repair/testing and return | Public source copy in content.js/StoryPages.jsx; source establishes statements, not completed real repairs | Preserve qualified scope and approval language; verify actual case evidence before claiming measured outcomes |
 | CL07 | Real workshop/technician imagery | Owner confirms genuine images are not yet available; existing asset manifest identifies illustration/generated imagery; hero provenance does not verify actual staff/facility | Existing illustrations are not shop evidence. Obtain genuine permitted shop/signboard/workbench material; remove private details/metadata before publication. Do not relabel existing imagery as real |
 | CL08 | Technical reviewer | Owner nominated self; public name/title/qualifications not supplied | Reviewer must approve actual article/claim revision and date. Nomination is not approval or certification; no invented credential |
-| CL09 | Completed repair cases/test outcomes | Owner confirms a repair example exists and follows the repair workflow; details, outcome and publication permission not yet reviewed | Do not publish success rates, before/after claims or results yet. Need permitted equipment/fault/diagnosis/work/test/limitations evidence with technical sign-off |
+| CL09 | Completed repair cases/test outcomes | DEFERRED: owner will provide genuine details later; no usable case evidence currently supplied or reviewed | Do not publish success rates, before/after claims or results yet. Need permitted equipment/fault/diagnosis/work/test/limitations evidence with technical sign-off |
 | CL10 | Testimonials/reviews | No authenticated genuine customer-review evidence assessed | No fabricated quotes, review counts, stars or incentives. Customer names/phone/order IDs do not enter Git. Genuine feedback and permission must be verified separately |
 | CL11 | Warranty/price/turnaround | Existing FAQ says quote-specific warranty; no blanket duration/price/time supplied | Preserve quotation-specific limits. Do not borrow competitor pricing, warranty or service guarantees |
 | CL12 | Google trust/rank claim | GSC sampled indexing/search visibility verified in prior checkpoint | Indexed does not mean endorsed, certified, top-ranked or qualified leads. No Google-approved/recommended badge or guaranteed ranking language |
@@ -75,3 +75,15 @@ A text-only case can proceed once verified and approved; images are not a mandat
 blocker. Do not use generated images as proof of this real repair or request customer
 names, phone numbers, addresses, job IDs, invoices or message screenshots in Git.
 T008 stays IN_PROGRESS; reviewer public name/title remains unresolved.
+
+
+## Superseding owner clarification — 2026-11-29
+
+Owner will provide a repair example with genuine details later. Current state:
+DEFERRED / no usable case evidence supplied. The earlier availability statement is
+historical and does not establish an existing verified case. No conclusion about
+all past repairs or acquisition channels is inferred. Do not use a case, outcome,
+testimonial or repair-success claim until genuine facts and publication permission
+are reviewed. Images remain unavailable. Optional case material does not block
+research or briefs that omit those claims; other T008 technical/evidence gates
+remain in place. No further case details requested now.

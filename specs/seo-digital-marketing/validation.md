@@ -227,3 +227,12 @@ Claims assessment updated with owner-reported availability and pending anonymise
 facts/permission. No case outcome or publication approval inferred. Text-only
 verified case is allowed as a proposal; no image requirement added. T008 remains
 IN_PROGRESS. Documentation diff check passed; no app change or tests required.
+
+
+### Superseding case checkpoint — 2026-11-29
+
+Owner: genuine repair details will be provided later. Case evidence is DEFERRED,
+not verified available; earlier availability note is historical. Claims inventory
+corrected. Continue independent work without case/testimonial/outcome claims;
+no customer information collected or publication authorized. git diff --check
+passed for this documentation-only correction.
