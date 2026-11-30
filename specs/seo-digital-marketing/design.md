@@ -964,3 +964,33 @@ copy and /services assignment for additional targets. Implementation authorised
 for services paragraph, replacing existing coverage FAQ with approved wording,
 and existing /services internal link. Retains real premises and qualified pickup/
 repair/return conditions. No site-name, new route or GBP action selected.
+
+
+## 18. Owner-approved process-led homepage search presentation — 2026-11-30
+
+Owner explicitly approved: site name RushX, homepage title “EV Charger Repair in
+Delhi NCR | RushX”; description “RushX assesses your EV charger, explains the
+proposed repair and keeps you informed through inspection, approval, testing and
+return.” Homepage visible lead aligns with that wording and New Delhi/NCR coverage.
+Compact Assessment → Quotation & approval → Repair & testing → Return summary
+links to existing How it works. It is a high-level signpost, not a replacement
+for the detailed five-step journey/eight lifecycle states; existing ring remains
+on How it works only. No animation, new workflow engine or universal repair claim.
+
+Full accurate address remains visible in shared footer coverage section; section
+uses data-nosnippet from initial React render, excluding its address/hours/logistics
+text from Google text snippets. No global nosnippet/noindex or address concealment.
+Services and FAQ content remain outside this section. Scope concerns organic
+homepage listing, not GBP/Maps address removal or guaranteed suppression of
+location information from all Google sources.
+
+Static frontend head supplies matching title/description, one WebSite JSON-LD
+name RushX/url canonical root and og:site_name; existing public metadata manager
+reuses static tag and retains route-specific title/canonical. Shared SPA fallback
+means WebSite node also appears on app routes with canonical homepage identity,
+not a new per-route website. Existing favicon preserved. Studio backend untouched.
+
+Owner approval: “yes” to exact assistant proposal, after explicitly preferring
+process-led organic preview over Jamia Nagar/address-led wording. Earlier section
+14 homepage title/lead is superseded only for this selected scope. Merge and
+production promotion require separate approval. Google may rewrite previews.

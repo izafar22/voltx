@@ -460,3 +460,14 @@ See validation.md and current rank-measurement-protocol.md checkpoint.
 submitted once each after owner approval; both Google priority-queue confirmations
 verified. T005 fresh index content/outcomes still pending, not DONE from request
 acceptance. See validation.md; no repeated submissions or new automation.
+
+
+## Process-led homepage preview tranche — 2026-11-30
+
+Owner approved exact process description/title, compact four-part summary and
+address snippet exclusion after comparing old/new Google screenshots. T011
+selects section 18 design; T013 exact copy approved; T017/T018 IN_PROGRESS for
+this tranche only. Implemented homepage metadata/lead/summary, WebSite/site-name
+signal and shared-footer data-nosnippet. Earlier production tranches remain DONE.
+No GBP action or new lifecycle engine; T022 staging/production verification
+requires CI/merge/release gates. Evidence in validation.md.

@@ -306,3 +306,18 @@
 .rx-public .rx-story-coverage h2 {
   font-size: 1.35rem;
 }
+
+/* High-level summary; the detailed lifecycle remains on How it works. */
+.rx-process-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin: var(--space-4) 0;
+}
+.rx-process-summary li:not(:last-child)::after {
+  content: " →";
+  margin-inline-start: var(--space-2);
+  color: hsl(var(--brand-foreground));
+}

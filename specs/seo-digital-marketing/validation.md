@@ -738,3 +738,37 @@ read stored crawl/asset freshness and source-dated performance when available;
 maintain city-rank configuration and lead-attribution gaps separately. No private
 authenticated URLs or account identifiers persisted. git diff --check passed;
 application tests not run for documentation-only checkpoint.
+
+
+## Process-led search preview implementation — 2026-11-30
+
+Owner approved exact assistant title/snippet/scope proposal. Branch
+feature/rushx-process-search-preview starts at fetched origin/repair-mvp 7be577b.
+Homepage title now EV Charger Repair in Delhi NCR | RushX; exact approved meta
+description in static and rendered head; aligned hero lead uses New Delhi/NCR.
+Shared footer address remains visible but coverage section has data-nosnippet
+from initial React render (no global snippet/index blocking). Compact semantic
+four-part summary reuses existing closing section, token spacing/colour and link
+to unchanged detailed How it works. Static WebSite JSON-LD/name/root URL and
+og:site_name reuse existing runtime metadata without duplicates. Favicon unchanged.
+
+Executed: CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites,
+210 tests pass. CI=true yarn --cwd frontend build: pass. Built HTML JSON-LD parsed
+and exact single WebSite node/root/name plus favicon declaration verified.
+Local built-site browser: one H1, one og:site_name/node, visible address with
+exclusion attribute, approved lead/title, compact sequence and route link verified.
+375×900: scrollWidth 375, summary wraps into two lines; dark-theme screenshot
+visually inspected, light-theme no overflow. Existing /how-it-works destination
+confirmed by pathname/H1 and lifecycle element. First destination-heading wait
+used wrong expected text; subsequent DOM inspection confirmed actual existing H1
+“Your repair journey, without the guesswork.” No application failure found.
+Viewport reset and temporary server/tab closed. No screenshot committed.
+
+No merge/deployment, GSC re-request, Business Profile edit, customer interaction
+or live provider send. Google actual title/snippet/site-name selection and timing
+remain outside these local checks. Studio-rendered pages/backend unchanged.
+Rollback selected frontend commit or prior frontend artifact; no migration.
+Existing CI browser/accessibility checks pending on exact pushed head.
+Sources: https://developers.google.com/search/docs/appearance/snippet and
+https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag
+(data-nosnippet supported on section); site-name guidance in design section 15.

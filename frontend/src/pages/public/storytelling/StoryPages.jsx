@@ -46,11 +46,11 @@ export function HomeStory() {
             <em>Replace when necessary.</em>
           </h1>
           <p className="rx-lead">
-            RushX repairs and assesses EV chargers used with e-rickshaws, electric
-            scooters, cars and trucks. Visit our Jamia Nagar shop or request free
-            pickup within Delhi NCR. We assess the charger and explain the proposed
-            work before you approve a repair. Repair feasibility depends on the
-            model, fault, parts and safe testing.
+            RushX assesses your EV charger, explains the proposed repair and keeps
+            you informed through inspection, approval, testing and return. We
+            consider chargers used with e-rickshaws, scooters, cars and trucks in
+            New Delhi and Delhi NCR. Repair feasibility depends on the model,
+            fault, parts and safe testing.
           </p>
           <div className="rx-actions">
             <RepairLink />
@@ -109,8 +109,14 @@ export function HomeStory() {
             repair progress in your account. Testing and return arrangements
             follow the agreed scope.
           </p>
+          <ol className="rx-process-summary" aria-label="Repair process at a glance">
+            <li>Assessment</li>
+            <li>Quotation &amp; approval</li>
+            <li>Repair &amp; testing</li>
+            <li>Return</li>
+          </ol>
           <div className="rx-story-link-row">
-            <TextLink to="/how-it-works">See the five steps</TextLink>
+            <TextLink to="/how-it-works">See how it works</TextLink>
             <TextLink to="/about">Why RushX</TextLink>
           </div>
         </div>

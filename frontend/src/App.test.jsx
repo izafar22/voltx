@@ -103,3 +103,31 @@ test('repair destination is retained at the existing login boundary', async () =
   mockUser = null; await mount('/repairs/new');
   expect(sessionStorage.getItem('rushx.repair-destination')).toBe('/repairs/new');
 });
+
+
+test('homepage search preview leads with repair process while address stays visible but excluded from snippets', async () => {
+  mockUser = null;
+  // Static branding metadata must be reused rather than duplicated on navigation.
+  const siteName = document.createElement('meta');
+  siteName.setAttribute('property', 'og:site_name');
+  siteName.content = 'RushX';
+  document.head.appendChild(siteName);
+  await mount('/');
+  expect(document.title).toBe('EV Charger Repair in Delhi NCR | RushX');
+  expect(document.querySelector('meta[name="description"]').content).toBe('RushX assesses your EV charger, explains the proposed repair and keeps you informed through inspection, approval, testing and return.');
+  const address = container.querySelector('[aria-labelledby="coverage-heading"]');
+  expect(address.hasAttribute('data-nosnippet')).toBe(true);
+  expect(address.textContent).toContain('C-29/184');
+  expect(address.textContent).toContain('Jamia Nagar');
+  const summary = container.querySelector('[aria-label="Repair process at a glance"]');
+  expect([...summary.querySelectorAll('li')].map(x => x.textContent)).toEqual(['Assessment', 'Quotation & approval', 'Repair & testing', 'Return']);
+  expect(container.querySelector('.rx-story-next a[href="/how-it-works"]').textContent).toContain('See how it works');
+  expect(container.querySelector('.rx-lead').textContent).toContain('New Delhi');
+  expect(container.querySelector('.rx-lead').textContent).not.toContain('Jamia Nagar');
+  await mount('/services');
+  expect(document.querySelectorAll('meta[property="og:site_name"]')).toHaveLength(1);
+  expect(document.title).toBe('EV Charger Repair in Delhi NCR | RushX');
+  await act(async () => root.unmount());
+  root = createRoot(container);
+  siteName.remove();
+});
