@@ -606,3 +606,22 @@ near-me searches. Canonical target register primary-v2 has ten unique IDs (prior
 five plus Noida/Gurugram/Faridabad/near-me/Greater Noida); mapping stays reviewed
 only for previously assigned targets. No baseline/current rank filled from mixed
 observations. Proposed copy updated in design section 17, not implemented.
+
+
+## Approved NCR coverage implementation — 2026-11-30
+
+Owner explicitly approved section 17 exact copy and /services target mapping.
+Existing docs/seo-ncr-visibility branch/PR #93 extended coherently from research
+to selected implementation; fetched repair-mvp 6485ad6 remains an ancestor.
+Services pickup paragraph updated, existing coverage FAQ replaced with reviewed
+answer, FAQ internal link added to /services. Canonical keyword/map registers
+updated for approved assignments; no new route/title/schema/profile changes.
+Regression covers named cities, sole shop location, pre-collection arrangements
+and separately confirmed return terms.
+
+Executed: CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites,
+209 tests passed. CI=true yarn --cwd frontend build: passed. git diff --check:
+passed; mapping IDs/assignment consistency checked. No local browser/mobile
+rendering claimed; existing CI browser suite pending on exact implementation head.
+No live enquiry/OTP/payment/WhatsApp action, merge or production deployment.
+Rollback: revert selected copy/FAQ/link and mapping commit; no database migration.

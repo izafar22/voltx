@@ -186,6 +186,7 @@ export default function PublicPage() {
             </header>
             <section className="rx-all-faq">
               <FAQ items={faqs} />
+              <p><Link to="/services">Explore charger repair services and pickup coverage</Link></p>
               <div className="rx-actions">
                 <RepairLink />
               </div>

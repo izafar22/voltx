@@ -957,3 +957,10 @@ contact/signage/duplicate dependencies and review service areas; (4) T014/T016
 review useful technical content and legitimate citations; (5) T023 weekly
 comparable reporting, T025 month-end assessment and next-cycle prioritisation.
 Site-name/favicons support recognition, not proof of better city ranking.
+
+
+Section 17 owner approval — 2026-11-30: owner answered “yes” to exact coverage
+copy and /services assignment for additional targets. Implementation authorised
+for services paragraph, replacing existing coverage FAQ with approved wording,
+and existing /services internal link. Retains real premises and qualified pickup/
+repair/return conditions. No site-name, new route or GBP action selected.

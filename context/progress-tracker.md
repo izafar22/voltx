@@ -96,3 +96,10 @@ Noida, Faridabad, Gurugram and near-me. Canonical primary-v2 register updated;
 new mapping/copy proposals are SEO design section 17. Owner screenshot confirms
 Noida page-2 appearance with personalisation/location limits. No rankings
 guaranteed and no website/account changes performed in this planning update.
+
+
+2026-11-30 NCR copy implementation: owner approved SEO design section 17 and
+/services mapping. Existing services pickup copy/coverage FAQ and internal link
+implemented in PR #93; frontend 20 suites/209 tests and production build pass.
+Exact-head CI/review pending; no merge or release performed. Fixed-city ranks
+and organic lead attribution remain incomplete; no ranking gain claimed.

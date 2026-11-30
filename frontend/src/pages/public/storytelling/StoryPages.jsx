@@ -182,11 +182,14 @@ export function ServicesStory() {
         </section>
       ))}
       <section className="rx-story-intro" aria-labelledby="pickup-heading">
-        <h2 id="pickup-heading">Free pickup in Delhi NCR, or visit our shop</h2>
-        <p>Customers can visit our Jamia Nagar shop every day from 8 am to 10 pm.
-          Pickup within Delhi NCR has no pickup charge. Contact us to coordinate
-          timing and equipment arrangements before handing over a charger. Return
-          arrangements and any related charges are confirmed separately.</p>
+        <h2 id="pickup-heading">Pickup for charger repair across Delhi NCR</h2>
+        <p>RushX offers free pickup for charger repair enquiries in Delhi, Noida,
+          Greater Noida, Faridabad and Gurugram (Gurgaon). Our repair shop is in
+          Jamia Nagar, New Delhi. Share your area and charger details so we can
+          confirm pickup timing, handling and assessment arrangements before
+          collection. Repair feasibility depends on the equipment, fault, parts
+          and safe testing. Return arrangements and any related charges are
+          confirmed separately.</p>
         <h2>Know the proposed work before you approve it</h2>
         <p>Inspection helps establish the fault and whether repair is feasible.
           We explain the proposed scope and quotation for your approval. Repair and

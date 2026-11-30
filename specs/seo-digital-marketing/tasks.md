@@ -423,3 +423,10 @@ as KW-017. T013 exact coverage/FAQ draft now in design section 17 for review.
 Owner screenshot confirms Noida page 2 in personalised Bhagalpur session, not a
 fixed-city baseline. Next: exact copy/mapping review, then scoped implementation
 and normal release gates. Research/strategy does not establish first-page success.
+
+
+2026-11-30 section 17 acceptance: owner approved exact city coverage/FAQ and
+/services mapping. T010 new geographic/near-me assignments approved; T018 second
+copy tranche implemented in existing public services/FAQ components, verification
+IN_PROGRESS until CI/review. Prior T018 release remains DONE for its own scope.
+T009 fixed-location measurement remains unresolved, not completed by copy changes.

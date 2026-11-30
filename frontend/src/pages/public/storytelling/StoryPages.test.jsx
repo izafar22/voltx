@@ -11,6 +11,7 @@ import {
   AboutStory,
 } from "./StoryPages";
 import { storyAssets } from "./StoryImage";
+import { faqs } from "../content";
 // Jest 27 does not resolve this package's exports map. Resolve its CJS entry to
 // exercise the installed, real router (including browser history and redirects).
 jest.mock(
@@ -162,4 +163,19 @@ test("services distinguish all vehicle categories while retaining equipment anch
   for (const id of ["pcb", "ac", "dc", "power"]) expect(el.querySelector(`#${id}`)).not.toBeNull();
   expect(el.textContent).toContain("Return arrangements and any related charges are confirmed separately.");
   expect(el.querySelector('a[href="/repairs/new"]')).not.toBeNull();
+});
+
+
+test("NCR pickup copy identifies the real shop and preserves collection and return conditions", () => {
+  render(ServicesStory);
+  const coverage = el.querySelector('[aria-labelledby="pickup-heading"]');
+  for (const area of ["Delhi", "Noida", "Greater Noida", "Faridabad", "Gurugram (Gurgaon)"]) {
+    expect(coverage.textContent).toContain(area);
+  }
+  expect(coverage.textContent).toContain("Our repair shop is in Jamia Nagar, New Delhi.");
+  expect(coverage.textContent).toMatch(/before\s+collection/);
+  expect(coverage.textContent).toMatch(/Return arrangements and any related charges are\s+confirmed separately/);
+  const pickupFaq = faqs.find(([question]) => question.includes("another NCR city"));
+  expect(pickupFaq[1]).toContain("C-29/184");
+  expect(pickupFaq[1]).toContain("timing and equipment arrangements are confirmed before collection");
 });
