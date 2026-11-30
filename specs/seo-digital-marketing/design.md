@@ -795,3 +795,51 @@ throughout 08:00–22:00 Asia/Kolkata. This supersedes earlier staffing/relation
 UNKNOWNs, not the current Care Services sign/planned RushX replacement distinction.
 No duplicate deletion/merge, profile verification or live field change authorised
 by this factual confirmation alone.
+
+
+## 15. Search site-name and favicon proposal — 2026-11-30
+
+Status: REVIEW PROPOSAL under T011/T017, not implemented or deployed. Owner
+requested RushX site-name discussion and approved preparation of a proposal.
+
+Verified source/public observations: frontend/public/index.html has static title
+RushX, no WebSite JSON-LD and no rel=icon declaration. Public homepage GET returned
+200 HTML matching those omissions; /favicon.ico returned 404. PublicPage.jsx sets
+og:site_name=RushX after React rendering. Studio layout already sets the same
+site name but no favicon declaration in the inspected shared head. Do not confuse
+existing dynamic metadata with its presence in the original HTTP response.
+
+Proposed exact preferred site name: RushX. Canonical homepage URL:
+https://evchargerrepair.in/. Add a single WebSite JSON-LD node to the static
+frontend head with @context=https://schema.org, @type=WebSite, name=RushX and
+url=https://evchargerrepair.in/. No invented alternate brand or LocalBusiness
+claims. Shared SPA delivery may expose the node on other app paths; the canonical
+site URL remains the root. Do not add a second runtime WebSite node. Add static
+og:site_name=RushX and verify PublicPage's existing metadata management leaves
+exactly one consistent tag through navigation. Keep accepted route titles intact.
+
+Favicon: derive a 96×96 PNG from frontend/src/assets/brand/rushx-mark.svg without
+redrawing or recolouring. Proposed stable public URL /favicon.png; rel=icon with
+type=image/png and sizes=96x96 in static frontend head and shared Studio head.
+Reuse original square geometry and canonical colours from docs/BRAND_ASSETS.md.
+No manifest/PWA framework, generated replacement logo, unrelated UI or dependency
+required; choose available deterministic SVG rendering at implementation time.
+
+Acceptance before merge: parse JSON-LD, verify one WebSite node/name/root URL;
+validate PNG type/dimensions and visual agreement with canonical mark; check
+public icon HTTP status/MIME and crawl access; frontend and Studio head coverage;
+one og:site_name after React navigation, unchanged titles/canonicals/auth routes;
+relevant unit/build/browser checks. Production verification must distinguish
+frontend and backend promotion: Studio head change needs a separately selected,
+tested backend release, not an assumed consequence of frontend deployment. A
+frontend-first tranche may defer Studio change explicitly without claiming it live.
+Rollback uses reviewed revert/prior component releases; no data migration.
+
+Google chooses displayed site names/icons; implementation establishes signals,
+not guaranteed display, recrawl timing or rank improvement. Domain stays unchanged.
+This website proposal does not rename the Google Business Profile or resolve
+physical signage eligibility. City-specific visibility is separate research.
+
+Sources checked 2026-11-30:
+- [Google site names](https://developers.google.com/search/docs/appearance/site-names)
+- [Google favicon guidance](https://developers.google.com/search/docs/appearance/favicon-in-search)
