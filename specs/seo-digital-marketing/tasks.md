@@ -484,3 +484,12 @@ Execution order and gates recorded in design section 20 using existing T009,
 T014–T016, T018–T023. T016 read-only Links-report availability check complete;
 prospect/listing validation and placements remain open. No valid city rank
 baseline or backlink-caused gain. PR #98 contact checks green; merge not selected.
+
+
+2026-12-01 four-priority execution: T015 fresh verified-shop audit complete,
+T020 phone/chat support and five-city area changes remain proposed pending
+owner facts/exact authorisation. T009 repeatable pilot packet prepared but
+observer/provider not validated. T016 official publication candidates/unsent
+pitch added; directory identity unresolved. T014 EB01 technical approval next;
+T019 publication not activated. Evidence in local-seo, rank protocol, backlink
+strategy, content briefs and validation; no parallel tracker.

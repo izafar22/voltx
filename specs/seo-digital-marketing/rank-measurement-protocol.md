@@ -119,3 +119,36 @@ the approved primary denominator. Earlier candidate-only statements are historic
 This approves targeting priority, not measured rank, location configuration, page
 assignment, specific public copy or publication. First-page objective remains
 non-guaranteed. All ranks UNKNOWN; T009/T010 remain IN_PROGRESS.
+
+
+## Repeatable three-city pilot packet — 2026-12-01
+
+Use existing exact queries: KW-003 EV charger repair Noida; KW-010 EV charger
+repair Gurugram; KW-011 EV charger repair Faridabad. Preserve case-insensitive
+query wording/word order and record actual query. Initial target observation
+method: manual mobile search from a physically present city observer, signed
+out with personalisation disabled where available. Record browser/language,
+Google-displayed location source, timestamp/timezone, inspected depth and first
+RushX canonical URL. Do not retain private precise device coordinates in Git.
+Use a fixed public observation point per city only after it is agreed/verified.
+No observer or points assigned yet, so no active configuration or rank baseline.
+
+Count first 20 organic website results separately from ads, Maps, AI, videos and
+other SERP features. If only page one inspected, report that depth; no invented
+rank beyond it. Compare weekly samples only under the same method/settings; no
+unattended scheduler activated. GSC query rows/average position are separate,
+not a substitute for city searcher location. The previous New Delhi Choose area
+sample rewrote the query while the footer still reported Bhagalpur: excluded
+from this controlled series.
+
+Alternative for owner review: BrightLocal Local Rank Tracker documentation
+describes localized organic/local results and city/ZIP inputs:
+https://help.brightlocal.com/hc/en-us/articles/360020584993-What-is-Local-Rank-Tracker
+This is a researched candidate, not an activated or validated India solution.
+Before purchase/trial require confirmed India/three-city support, device/language
+options, exact locality and reproducible sample, depth/export coverage and cost/
+privacy review. No account, trial, billing or external configuration created.
+
+Decision needed: available local observer(s), or owner-approved tool evaluation
+and budget. Until then valid city measurements remain UNKNOWN; no forged
+geolocation, network changes or raw automated Google rank scraping.

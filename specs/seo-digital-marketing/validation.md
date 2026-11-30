@@ -818,3 +818,23 @@ absence of exclusion attribute and working link contracts.
 Final CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites /
 210 tests pass; CI=true yarn --cwd frontend build passes; git diff --check passes.
 No new browser or live contact interaction. Not merged/deployed; no GBP edit.
+
+
+## Four-priority progress — 2026-12-01
+
+Read-only fresh GBP manager and verified-shop Business information panel inspected:
+phone/chat remain delayed Pending; service area Add; daily 08:00–22:00 hours saved;
+website correct; second unverified same-business entry remains. No Save, support
+submission, deletion or profile edit. Local-seo checkpoint records exact action
+packet and unresolved signage/number-control/Ads dependency.
+
+Exact-name/domain/phone public directory lookups inconclusive; Justdial robots
+blocked. Neither existing nor absent listings fabricated. Rank protocol now has
+manual three-city pilot and researched tool alternative, both pending real
+method inputs; no controlled ranks collected. Two official EV publication contact
+pages researched and pitch concept prepared, not sent. EB01 selected for owner
+technical review; no publication or technical approval assumed.
+
+Documentation-only follow-up: git diff --check passed; prior app test/build
+evidence applies to unchanged code, exact-head CI will rerun. No merge/deploy,
+paid account/trial, outreach or profile mutation.

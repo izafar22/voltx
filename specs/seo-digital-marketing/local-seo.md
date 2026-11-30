@@ -345,3 +345,43 @@ account should intentionally use only the verified shop before duplicate cleanup
 No location source, campaign, budget, link or profile changed; duplicate removal
 remains deferred and requires exact-target approval. Advertiser verification UI
 shows a 28 December 2026 deadline; no identity documents submitted.
+
+
+## Fresh verified-shop audit — 2026-12-01
+
+Read-only Business Profile Manager inspection under owner-designated account
+confirms two RushX entries: verified New Delhi shop and unverified service-area
+entry. Owner previously confirmed same business. No deletion/merge or new listing.
+
+Verified shop information panel currently shows:
+- Phone 085280 77908: Pending, with delayed-review/contact-support notice.
+- Chat https://wa.me/918528077908: same Pending notice.
+- Website https://evchargerrepair.in/: saved correctly.
+- Service area: Add (no saved areas displayed).
+- Hours Monday–Sunday 08:00–22:00: saved, no hours-pending notice.
+- Name rushx; category Electronics repair shop.
+- Saved location still contains Jamia Nagar; owner website-display shortening
+  did not authorise a Business Profile address edit.
+
+No field editor Save, support submission, verification or profile mutation
+performed. Prior signage and Ads-dependency gaps remain unresolved; no current
+photographic evidence or matched RUSH–India asset identity supplied.
+
+Action packet: preserve verified entry and pending edits. Existing support draft
+above remains appropriate; confirm number control and original submission date
+(if known), then authorise in-product Google Business Profile Support submission
+for the phone/chat delay. Do not assert an unverified elapsed duration.
+
+Exact proposed service-area scope for the owner-selected city tranche: Delhi,
+Noida, Greater Noida, Faridabad and Gurugram, using only Google's matching locality
+choices. No India-wide label or additional premises. Ghaziabad in older proposal
+is not selected in this narrower packet. Before Save confirm current signage/
+real-world hybrid eligibility and selectable boundary coverage. Profile save
+requires explicit owner authorisation; changing service areas does not establish
+city Maps ranking. Google guidance rechecked:
+https://support.google.com/business/answer/9157481
+
+Public directory searches for RushX/domain/phone did not verify an exact entry
+through available provider. Justdial lookup robots-blocked, IndiaMART exact RushX
+entry not established. Status UNKNOWN, not ABSENT; account-owner listing lookup
+is the next check before proposing creation. No automated submissions.

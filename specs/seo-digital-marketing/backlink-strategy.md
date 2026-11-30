@@ -66,3 +66,24 @@ Focused public domain searches against Justdial/IndiaMART did not verify existin
 RushX entries; Justdial provider access was robots-blocked. Existing listing
 identity remains UNKNOWN, so no new listing should be inferred necessary yet.
 City acquisition action order is design section 20, using existing tasks.
+
+
+## Named editorial candidates — 2026-12-01
+
+| Candidate / verified source | Editorial fit and draft approach | Remaining gate |
+|---|---|---|
+| [EVreporter contact](https://evreporter.com/contact-us/) | EV-industry audience; official page states authored articles subject to editorial acceptance. Proposed topic: what an EV charger assessment should document before repair approval, adapted from owner-reviewed EB01 | Technical sign-off and original practitioner contribution first. Publisher also sells promotion: determine editorial versus sponsored terms, disclose/qualify paid links. No assumed acceptance, fee, link or relationship |
+| [EMobility+ contact](https://emobilityplus.com/contact-us/) | EV trade publication with official contact channel; propose practical repair transparency/assessment education | Contribution policy, editor interest, terms/cost and audience response unverified. No invented endorsement or promised backlink |
+
+Prepared pitch concept, NOT SENT: “RushX can propose a practical, technically
+reviewed article explaining the information needed for EV charger assessment,
+quotation approval and repair progress records. Would this fit your editorial
+audience? Please share contribution requirements and whether placement is
+editorial or sponsored.” Do not send until named publisher, exact message and
+owner-authorised purpose approved; do not claim certified expertise or actual
+case results absent evidence. Relationship-based installer/fleet prospects still
+need real owner introductions; no fictional partner list created.
+
+Public exact-name/phone/domain directory searches remained inconclusive. Existing
+listing audit must precede Justdial/IndiaMART registration. Links report's sample
+limitation verified in https://support.google.com/webmasters/answer/9049606 .

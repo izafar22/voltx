@@ -171,3 +171,14 @@ section, making its content eligible for Google snippets again. Corrected full
 address: C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025.
 This supersedes earlier exclusion acceptance for this section; process-led
 metadata remains. Google selects final wording. No Business Profile edit.
+
+
+## 2026-12-01 — local acquisition execution packet
+
+Fresh GBP read-only check confirms delayed phone/chat and empty service areas;
+saved daily hours correct. Existing SEO local-seo.md contains exact five-city
+proposal and support-preparation gates. Rank protocol has a reproducible manual
+pilot proposal and unactivated tool candidate; local observer/provider validation
+needed. Existing backlink strategy adds two named EV editorial candidates and
+unsent pitch; EB01 is next technical-review draft. Directory existence unverified
+after inconclusive/blocked lookups. No new live changes or completed city ranks.
