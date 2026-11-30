@@ -691,3 +691,31 @@ submission, OTP, payment or WhatsApp send. Staging 375px checks documented above
 no independent production mobile rerun claimed. Selected frontend DV complete,
 not a claim of Google recrawl/ranking gains, site-name schema implementation or
 completion of all SEO. Verification docs PR #94 remains separate from release.
+
+
+## Search measurement and index freshness — 2026-11-30
+
+Authorised read-only GSC review resumed using existing business identity and
+existing domain property; no new property/access/token. Default Web (text),
+3 months selected, no custom filters: chart range 11–28 Nov 2026, update label
+3.5 hours ago. Performance predates production changes and cannot evidence their
+impact. Private numeric/query data not retained in Git. Overview Core Web Vitals
+continues to show no data; report scopes differ from public PSI samples.
+
+Stored URL Inspection (not live test): home and /services “URL is on Google”/
+indexed, fetch successful, crawl/index allowed, Googlebot smartphone, declared
+canonical equals inspected URL and Google-selected “Inspected URL”. Home last
+crawl 28 Nov 2026 22:01:32; services 30 Nov 2026 12:18:02 (UI display timezone
+not independently established). Sitemap https://evchargerrepair.in/sitemap.xml
+reported for both. Services crawled-page visible HTML references main.29c97c39.js,
+the previous commercial-copy bundle, rather than release 1.4.2 main.3ade1a38.js;
+latest city-copy/favicon ingestion is NOT established. Editor was virtualised, so
+absence of each city string was not independently exhaustively searched.
+
+No Request indexing, Test live URL, export, property setting, sitemap submission,
+customer query or production mutation. Rank protocol reconciled to approved ten
+primary targets while preserving historical proposal. T005/T009 remain partial:
+retention/window decisions and verified city observation configuration outstanding.
+Next optional action is owner-authorised indexing request for changed home/services;
+no submission inferred from read-only continuation. Docs links/whitespace checked,
+application tests not run for documentation-only evidence.

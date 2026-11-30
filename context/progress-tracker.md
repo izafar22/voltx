@@ -117,3 +117,10 @@ at f3bff3f now serves approved NCR copy/FAQ/link and RushX favicon. Exact tested
 artifact/manifest/icon and public pages verified; backend remains active at
 0d82d7a/PID143931. Rollback frontend 8689b3b retained. Existing SEO validation
 contains evidence; no Google recrawl or ranking gains inferred.
+
+
+2026-11-30 GSC follow-up: indexed home/services self-canonicals verified, but
+latest production asset ingestion not established. Performance chart ends 28 Nov,
+so release impact unavailable. Current rank protocol reflects ten primary-v2
+targets; city-specific configuration remains unresolved. No index request or
+account/website change; private counts remain outside Git.

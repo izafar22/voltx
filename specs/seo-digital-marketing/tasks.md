@@ -446,3 +446,11 @@ verification passed. Selected T017/T018/T022 tranche DONE; other scope stays
 open. Backend remains active at 0d82d7a, previous frontend 8689b3b retained.
 Detailed artifact/HTTP/browser/rollback evidence in validation.md. Next work
 remains measurement/local-presence/content; no new production scope inferred.
+
+
+2026-11-30 measurement follow-up: T005 existing GSC property read-only recheck
+complete for source window and stored home/services index status. Data ends
+28 Nov, before releases; stored HTML has older services asset. No post-release
+outcome established. T009 protocol reconciled to primary-v2, but controlled city
+configuration/retention decisions remain open. No indexing request submitted.
+See validation.md and current rank-measurement-protocol.md checkpoint.
