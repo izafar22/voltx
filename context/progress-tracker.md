@@ -103,3 +103,17 @@ guaranteed and no website/account changes performed in this planning update.
 implemented in PR #93; frontend 20 suites/209 tests and production build pass.
 Exact-head CI/review pending; no merge or release performed. Fixed-city ranks
 and organic lead attribution remain incomplete; no ranking gain claimed.
+
+
+2026-11-30: PR #93 merged at f3bff3f; Tests/deploy-staging run 46363226747
+passed. SSH confirms both staging components at that revision, backend active.
+Deployed services/FAQ, mobile 375px overflow, link, metadata, login boundary and
+canonical-derived favicon checks passed. See SEO validation checkpoint. Selected
+NCR copy/icon staging verification complete; production not promoted in this task.
+
+
+2026-11-30 production: owner-authorised frontend release_20261130_version1.4.2
+at f3bff3f now serves approved NCR copy/FAQ/link and RushX favicon. Exact tested
+artifact/manifest/icon and public pages verified; backend remains active at
+0d82d7a/PID143931. Rollback frontend 8689b3b retained. Existing SEO validation
+contains evidence; no Google recrawl or ranking gains inferred.
