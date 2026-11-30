@@ -575,3 +575,53 @@ or force push; resolved append-only spec conflicts preserving production evidenc
 branding proposal and newer favicon-only approval. Task table retains production
 copy completion and favicon IN_PROGRESS. No frontend code conflict or asset change.
 Fresh merged-head CI required before #92 merge; earlier CI is historical.
+
+
+## NCR research/proposal evidence — 2026-11-30
+
+Four exact city-query browser samples completed, Noida pages 1–2, others page 1.
+No RushX result observed in those inspected ordinary web results. Similar Noida
+page-2 domain evchargerrepair.in.net was explicitly distinguished. Search IP
+location Bhagalpur, not NCR; no fixed-cohort rank update, causal traffic claim
+or owner-observation contradiction. Details in competitor-analysis.md. Public
+competitor sources and Google guidance reviewed; source commercial page geographic
+coverage inspected. Exact proposed copy in design section 16; no code/account/
+CMS/publishing/deployment mutation. Approved requirements and keyword CSVs
+unchanged. Documentation link and whitespace checks only; no app tests needed.
+
+
+## Owner evidence correction and expanded targets — 2026-11-30
+
+Owner screenshot dated 11:12:21 shows exact query “ev charger repair in noida”,
+RushX homepage evchargerrepair.in, selected pagination 2, personalised-results
+notice and Tilkamanjhi/Bhagalpur IP location. This verifies RushX page-2 appearance
+in that captured owner session; exact organic ordinal unknown. Different-domain
+.in.net result in agent sample does not explain away owner's genuine observation.
+Both records coexist; no controlled NCR rank series or ranking-change claim.
+Screenshot also retains earlier page title/snippet, not proof of new-copy recrawl.
+Private browser screenshot/account details not copied into Git.
+
+Owner then explicitly expanded first-page objective to seven named geographic/
+near-me searches. Canonical target register primary-v2 has ten unique IDs (prior
+five plus Noida/Gurugram/Faridabad/near-me/Greater Noida); mapping stays reviewed
+only for previously assigned targets. No baseline/current rank filled from mixed
+observations. Proposed copy updated in design section 17, not implemented.
+
+
+## Approved NCR coverage implementation — 2026-11-30
+
+Owner explicitly approved section 17 exact copy and /services target mapping.
+Existing docs/seo-ncr-visibility branch/PR #93 extended coherently from research
+to selected implementation; fetched repair-mvp 6485ad6 remains an ancestor.
+Services pickup paragraph updated, existing coverage FAQ replaced with reviewed
+answer, FAQ internal link added to /services. Canonical keyword/map registers
+updated for approved assignments; no new route/title/schema/profile changes.
+Regression covers named cities, sole shop location, pre-collection arrangements
+and separately confirmed return terms.
+
+Executed: CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites,
+209 tests passed. CI=true yarn --cwd frontend build: passed. git diff --check:
+passed; mapping IDs/assignment consistency checked. No local browser/mobile
+rendering claimed; existing CI browser suite pending on exact implementation head.
+No live enquiry/OTP/payment/WhatsApp action, merge or production deployment.
+Rollback: revert selected copy/FAQ/link and mapping commit; no database migration.

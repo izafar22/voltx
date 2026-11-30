@@ -403,3 +403,30 @@ T015 unmatched Ads asset remain subsequent priorities.
 2026-11-30: owner selected canonical square RushX mark as favicon after preview.
 T017 favicon-only implementation prepared in feature/rushx-favicon, from fetched
 origin/repair-mvp 8689b3b. Other technical corrections remain unactivated.
+
+
+## NCR visibility research checkpoint — 2026-11-30
+
+Owner authorised city-query research/proposal. T007 follow-up samples and T010/
+T011/T013 exact proposed coverage copy are recorded in competitor-analysis.md
+and design.md section 16. No new primary cohort, route, account edit or copy
+implementation. Next: owner review section 16 named-city copy and proposed
+/services mapping for existing secondary KW-003/010/011. Fixed-location rank
+configuration remains unresolved under T009. PR #91 merged at 8223ef3 and #92
+merged at 6485ad6; favicon integration completion is not production deployment.
+
+
+2026-11-30 expanded owner objective: T009 primary-v2 target cohort approved, ten
+queries retaining prior five plus five NCR/near-me targets. T009 configuration
+remains IN_PROGRESS; T010 new assignments remain proposals. Greater Noida added
+as KW-017. T013 exact coverage/FAQ draft now in design section 17 for review.
+Owner screenshot confirms Noida page 2 in personalised Bhagalpur session, not a
+fixed-city baseline. Next: exact copy/mapping review, then scoped implementation
+and normal release gates. Research/strategy does not establish first-page success.
+
+
+2026-11-30 section 17 acceptance: owner approved exact city coverage/FAQ and
+/services mapping. T010 new geographic/near-me assignments approved; T018 second
+copy tranche implemented in existing public services/FAQ components, verification
+IN_PROGRESS until CI/review. Prior T018 release remains DONE for its own scope.
+T009 fixed-location measurement remains unresolved, not completed by copy changes.

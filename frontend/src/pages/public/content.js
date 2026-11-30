@@ -81,8 +81,8 @@ export const faqs = [
     "RushX is an independent, multi-brand EV charger repair enquiry and electronics service. We do not claim manufacturer authorization.",
   ],
   [
-    "Where is service available?",
-    "This customer-acquisition phase serves Delhi and the National Capital Region. Availability, hand-off and logistics must be confirmed after RushX reviews the repair request.",
+    "Where is your shop, and can I request pickup from another NCR city?",
+    "Our shop is at C-29/184, behind Zakir Nagar Post Office, Jamia Nagar, New Delhi 110025. You can visit every day from 8 am to 10 pm. Customers in Noida, Greater Noida, Faridabad and Gurugram can request free pickup; timing and equipment arrangements are confirmed before collection.",
   ],
   [
     "Should I send my charger straight away?",
