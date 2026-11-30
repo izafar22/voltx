@@ -480,6 +480,81 @@ No external setting changed, no private IDs/metrics retained. Documentation-only
 verification: reviewed diff and git diff --check; application tests not run.
 
 
+## Owner-authorised production frontend promotion — 2026-11-29
+
+Owner merged PR #90 and explicitly approved production promotion in chat.
+Release ref: release_20261129_version1.4.1 at
+8689b3b96e1750ff619455af20fa8f9d74085401, exact latest fetched repair-mvp.
+Frontend source differs from former production 0d82d7a only in PublicPage.jsx,
+StoryPages.jsx and its regression test: the approved home/services copy tranche.
+No unrelated frontend selection or backend promotion.
+
+Tested artifact: integration Tests run 46288438471, test and staging deployment
+jobs successful. Backend/frontend unit suites, production build, public browser
+and Storybook checks passed on that exact source. Downloaded staging-release
+artifact, validated tar entries/manifest references and extracted only frontend
+files without rebuilding; confirmed SEO copy and no CI localhost API origin.
+Frontend tar SHA256: 3826a9dffef7b9b037af9bf5846bfd94e54922c20d29175a9f7ba2ca18099e7c;
+local and transferred archive hashes matched.
+
+Operator SSH key documented in RUSHX_PROJECT_STATE.md provided access after
+restricted release-check accounts failed. Existing installed release helper hash
+matched repository source. Existing frontend symlink, rollback target, Nginx
+routing/configuration and disk capacity checked. Ran existing atomic frontend
+deploy script as rushx-deploy through the operator account; promotion, switch
+and local/public homepage smoke checks succeeded. Script printed non-fatal find
+working-directory warnings because inherited /home/ubuntu was inaccessible to
+rushx-deploy; both asset validation and final deployment completed successfully.
+No permission, hosting, DNS, TLS, environment or auto-deploy setting changed.
+
+Live frontend release directory: /var/www/rushx/releases/
+8689b3b96e1750ff619455af20fa8f9d74085401. Live asset-manifest bytes equal tested
+artifact; SHA256 2f83126581779dad038eb1460bf616e461cc2e1766621c272853d26ca2e3bce8.
+Backend unchanged: /opt/rushx/releases/
+0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1/backend, rushx-backend active,
+MainPID 143931 before and after deployment. Neither backend restart nor database
+operation performed.
+
+External HTTPS /, /services, /api/ and asset manifest returned 200. Browser
+rendered approved category, pickup, address and hours copy on home/services; each
+page has one H1, expected unique title and correct production canonical. No live
+repair submission, OTP, payment or WhatsApp send exercised. CI covered isolated
+flows; full live authenticated acceptance is not claimed.
+
+Previous frontend retained for rollback: 0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1.
+Use installed restricted switch helper to restore that exact release if required;
+no rollback was necessary. Automatic production deployment remains disabled.
+This establishes selected commercial-copy release only, not Google recrawl,
+ranking or traffic improvement, editorial publication or completion of all SEO.
+
+
+## Tracker and branding preparation — 2026-11-30
+
+Owner reports searches “ev charger repair in delhi” on page 1 and “ev charger
+repar in Noida” on page 2; no result found in inspected Faridabad/Gurugram
+searches. Preserve Noida spelling as supplied. Device, exact location, login,
+result type, time and inspected depth unknown; these are OWNER_REPORTED, not
+controlled ranks or proof of absence. No new primary query or city mapping.
+
+Earlier agent browser sample for “ev charger repair delhi” on 2026-11-29 showed
+the homepage on Google page 1 around eighth ordinary web link, with previous
+title/snippet. Signed out, English, gl=in/pws=0; Google footer detected Bhagalpur.
+Not a controlled Delhi/mobile sample, not comparable to a fixed-cohort baseline.
+No causal attribution to the newly deployed copy or organic enquiries established.
+
+PR #91 unchanged head 3b474cc: push run 46289724859 attempt 2 and PR run
+46289736142 passed; first attempt's existing address test returned [200,429]
+instead of [200,409]. Auth limiter conditional first-bucket upsert is a plausible
+race source from inspection; original response body unavailable. Rerun clears
+checks, not a permanent limiter fix. Diagnosis and limits added to PR description.
+
+Public raw homepage 200: no WebSite JSON-LD or rel=icon; favicon.ico 404. Source
+PublicPage.jsx supplies RushX og:site_name dynamically; Studio shared head supplies
+RushX site name. Concrete proposal is design.md section 15. No website, CMS,
+profile, Ads or deployment changes in this documentation batch. Approved
+requirements/primary keyword register unchanged. Checks: git diff --check and
+relative Markdown link validation; no application tests run for prose changes.
+
 ## Favicon-only implementation — 2026-11-30
 
 Owner explicitly approved canonical square mark after viewing source logo.
@@ -492,3 +567,11 @@ built icon byte equality and built head declaration verified; git diff --check
 passed. No extra unit test for static reversible asset; existing CI checks run
 on PR. Not merged/deployed; public icon response/Google appearance not claimed.
 Studio-rendered head and site-name schema remain separate proposals.
+
+
+PR #92 base reconciliation — 2026-11-30: owner authorised merging #91 then #92
+after checks. #91 merged at 8223ef3. Integrated latest repair-mvp without rebase
+or force push; resolved append-only spec conflicts preserving production evidence,
+branding proposal and newer favicon-only approval. Task table retains production
+copy completion and favicon IN_PROGRESS. No frontend code conflict or asset change.
+Fresh merged-head CI required before #92 merge; earlier CI is historical.
