@@ -994,3 +994,15 @@ Owner approval: “yes” to exact assistant proposal, after explicitly preferri
 process-led organic preview over Jamia Nagar/address-led wording. Earlier section
 14 homepage title/lead is superseded only for this selected scope. Merge and
 production promotion require separate approval. Google may rewrite previews.
+
+
+## 19. Visit-section contacts — owner-selected 2026-11-30
+
+Owner requested contact details in the existing visit section. Reuse existing
+public support number +91 85280 77908 for tel link and existing WhatsApp chat URL
+for text link. Keep contacts inside the data-nosnippet section, preserving exact
+home metadata and process copy. No new contact form, customer-data capture,
+provider send or additional availability promise. Existing body/link styles
+suffice; no separate visual design needed for this scoped addition.
+Acceptance: visible phone and clearly named WhatsApp link, correct destinations,
+new-tab safety/notice, address exclusion retained, current tests/build pass.

@@ -198,7 +198,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: local-seo.md; validation.md source/eligibility evidence.
 
 ### SEO-T016 — Legitimate link and citation opportunity research
-- Status: PLANNED. Proposed role(s): Codex researcher; owner reviews cost/outreach.
+- Status: IN_PROGRESS (2026-11-30 initial evidence/candidate evaluation; link baseline and prospect validation pending). Proposed role(s): Codex researcher; owner reviews cost/outreach.
 - Requirements: REQ-SEO-011.
 - Hard predecessors: SEO-T007, SEO-T008.
 - External gates: D09; research only, no messages/spend/placements.
@@ -471,3 +471,9 @@ this tranche only. Implemented homepage metadata/lead/summary, WebSite/site-name
 signal and shared-footer data-nosnippet. Earlier production tranches remain DONE.
 No GBP action or new lifecycle engine; T022 staging/production verification
 requires CI/merge/release gates. Evidence in validation.md.
+
+
+2026-11-30 owner-selected visit-contact tranche: T018 IN_PROGRESS for public
+phone/WhatsApp links in the existing snippet-excluded section (design section 19).
+T016 initial evaluation recorded in [backlink strategy](backlink-strategy.md);
+no acquired links or outreach. Merge/staging/production remain separate gates.

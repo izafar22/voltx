@@ -137,3 +137,13 @@ compact process summary and visible-address snippet exclusion. Implementation
 prepared on feature/rushx-process-search-preview; 210 frontend tests/build and
 local mobile/metadata/link checks pass. See SEO design section 18/validation.
 No new production or GBP change; Google display/recrawl not guaranteed.
+
+
+## 2026-11-30 — visit contacts and legitimate link evaluation
+
+Owner selected public call/WhatsApp links in the existing visit section.
+feature/visit-contact-links reuses the existing chat URL and public number,
+retaining data-nosnippet and process-led metadata. SEO-T016 initial legitimate
+link/citation evaluation is in the existing SEO spec's backlink-strategy.md;
+actual backlink inventory and placements remain unverified. No outreach,
+submissions, paid tools, merge or deployment authorised in this tranche.

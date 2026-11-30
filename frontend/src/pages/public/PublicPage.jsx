@@ -9,7 +9,7 @@ import {
   RepairLink,
 } from "./storytelling/StoryPages";
 import { ThemeToggle } from "../../components/ThemeToggle";
-import WhatsAppChatLink from "../../components/WhatsAppChatLink";
+import WhatsAppChatLink, { WHATSAPP_CHAT_URL } from "../../components/WhatsAppChatLink";
 import { Logo } from "../../components/Logo";
 import { useAuth } from "../../context/AuthContext";
 import { homeFor } from "../../components/ProtectedRoute";
@@ -211,6 +211,12 @@ export default function PublicPage() {
               can be submitted 24/7. Free pickup within Delhi NCR; timing and
               equipment arrangements are confirmed with you. Return arrangements
               and any related charges are confirmed separately.
+            </p>
+            <p>
+              Call <a href="tel:+918528077908">+91 85280 77908</a> or{' '}
+              <a href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener noreferrer">
+                chat with RushX on WhatsApp (opens a new tab)
+              </a> to discuss your charger fault or arrange pickup.
             </p>
           </section>
           <p className="rx-story-global-note">

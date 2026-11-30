@@ -117,6 +117,10 @@ test('homepage search preview leads with repair process while address stays visi
   expect(document.querySelector('meta[name="description"]').content).toBe('RushX assesses your EV charger, explains the proposed repair and keeps you informed through inspection, approval, testing and return.');
   const address = container.querySelector('[aria-labelledby="coverage-heading"]');
   expect(address.hasAttribute('data-nosnippet')).toBe(true);
+  expect(address.querySelector('a[href="tel:+918528077908"]').textContent).toBe('+91 85280 77908');
+  const contactChat = address.querySelector('a[href^="https://wa.me/918528077908"]');
+  expect(contactChat.target).toBe('_blank');
+  expect(contactChat.rel).toContain('noopener');
   expect(address.textContent).toContain('C-29/184');
   expect(address.textContent).toContain('Jamia Nagar');
   const summary = container.querySelector('[aria-label="Repair process at a glance"]');

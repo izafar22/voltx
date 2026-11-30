@@ -772,3 +772,19 @@ Existing CI browser/accessibility checks pending on exact pushed head.
 Sources: https://developers.google.com/search/docs/appearance/snippet and
 https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag
 (data-nosnippet supported on section); site-name guidance in design section 15.
+
+
+## Visit contacts / backlink evaluation — 2026-11-30
+
+Owner selected contact links within the existing visit section. PublicPage reuses
+WHATSAPP_CHAT_URL and adds tel:+918528077908 with visible number. Both remain
+inside data-nosnippet; no change to title/description. Existing rendered test
+now checks contact destinations/new-tab safety alongside address exclusion.
+Backlink strategy records authoritative Google evidence and two researched
+directory candidates, separating unverified relationship/publication channels.
+No backlink inventory, acquired links, outreach or external edits claimed.
+
+Executed: CI=true yarn --cwd frontend test --watchAll=false --runInBand passes
+20 suites/210 tests; CI=true yarn --cwd frontend build passes. git diff --check
+passes. No new browser visual/click-to-call/WhatsApp interaction performed;
+regression assertions verify rendered link contract. Exact-head CI pending.
