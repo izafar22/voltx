@@ -1055,3 +1055,17 @@ Google baseline. No distinct Noida competitor conclusion made in this sample.
 Next concrete operational work: verify existing-listing identity and review exact
 profile contact/service-area proposals; next website release is PR #98, not another
 unmeasured title rewrite. No new live/account action performed by this plan.
+
+
+2026-12-01 owner-selected address display: shorten the full public address in
+the visit section and matching FAQ to “C-29/184, behind Zakir Nagar Post Office,
+New Delhi Delhi 110025.” Preserve data-nosnippet and existing contacts/hours. This is
+website display wording, not a shop relocation or Business Profile edit.
+Implemented within PR #98; merge/deployment remain separately gated.
+
+
+2026-12-01 subsequent owner override: remove data-nosnippet from visit/contact
+section, making its content eligible for Google snippets again. Corrected full
+address: C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025.
+This supersedes earlier exclusion acceptance for this section; process-led
+metadata remains. Google selects final wording. No Business Profile edit.

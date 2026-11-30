@@ -804,3 +804,17 @@ PR #98 both test checks passed at bc69820; contact implementation remains
 unmerged. This follow-up changes documentation only; git diff --check passed.
 No website change, merge/deploy, profile edit, indexing request, outreach, account
 creation or spend. Source timezone for GSC reports remains unconfirmed.
+
+
+## Owner address and snippet override — 2026-12-01
+
+Owner selected full address display “C-29/184, behind Zakir Nagar Post Office,
+New Delhi Delhi 110025” in visit section and matching FAQ. Subsequent explicit
+request removes data-nosnippet from visit/contact section. This supersedes prior
+exclusion scope, not the process-led title/meta description. Google may now use
+visit/contact text for snippets. Existing regression verifies exact address,
+absence of exclusion attribute and working link contracts.
+
+Final CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites /
+210 tests pass; CI=true yarn --cwd frontend build passes; git diff --check passes.
+No new browser or live contact interaction. Not merged/deployed; no GBP edit.

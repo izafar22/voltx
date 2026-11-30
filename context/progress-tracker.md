@@ -157,3 +157,17 @@ opportunities and approved content. GSC Links report inspected read-only; no
 external-link inventory available in displayed sections. No city ranks inferred.
 Services/FAQ already covers actual pickup cities; no cloned city pages added.
 PR #98 contact-link CI passed before documentation follow-up; no merge/deploy.
+
+
+2026-12-01 owner-selected address display: shorten the full public address in
+the visit section and matching FAQ to “C-29/184, behind Zakir Nagar Post Office,
+New Delhi Delhi 110025.” Preserve data-nosnippet and existing contacts/hours. This is
+website display wording, not a shop relocation or Business Profile edit.
+Implemented within PR #98; merge/deployment remain separately gated.
+
+
+2026-12-01 subsequent owner override: remove data-nosnippet from visit/contact
+section, making its content eligible for Google snippets again. Corrected full
+address: C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025.
+This supersedes earlier exclusion acceptance for this section; process-led
+metadata remains. Google selects final wording. No Business Profile edit.

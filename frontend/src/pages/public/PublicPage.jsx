@@ -202,12 +202,10 @@ export default function PublicPage() {
           <section
             className="rx-story-coverage"
             aria-labelledby="coverage-heading"
-            data-nosnippet=""
           >
             <h2 id="coverage-heading">Visit RushX or arrange pickup</h2>
             <p>
-              Visit RushX: C-29/184, behind Zakir Nagar Post Office, Jamia Nagar,
-              New Delhi 110025. Shop open every day, 8 am–10 pm. Online enquiries
+              Visit RushX: C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025. Shop open every day, 8 am–10 pm. Online enquiries
               can be submitted 24/7. Free pickup within Delhi NCR; timing and
               equipment arrangements are confirmed with you. Return arrangements
               and any related charges are confirmed separately.
