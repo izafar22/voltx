@@ -1006,3 +1006,52 @@ provider send or additional availability promise. Existing body/link styles
 suffice; no separate visual design needed for this scoped addition.
 Acceptance: visible phone and clearly named WhatsApp link, correct destinations,
 new-tab safety/notice, address exclusion retained, current tests/build pass.
+
+
+## 20. Noida, Faridabad and Gurugram acquisition execution — 2026-12-01
+
+Owner reiterated page-one objective for these three cities and asked to continue.
+Use existing primary-v2 KW-003/010/011 and approved /services mapping; no new
+keyword register, city-rank tracker or cloned location-page framework. Rankings
+remain objectives; current controlled city ranks remain UNKNOWN.
+
+Verified source: existing services pickup section names Noida, Faridabad and
+Gurugram (Gurgaon), and FAQ covers actual free pickup and New Delhi shop.
+PR #93 already released this scope; adding the same city names repeatedly is
+not the next evidence-backed action. PR #98 visit contact links improve enquiry
+access but are not evidence of a ranking improvement.
+
+### Ordered execution within existing tasks
+
+| Order | Existing task | Action and acceptance | Gate / status |
+|---|---|---|---|
+| 1 | T018/T022 | Finish PR #98 contact-link review, then separately authorised staging/production checks. Preserve current homepage process metadata | Both PR test checks passed at bc69820 before these docs; no merge authorised by city objective |
+| 2 | T009 | Obtain reproducible observations for exact KW-003/010/011, same device/language/depth and independently evidenced city point; report organic and Maps separately | No valid city method yet; Google Choose area changes query and IP remains Bhagalpur, so not controlled ranks |
+| 3 | T016 | Baseline Search Console Links report and check actual existing RushX listings before any new listing. Review Justdial/IndiaMART audience, exact identity, category and website link | Links report inspected read-only; no export/placement. Focused domain searches did not verify RushX entries; Justdial access blocked by robots. Unknown existence, not absence |
+| 4 | T015/T020 | Resolve saved GBP phone/chat pending status and signage/duplicate identity; prepare exact service-area fields for supported cities using real operational model | Existing dated profile evidence only, not fresh manager audit. Any save/support message/duplicate removal requires exact authorisation; no fake local branches |
+| 5 | T014/T019 | Owner-review existing useful assessment/charger-type drafts; publish selected content and link naturally to /services and How it works after content acceptance | Technical review pending; genuine case/photos still deferred; no invented case or credential |
+| 6 | T016 | Validate real installer/workshop/fleet referral prospects in the three cities. Propose named recipients and customer-useful destination before outreach | No relationship assumed; no outreach/paid placements selected |
+| 7 | T005/T023 | Compare complete comparable GSC windows after reprocessing and record qualified enquiry outcomes when permitted attribution exists | No city rank from GSC averages; privacy/attribution decisions remain open; manual review only |
+
+### City content decision
+
+Keep /services as the single city-intent landing page for now. Separate city
+pages may be reconsidered only with useful, verified differences (actual intake/
+pickup logistics, service constraints, original evidence and customer questions).
+Currently these operational differences and genuine case evidence are unavailable.
+Do not copy three pages with substituted city names or imply local premises.
+Google's doorway-abuse guidance is a reason to require real customer value, not
+a blanket prohibition on legitimate location pages:
+https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse
+
+Research discovery examples (not Google rank measurements or verified quality):
+[Faridabad competitor service-area page](https://www.gridaneobharat.com/locations/faridabad)
+explicitly discloses no walk-in office;
+[Gurugram repair provider](https://www.attinelectronics.store/e-car-charger-repair.php)
+markets local charger repair. Their existence shows relevant alternatives, not
+why RushX ranks at a particular position. Provider query results are not a city
+Google baseline. No distinct Noida competitor conclusion made in this sample.
+
+Next concrete operational work: verify existing-listing identity and review exact
+profile contact/service-area proposals; next website release is PR #98, not another
+unmeasured title rewrite. No new live/account action performed by this plan.

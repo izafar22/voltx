@@ -147,3 +147,13 @@ retaining data-nosnippet and process-led metadata. SEO-T016 initial legitimate
 link/citation evaluation is in the existing SEO spec's backlink-strategy.md;
 actual backlink inventory and placements remain unverified. No outreach,
 submissions, paid tools, merge or deployment authorised in this tranche.
+
+
+## 2026-12-01 — three-city acquisition checkpoint
+
+Owner reaffirmed Noida/Faridabad/Gurugram organic objective. Existing SEO design
+section 20 sequences measurement, listing/contact verification, genuine link
+opportunities and approved content. GSC Links report inspected read-only; no
+external-link inventory available in displayed sections. No city ranks inferred.
+Services/FAQ already covers actual pickup cities; no cloned city pages added.
+PR #98 contact-link CI passed before documentation follow-up; no merge/deploy.

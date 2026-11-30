@@ -788,3 +788,19 @@ Executed: CI=true yarn --cwd frontend test --watchAll=false --runInBand passes
 20 suites/210 tests; CI=true yarn --cwd frontend build passes. git diff --check
 passes. No new browser visual/click-to-call/WhatsApp interaction performed;
 regression assertions verify rendered link contract. Exact-head CI pending.
+
+
+## City acquisition follow-up — 2026-12-01
+
+Read-only authenticated Search Console Links report: external sections No data;
+no numeric analytics committed/exported, no completeness claim. Existing source
+services/FAQ already names selected cities and accurate pickup/shop model.
+Provider discovery found relevant Faridabad/Gurugram competitor pages; it does
+not supply controlled city Google ranks. Justdial domain lookup robots-blocked;
+RushX existing directory presence unverified. Findings and task-specific next
+actions recorded in design section 20 and backlink strategy.
+
+PR #98 both test checks passed at bc69820; contact implementation remains
+unmerged. This follow-up changes documentation only; git diff --check passed.
+No website change, merge/deploy, profile edit, indexing request, outreach, account
+creation or spend. Source timezone for GSC reports remains unconfirmed.

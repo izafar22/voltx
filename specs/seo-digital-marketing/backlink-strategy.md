@@ -52,3 +52,17 @@ people find contact details even when it provides no crawlable ranking link.
 
 No listing created and no link acquired at this checkpoint. Next: baseline Links
 report inspection and existing-listing checks, then a concrete placement proposal.
+
+
+## Read-only baseline follow-up — 2026-12-01
+
+Authenticated existing domain property's Links report opened successfully.
+External linking-site/page/text sections display No data. Numeric aggregates
+remain outside Git under existing retention constraints. This report does not
+establish the exhaustive backlink count or causal ranking impact. No export,
+listing submission, disavow or other account change.
+
+Focused public domain searches against Justdial/IndiaMART did not verify existing
+RushX entries; Justdial provider access was robots-blocked. Existing listing
+identity remains UNKNOWN, so no new listing should be inferred necessary yet.
+City acquisition action order is design section 20, using existing tasks.

@@ -477,3 +477,10 @@ requires CI/merge/release gates. Evidence in validation.md.
 phone/WhatsApp links in the existing snippet-excluded section (design section 19).
 T016 initial evaluation recorded in [backlink strategy](backlink-strategy.md);
 no acquired links or outreach. Merge/staging/production remain separate gates.
+
+
+2026-12-01: owner reaffirmed Noida/Faridabad/Gurugram first-page objective.
+Execution order and gates recorded in design section 20 using existing T009,
+T014–T016, T018–T023. T016 read-only Links-report availability check complete;
+prospect/listing validation and placements remain open. No valid city rank
+baseline or backlink-caused gain. PR #98 contact checks green; merge not selected.
