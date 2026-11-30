@@ -478,3 +478,17 @@ action. Earlier access blocker no longer prevents this sampled inspection.
 Second asset identity remains unverified; do not infer safe duplicate deletion.
 No external setting changed, no private IDs/metrics retained. Documentation-only
 verification: reviewed diff and git diff --check; application tests not run.
+
+
+## Favicon-only implementation — 2026-11-30
+
+Owner explicitly approved canonical square mark after viewing source logo.
+feature/rushx-favicon starts at fetched origin/repair-mvp 8689b3b; adds
+frontend/public/favicon.png and rel=icon in frontend/public/index.html. PNG
+derived using macOS sips from canonical rushx-mark.svg, resized to 96×96;
+visual inspection confirms original green square/black bolt. No runtime package.
+Checks: CI=true yarn --cwd frontend build passed; PNG signature/dimensions,
+built icon byte equality and built head declaration verified; git diff --check
+passed. No extra unit test for static reversible asset; existing CI checks run
+on PR. Not merged/deployed; public icon response/Google appearance not claimed.
+Studio-rendered head and site-name schema remain separate proposals.

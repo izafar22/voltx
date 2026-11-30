@@ -64,3 +64,11 @@ CI second run: shadow assertions passed; icon assertions exposed `.rx-public a {
 ## 2026-11-28 — owner-approved branching policy provenance
 
 The owner explicitly approved the permanent cross-workstream branching policy in this chat, effective 2026-11-28. Its sole normative wording is in [the canonical workflow rules](ai-workflow-rules.md#2-branch-discipline), referenced by AGENTS.md. This documentation change does not alter merge, CI/CD, branch-protection or deployment controls.
+
+
+## 2026-11-30 — owner-selected favicon
+
+T017 favicon-only tranche: canonical square RushX symbol converted to 96×96 PNG
+and linked from frontend static head on feature/rushx-favicon. No site-name schema
+or Studio backend change selected. Validation and PR evidence in existing SEO
+spec; not yet merged or deployed.
