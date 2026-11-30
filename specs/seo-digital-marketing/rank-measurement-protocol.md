@@ -1,4 +1,35 @@
-# Proposed keyword observation protocol — revision 1
+# Keyword observation protocol — current checkpoint and historical proposal
+
+## Current status — 2026-11-30
+
+T009 IN_PROGRESS. Owner approved primary-v2 in canonical keyword-research.csv:
+KW-001/002/003/006/007/008/010/011/014/017 (ten queries). New assignments to
+/services approved in design section 17. Earlier candidate-only/primary-v1 wording
+below is historical. No comparable city rank baseline established; no rank values
+backfilled from owner screenshots, mixed queries or Bhagalpur browser samples.
+
+Operational split: (1) GSC domain Web performance and page-index evidence, with
+source dates/filters; (2) exact-query organic observations at verified city points;
+(3) Maps/local-pack observations separately. GSC average position is not city
+rank, and GSC query geography does not locate the searcher. Near-me needs a fixed
+point in each intended city, not one NCR-wide position. Without a verified city
+observation method, use UNKNOWN for that configuration and retain ad-hoc samples
+only as labelled evidence. No spoofing, paid tool or automation activated.
+
+GSC recheck 2026-11-30: default 3-month Web report chart available 11–28 Nov;
+last-update label 3.5 hours ago. This predates production copy releases, so no
+post-release uplift can be evaluated. Private counts/query rows remain outside Git
+pending D05. Homepage/services indexed with self-canonicals; stored crawl freshness
+is detailed in validation.md. Indexing status is not ranking success.
+
+Next repeatable comparison: same property/search type/date boundaries and optional
+page filter for /services; compare complete non-overlapping windows after post-
+release data arrives. Choose/record source timezone and complete-day boundaries
+before calculating changes. No comparison or lead conversion rate calculated now.
+Weekly cadence remains proposed/manual; no schedule or unattended execution.
+
+## Historical proposal — revision 1
+
 
 Prepared 2026-11-29 IST. Preparatory T009 design only; T009 stays PLANNED because
 T007 research is incomplete. No cohort/configuration is owner-approved, no rank
