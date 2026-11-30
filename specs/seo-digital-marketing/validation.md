@@ -654,3 +654,40 @@ image/png, 96×96 dimensions and byte equality to approved canonical-derived ass
 verified. No claim that Google has recrawled favicon/copy or rankings improved.
 Selected T018 second copy tranche and T022 staging verification DONE; production
 promotion remains separate. Production unchanged by this merge/testing task.
+
+
+## Owner-authorised production promotion through PR #93 — 2026-11-30
+
+Owner explicitly requested promotion through PR #93. Release branch
+release_20261130_version1.4.2 at f3bff3f703bc4e01e641e82e1b73626c09ba4a1b
+records the exact selected source. Previous production frontend 8689b3b; backend
+0d82d7a active/PID143931 before deployment. Compared frontend source: favicon
+PNG/head declaration and approved services/FAQ/link/regression changes only.
+
+Promoted frontend extracted without rebuilding from passing Tests/staging run
+46363226747 artifact. Validated archive members, manifest files, approved copy,
+96×96 canonical-derived favicon and absence of CI localhost API origin.
+Transferred frontend tar SHA256 matched locally/remotely:
+ce7285dee0a700a9a867fa5f9b0b36ebc9c1d01b00c504b97d942d1d84573354.
+Existing installed switch helper hash matches source; Nginx config and disk
+capacity checked. Existing atomic deploy script ran as rushx-deploy from /tmp,
+promoted/switched successfully and passed local/public homepage smoke checks.
+No new helper, permission, environment, DNS/TLS or auto-deploy change.
+
+Read-only SSH verifies frontend /var/www/rushx/releases/
+f3bff3f703bc4e01e641e82e1b73626c09ba4a1b. Backend retained
+/opt/rushx/releases/0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1/backend,
+active PID143931 unchanged; no backend restart/deployment or data operation.
+Rollback frontend 8689b3b96e1750ff619455af20fa8f9d74085401 retained; no rollback
+needed. Nginx config test passes. External home/services/FAQ/API/favicon/manifest
+return 200; favicon image/png. Live favicon and manifest bytes match tested
+artifact (manifest SHA256
+5efa3c81f542c8e633b3f378764db26c6bff58de2d72ffc7b29b35f6b8287f82).
+
+Production browser shows approved services city copy, correct title/canonical,
+one H1 and favicon declaration. Native FAQ expands with approved shop/pickup
+answer; FAQ canonical correct and service link reaches services H1. No customer
+submission, OTP, payment or WhatsApp send. Staging 375px checks documented above;
+no independent production mobile rerun claimed. Selected frontend DV complete,
+not a claim of Google recrawl/ranking gains, site-name schema implementation or
+completion of all SEO. Verification docs PR #94 remains separate from release.

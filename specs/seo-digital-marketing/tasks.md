@@ -438,3 +438,11 @@ tranche and selected T022 staging verification DONE; services/FAQ/mobile/link/
 metadata/enquiry-boundary/icon evidence in validation.md. Favicon T017 integrated
 tranche now staging verified too; other technical tasks remain open. Production
 copy/favicons promotion and search outcome verification remain separate gates.
+
+
+2026-11-30 production checkpoint: owner-authorised frontend promotion through
+PR #93 complete, release 1.4.2 at f3bff3f; NCR copy and favicon production
+verification passed. Selected T017/T018/T022 tranche DONE; other scope stays
+open. Backend remains active at 0d82d7a, previous frontend 8689b3b retained.
+Detailed artifact/HTTP/browser/rollback evidence in validation.md. Next work
+remains measurement/local-presence/content; no new production scope inferred.
