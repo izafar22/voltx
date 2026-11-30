@@ -471,3 +471,15 @@ this tranche only. Implemented homepage metadata/lead/summary, WebSite/site-name
 signal and shared-footer data-nosnippet. Earlier production tranches remain DONE.
 No GBP action or new lifecycle engine; T022 staging/production verification
 requires CI/merge/release gates. Evidence in validation.md.
+
+
+## Process-led preview production acceptance — 2026-11-30
+
+PR #96 merged at 8646215; exact integration CI and staging deployment passed.
+Owner accepted staging and authorised production. Selected T017/T018/T022
+process-preview tranche DONE: release_20261130_version1.4.3, same tested frontend
+artifact, live metadata/summary/address exclusion/link verified. Other task scope
+remains open. T005 next action: read-only stored crawl/asset freshness check after
+Google reprocessing; no new indexing request performed. Search appearance/ranks
+and organic-enquiry outcomes are not established by deployment. Details and
+rollback in validation.md.

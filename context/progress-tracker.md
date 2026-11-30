@@ -137,3 +137,14 @@ compact process summary and visible-address snippet exclusion. Implementation
 prepared on feature/rushx-process-search-preview; 210 frontend tests/build and
 local mobile/metadata/link checks pass. See SEO design section 18/validation.
 No new production or GBP change; Google display/recrawl not guaranteed.
+
+
+## 2026-11-30 — process-led homepage production checkpoint
+
+PR #96 merged at 86462158127987fd7b58155bdbaef7b25d9bb119. Owner accepted
+staging and explicitly authorised production promotion. Frontend
+release_20261130_version1.4.3 now serves that exact CI artifact; public asset
+identity and rendered homepage/process link verified. Backend remains active at
+0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1, PID 143931. Previous frontend
+f3bff3f retained for rollback. See existing SEO validation/tasks checkpoint.
+Google recrawl/snippet selection and acquisition outcomes remain unverified.

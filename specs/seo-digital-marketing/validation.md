@@ -772,3 +772,49 @@ Existing CI browser/accessibility checks pending on exact pushed head.
 Sources: https://developers.google.com/search/docs/appearance/snippet and
 https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag
 (data-nosnippet supported on section); site-name guidance in design section 15.
+
+
+## PR #96 production promotion — 2026-11-30
+
+Owner explicitly approved staging and production promotion in this session.
+PR #96 merged into repair-mvp at
+86462158127987fd7b58155bdbaef7b25d9bb119.
+[Exact integration run](https://github.com/izafar22/voltx/actions/runs/46475434923)
+passed tests/build/public browser/Storybook and automatic staging deployment.
+Staging SSH resolved frontend cd-releases/86462158127987fd7b58155bdbaef7b25d9bb119-676.
+Production-baseline frontend diff contains only PR #96 frontend files; intervening
+PRs #94/#95 are documentation. Backend selection unchanged.
+
+Promoted the downloaded CI staging artifact's frontend without rebuilding.
+Release ref: release_20261130_version1.4.3 at the exact merge SHA above.
+The repackaged frontend tar SHA-256 is
+5d2c6dd6ae9d266e6799f44358e683e17724e6f492a07c6303bd6629e4479274;
+local/upload hashes matched. Manifest SHA-256 is
+e9a8020ad6754e5f6352e192f3aaee23e7ec8bec2c73a019363af1e742112fa1,
+matching staging and production. The installed restricted helper matched the
+repository-verified hash; nginx -t passed. Existing atomic deploy script succeeded.
+A broad localhost substring precheck initially flagged library fallback strings;
+inspection found router/Axios fallbacks, while application API uses relative /api.
+No configuration change or rebuild was needed.
+
+Live SSH confirms frontend /var/www/rushx/releases/86462158127987fd7b58155bdbaef7b25d9bb119.
+Backend remains independently active at
+0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1, MainPID 143931. Previous frontend
+/var/www/rushx/releases/f3bff3f703bc4e01e641e82e1b73626c09ba4a1b
+is retained and nonempty for rollback using the existing restricted switch helper.
+No rollback was triggered; failure recovery was not exercised in production.
+
+External HTTPS home, how-it-works, services, FAQ, /api/, icon and manifest returned
+200. Home HTML, favicon, manifest and main JS/CSS bytes match the tested artifact
+(main.ab8647ab.js / main.14dd5308.css). Live browser verifies approved exact
+home title/description, one RushX og:site_name, WebSite JSON-LD with canonical root,
+visible address section with data-nosnippet, approved four-part process summary.
+Clicking See how it works opens /how-it-works with the existing five-step journey
+and lifecycle. Temporary verification tab closed. Mobile/theme checks were
+previously local; owner separately accepted staging. No new production mobile
+viewport check or authenticated/customer/provider interaction was performed.
+
+No backend, database, DNS, TLS, environment, GBP or GSC changes. Google has not
+been verified to recrawl or adopt the new search appearance; no ranking gain
+claimed. Next: read-only GSC freshness observation and existing measurement/local
+presence/content workstream tasks.
