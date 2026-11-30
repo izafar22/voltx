@@ -36,11 +36,11 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T015 | Local eligibility and presence plan | SEO-T004, SEO-T008 | 8–14 | IN_PROGRESS |
 | SEO-T016 | Legitimate link and citation opportunity research | SEO-T007, SEO-T008 | 10–20 | PLANNED |
 | SEO-T017 | Selected technical changes | SEO-T011 | 15–21 conditional | PLANNED |
-| SEO-T018 | Approved commercial page implementation | SEO-T013, SEO-T011 | 15–21 conditional | DONE (selected staging copy) |
+| SEO-T018 | Approved commercial page implementation | SEO-T013, SEO-T011 | 15–21 conditional | DONE (selected copy; production verified) |
 | SEO-T019 | Approved editorial implementation | SEO-T014 | 15–26 conditional | PLANNED |
 | SEO-T020 | Authorized local presence changes | SEO-T015 | 22–26 conditional | IN_PROGRESS (hours only) |
 | SEO-T021 | Approved conversion/measurement pilot | SEO-T012, SEO-T013 | 22–26 conditional | PLANNED |
-| SEO-T022 | Selected release and live verification | SEO-T011 | 15–26 conditional | DONE (T018 staging only) |
+| SEO-T022 | Selected release and live verification | SEO-T011 | 15–26 conditional | DONE (selected T018 production release) |
 | SEO-T023 | Manual weekly reports and checkpoint reconciliation | SEO-T002, SEO-T003 | weekly after activation | IN_PROGRESS |
 | SEO-T024 | Sustainable monitoring design and manual fallback | SEO-T003, SEO-T023 | 10–26 | PLANNED |
 | SEO-T025 | Monthly evidence and commercial outcome review | SEO-T023 | 27–30 | PLANNED |
@@ -216,7 +216,7 @@ Completed owner-fact intake on 2026-11-29: category/shop/address/visits, daily 0
 - Evidence: implementation PRs to repair-mvp and validation.md commands/results.
 
 ### SEO-T018 — Approved commercial page implementation
-- Status: DONE for selected staging copy; see verified release checkpoint. Proposed role(s): Codex engineer; owner/technical reviewer approve copy.
+- Status: DONE for selected copy; production release 1.4.1 verified on 2026-11-29; see validation.md. Proposed role(s): Codex engineer; owner/technical reviewer approve copy.
 - Requirements: REQ-SEO-006/012/017.
 - Hard predecessors: SEO-T013, SEO-T011.
 - External gates: Exact copy/design/task scope approval and evidence-backed claims.
@@ -331,7 +331,7 @@ REQ-SEO-015–018 constrain every task, especially T001/T003/T008/T022–T026. T
 
 T023 reports weekly after activation using available data; it need not wait for all campaigns or private sources. If implementation is blocked, proceed only with separately authorized independent research/review, otherwise record BLOCKED. Do not substitute broad traffic content, geography expansion, fake metrics or unnecessary tooling. Never silently move the baseline or cohort to manufacture improvement.
 
-## Current execution checkpoint
+## Historical activation checkpoint — 2026-11-29
 
 - Activation: owner “ok proceed” after the concrete task plan; scoped Day 1 is 2026-11-29 IST. Evidence/provenance: [validation.md](validation.md).
 - Completed: T001 activation, T002 public sample baseline, T003 availability/privacy inventory and T004 owner business-fact/reviewer intake. Not a completed full audit, analytics foundation, independent premises/capability verification or implementation.
@@ -378,3 +378,24 @@ prepared under owner request to advance multiple actions. Primary mapping and cl
 inputs are available for these drafts; no new URL assignment approved. T017/T019
 remain PLANNED; T020 hours saved-state verified only, other local mutations pending.
 Actual Ads dependency checks and permanent-removal confirmation remain separate.
+
+
+## Current execution checkpoint — 2026-11-30
+
+This checkpoint supersedes earlier activation/staging-only statements for the
+selected copy scope. T018 implementation and selected T022 production verification
+are DONE: frontend release 1.4.1 at 8689b3b; backend retained at 0d82d7a. Full
+release evidence is in validation.md. Other task statuses remain scoped; no full
+SEO completion or commercial uplift inferred. PR #91 is open/draft, both test
+checks passed after failed push job rerun; no merge authority inferred.
+
+T023 reconciliation: owner city-search observations recorded in validation.md;
+not imported into fixed-cohort rank history. T009 measurement configuration and
+T010 secondary city mapping remain incomplete. Delhi/Noida/Faridabad/Gurugram
+requirements await owner detail; no new city pages or primary targets approved.
+
+Next selected preparation: T011 review of branding proposal in design.md section
+15, with prospective T017 implementation. Only proposal preparation authorised
+in this batch. Exact design acceptance precedes code changes; merge/release remain
+separate gates. T005/T009/T012 measurement, T014 technical content review and
+T015 unmatched Ads asset remain subsequent priorities.

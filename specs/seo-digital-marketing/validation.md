@@ -526,3 +526,31 @@ Use installed restricted switch helper to restore that exact release if required
 no rollback was necessary. Automatic production deployment remains disabled.
 This establishes selected commercial-copy release only, not Google recrawl,
 ranking or traffic improvement, editorial publication or completion of all SEO.
+
+
+## Tracker and branding preparation — 2026-11-30
+
+Owner reports searches “ev charger repair in delhi” on page 1 and “ev charger
+repar in Noida” on page 2; no result found in inspected Faridabad/Gurugram
+searches. Preserve Noida spelling as supplied. Device, exact location, login,
+result type, time and inspected depth unknown; these are OWNER_REPORTED, not
+controlled ranks or proof of absence. No new primary query or city mapping.
+
+Earlier agent browser sample for “ev charger repair delhi” on 2026-11-29 showed
+the homepage on Google page 1 around eighth ordinary web link, with previous
+title/snippet. Signed out, English, gl=in/pws=0; Google footer detected Bhagalpur.
+Not a controlled Delhi/mobile sample, not comparable to a fixed-cohort baseline.
+No causal attribution to the newly deployed copy or organic enquiries established.
+
+PR #91 unchanged head 3b474cc: push run 46289724859 attempt 2 and PR run
+46289736142 passed; first attempt's existing address test returned [200,429]
+instead of [200,409]. Auth limiter conditional first-bucket upsert is a plausible
+race source from inspection; original response body unavailable. Rerun clears
+checks, not a permanent limiter fix. Diagnosis and limits added to PR description.
+
+Public raw homepage 200: no WebSite JSON-LD or rel=icon; favicon.ico 404. Source
+PublicPage.jsx supplies RushX og:site_name dynamically; Studio shared head supplies
+RushX site name. Concrete proposal is design.md section 15. No website, CMS,
+profile, Ads or deployment changes in this documentation batch. Approved
+requirements/primary keyword register unchanged. Checks: git diff --check and
+relative Markdown link validation; no application tests run for prose changes.
