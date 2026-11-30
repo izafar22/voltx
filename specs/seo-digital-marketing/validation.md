@@ -625,3 +625,32 @@ passed; mapping IDs/assignment consistency checked. No local browser/mobile
 rendering claimed; existing CI browser suite pending on exact implementation head.
 No live enquiry/OTP/payment/WhatsApp action, merge or production deployment.
 Rollback: revert selected copy/FAQ/link and mapping commit; no database migration.
+
+
+## PR #93 merged and staging verified — 2026-11-30
+
+Owner explicitly authorised merge then testing. PR #93 merged to repair-mvp at
+f3bff3f703bc4e01e641e82e1b73626c09ba4a1b after both head checks passed.
+Post-merge Tests run 46363226747: test and deploy-staging jobs SUCCESS, run 662.
+Backend/frontend suites, build, public browser and Storybook checks passed.
+Public staging release.json identifies that SHA/run. Operator read-only SSH
+confirms frontend /var/www/rushx-staging/cd-releases/<SHA>-662 and backend
+/opt/rushx-staging/cd/releases/<SHA>-662/backend; rushx-staging active, PID 146872.
+
+Browser checks on deployed staging: services shows exact approved NCR coverage
+including Greater Noida, real Jamia Nagar shop and qualified pickup/return terms;
+services title/canonical correct, one H1 and favicon link. At 375×900 viewport,
+services scrollWidth=375 with no horizontal overflow. FAQ native details opens
+and exposes approved address/hours/city-pickup answer; one H1, production canonical
+and no horizontal overflow. FAQ service link reaches /services and expected H1
+when waiting for rendered destination. Initial immediate path read preceded
+React update; awaited destination check passed. Exact-text summary selector first
+missed its trailing plus child; partial visible-text selector opened it correctly.
+Viewport override reset after mobile checks. Direct signed-out /repairs/new
+reaches /login; no OTP, form submission, payment or provider message performed.
+
+External /services, /faq, /api/ and /favicon.png return 200. Icon Content-Type
+image/png, 96×96 dimensions and byte equality to approved canonical-derived asset
+verified. No claim that Google has recrawled favicon/copy or rankings improved.
+Selected T018 second copy tranche and T022 staging verification DONE; production
+promotion remains separate. Production unchanged by this merge/testing task.
