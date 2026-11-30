@@ -454,3 +454,9 @@ complete for source window and stored home/services index status. Data ends
 outcome established. T009 protocol reconciled to primary-v2, but controlled city
 configuration/retention decisions remain open. No indexing request submitted.
 See validation.md and current rank-measurement-protocol.md checkpoint.
+
+
+2026-11-30 authorised follow-up: homepage and /services indexing requests
+submitted once each after owner approval; both Google priority-queue confirmations
+verified. T005 fresh index content/outcomes still pending, not DONE from request
+acceptance. See validation.md; no repeated submissions or new automation.

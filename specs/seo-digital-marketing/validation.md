@@ -719,3 +719,22 @@ retention/window decisions and verified city observation configuration outstandi
 Next optional action is owner-authorised indexing request for changed home/services;
 no submission inferred from read-only continuation. Docs links/whitespace checked,
 application tests not run for documentation-only evidence.
+
+
+## Owner-authorised indexing requests — 2026-11-30
+
+Owner answered “yes do that” to specific proposal to request indexing for
+https://evchargerrepair.in/ and https://evchargerrepair.in/services. Used existing
+business identity/domain property and submitted each URL once through URL
+Inspection → Request indexing. For each, Google's live eligibility check completed
+and visible confirmation said “Indexing requested”, URL added to priority crawl
+queue; repeated requests do not change queue priority. Both confirmations verified.
+No interactive CAPTCHA challenge was solved; page displayed passive/invisible
+reCAPTCHA protection only. No account, sitemap, content or production change.
+
+This is confirmed request acceptance, not completed recrawl/reindexing, snippet/
+favicon refresh, or ranking improvement. No duplicate request planned. Next:
+read stored crawl/asset freshness and source-dated performance when available;
+maintain city-rank configuration and lead-attribution gaps separately. No private
+authenticated URLs or account identifiers persisted. git diff --check passed;
+application tests not run for documentation-only checkpoint.
