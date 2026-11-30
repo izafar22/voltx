@@ -130,3 +130,10 @@ account/website change; private counts remain outside Git.
 into priority crawl queue. This does not establish refreshed content or better
 rankings. Existing SEO validation/tasks preserve evidence; next read-only check
 will compare stored crawl/asset freshness without repeatedly submitting URLs.
+
+
+2026-11-30 process-led homepage preview: owner approved exact title/snippet,
+compact process summary and visible-address snippet exclusion. Implementation
+prepared on feature/rushx-process-search-preview; 210 frontend tests/build and
+local mobile/metadata/link checks pass. See SEO design section 18/validation.
+No new production or GBP change; Google display/recrawl not guaranteed.

@@ -25,8 +25,8 @@ const nav = [
 ];
 const meta = {
   "/": [
-    "RushX EV Charger Repair | Jamia Nagar, Delhi NCR",
-    "EV charger repair for e-rickshaws, scooters, cars and trucks. Visit RushX in Jamia Nagar, New Delhi, or arrange free pickup within Delhi NCR.",
+    "EV Charger Repair in Delhi NCR",
+    "RushX assesses your EV charger, explains the proposed repair and keeps you informed through inspection, approval, testing and return.",
   ],
   "/services": [
     "EV Charger Repair in Delhi NCR",
@@ -202,6 +202,7 @@ export default function PublicPage() {
           <section
             className="rx-story-coverage"
             aria-labelledby="coverage-heading"
+            data-nosnippet=""
           >
             <h2 id="coverage-heading">Visit RushX or arrange pickup</h2>
             <p>
