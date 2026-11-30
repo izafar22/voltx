@@ -89,3 +89,10 @@ City research shows varying sampled results; location is Bhagalpur, so controlle
 NCR ranks remain unavailable. Existing SEO design section 16 proposes named-city
 pickup copy and /services secondary mapping for owner review. Evidence distinguishes
 RushX from similar .in.net domain; no city pages or profile changes implemented.
+
+
+2026-11-30: owner expanded SEO acquisition objective to Delhi/NCR, Noida, Greater
+Noida, Faridabad, Gurugram and near-me. Canonical primary-v2 register updated;
+new mapping/copy proposals are SEO design section 17. Owner screenshot confirms
+Noida page-2 appearance with personalisation/location limits. No rankings
+guaranteed and no website/account changes performed in this planning update.

@@ -588,3 +588,21 @@ competitor sources and Google guidance reviewed; source commercial page geograph
 coverage inspected. Exact proposed copy in design section 16; no code/account/
 CMS/publishing/deployment mutation. Approved requirements and keyword CSVs
 unchanged. Documentation link and whitespace checks only; no app tests needed.
+
+
+## Owner evidence correction and expanded targets — 2026-11-30
+
+Owner screenshot dated 11:12:21 shows exact query “ev charger repair in noida”,
+RushX homepage evchargerrepair.in, selected pagination 2, personalised-results
+notice and Tilkamanjhi/Bhagalpur IP location. This verifies RushX page-2 appearance
+in that captured owner session; exact organic ordinal unknown. Different-domain
+.in.net result in agent sample does not explain away owner's genuine observation.
+Both records coexist; no controlled NCR rank series or ranking-change claim.
+Screenshot also retains earlier page title/snippet, not proof of new-copy recrawl.
+Private browser screenshot/account details not copied into Git.
+
+Owner then explicitly expanded first-page objective to seven named geographic/
+near-me searches. Canonical target register primary-v2 has ten unique IDs (prior
+five plus Noida/Gurugram/Faridabad/near-me/Greater Noida); mapping stays reviewed
+only for previously assigned targets. No baseline/current rank filled from mixed
+observations. Proposed copy updated in design section 17, not implemented.

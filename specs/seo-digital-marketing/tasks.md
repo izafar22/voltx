@@ -414,3 +414,12 @@ implementation. Next: owner review section 16 named-city copy and proposed
 /services mapping for existing secondary KW-003/010/011. Fixed-location rank
 configuration remains unresolved under T009. PR #91 merged at 8223ef3 and #92
 merged at 6485ad6; favicon integration completion is not production deployment.
+
+
+2026-11-30 expanded owner objective: T009 primary-v2 target cohort approved, ten
+queries retaining prior five plus five NCR/near-me targets. T009 configuration
+remains IN_PROGRESS; T010 new assignments remain proposals. Greater Noida added
+as KW-017. T013 exact coverage/FAQ draft now in design section 17 for review.
+Owner screenshot confirms Noida page 2 in personalised Bhagalpur session, not a
+fixed-city baseline. Next: exact copy/mapping review, then scoped implementation
+and normal release gates. Research/strategy does not establish first-page success.
