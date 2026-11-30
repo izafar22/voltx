@@ -854,3 +854,61 @@ JSON-LD and Studio backend head are separate proposed changes. No new brand,
 manifest, runtime dependency, profile rename or city page. Acceptance: visual
 comparison, PNG dimensions, build copies icon and head declaration; CI checks.
 Merge and production release remain separately authorised operations.
+
+
+## 16. NCR city visibility proposal — 2026-11-30
+
+T010/T011/T013 REVIEW PROPOSAL after owner requested Delhi/Noida/Faridabad/
+Gurugram visibility research. Preserve approved five-query primary-v1; KW-003,
+KW-010 and KW-011 remain secondary research. No targets promoted or new routes.
+Evidence and limitations: competitor-analysis.md NCR sample. Missing fixed-city
+measurement prevents a genuine same-setting ranking baseline or causal diagnosis.
+
+Recommended first tranche: expand existing /services pickup section with useful
+city coverage information and one FAQ. Keep one real shop address, Jamia Nagar.
+Use natural coverage prose, not a repeated city-keyword block. Exact proposed copy:
+
+Heading: “Pickup for charger repair across Delhi NCR”
+
+“RushX offers free pickup for charger repair enquiries in Delhi, Noida, Faridabad
+and Gurugram (Gurgaon). Our repair shop is in Jamia Nagar, New Delhi. Share your
+area and charger details so we can confirm pickup timing, handling and assessment
+arrangements before collection. Repair feasibility depends on the equipment, fault,
+parts and safe testing. Return arrangements and any related charges are confirmed
+separately.”
+
+FAQ: “Do you have a repair shop in Noida, Faridabad or Gurugram?”
+
+“Our customer-facing shop is in Jamia Nagar, New Delhi. Customers in Noida,
+Faridabad and Gurugram can request free pickup, with timing and equipment
+arrangements confirmed first. You can also visit our Jamia Nagar shop every day
+from 8 am to 10 pm.”
+
+Owner already confirms free NCR pickup; exact named-city copy/mapping needs
+review before implementation. No invented local branch, onsite repair, neighbourhood
+coverage, fixed turnaround, free return or repair guarantee. Review FAQ placement
+in existing FAQ component rather than duplicate markup/framework. Keep current
+service title, canonical /services, equipment anchors and enquiry auth boundary.
+
+Sequence and acceptance:
+1. T009: retain exact query variants and establish reproducible city/device samples;
+   use existing rank protocol, not mixed-location series. Review authorised GSC
+   page/query aggregates under existing privacy rules; do not infer searcher city
+   from query text or GSC average position.
+2. T010/T013: owner review proposed /services assignments for KW-003/010/011 and
+   exact copy above. Secondary classification remains unless separately changed.
+3. T011/T018: implement approved copy only; test facts, headings/links/canonicals,
+   mobile display and booking boundary; then approved merge/staging/release gates.
+4. T015/T020: complete verified GBP contact/duplicate/signage work already pending;
+   area field proposals are not saved in this task. Do not create city listings or
+   treat adding service areas as a promise of Maps visibility.
+5. T016/T014: research legitimate local citations and genuine city-specific evidence;
+   no outreach or invented cases. Consider separate city pages only if each has
+   distinct useful verified content and approved architecture; no automatic quota.
+6. T023/T025: weekly comparable observations and qualified organic enquiry
+   availability; measure outcomes without claiming guaranteed rankings.
+
+Sources: [Google doorway/keyword-stuffing guidance](https://developers.google.com/search/docs/essentials/spam-policies)
+and [local ranking factors](https://support.google.com/business/answer/7091).
+Local-pack relevance/distance/prominence differs from organic web ranking.
+No naming/favicon claim as a solution for city rankings.

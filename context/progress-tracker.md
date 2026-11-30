@@ -80,3 +80,12 @@ T017 favicon-only tranche: canonical square RushX symbol converted to 96×96 PNG
 and linked from frontend static head on feature/rushx-favicon. No site-name schema
 or Studio backend change selected. Validation and PR evidence in existing SEO
 spec; not yet merged or deployed.
+
+
+## 2026-11-30 — NCR visibility research
+
+PRs #91/#92 merged; favicon integrated, production promotion not performed.
+City research shows varying sampled results; location is Bhagalpur, so controlled
+NCR ranks remain unavailable. Existing SEO design section 16 proposes named-city
+pickup copy and /services secondary mapping for owner review. Evidence distinguishes
+RushX from similar .in.net domain; no city pages or profile changes implemented.

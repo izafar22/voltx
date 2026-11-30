@@ -575,3 +575,16 @@ or force push; resolved append-only spec conflicts preserving production evidenc
 branding proposal and newer favicon-only approval. Task table retains production
 copy completion and favicon IN_PROGRESS. No frontend code conflict or asset change.
 Fresh merged-head CI required before #92 merge; earlier CI is historical.
+
+
+## NCR research/proposal evidence — 2026-11-30
+
+Four exact city-query browser samples completed, Noida pages 1–2, others page 1.
+No RushX result observed in those inspected ordinary web results. Similar Noida
+page-2 domain evchargerrepair.in.net was explicitly distinguished. Search IP
+location Bhagalpur, not NCR; no fixed-cohort rank update, causal traffic claim
+or owner-observation contradiction. Details in competitor-analysis.md. Public
+competitor sources and Google guidance reviewed; source commercial page geographic
+coverage inspected. Exact proposed copy in design section 16; no code/account/
+CMS/publishing/deployment mutation. Approved requirements and keyword CSVs
+unchanged. Documentation link and whitespace checks only; no app tests needed.

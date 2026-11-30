@@ -97,3 +97,44 @@ cohort/mapping approval, controlled ranks and technical review of publishable co
 remain outstanding. Research completion is not publication or implementation approval.
 Draft map: [keyword-page-map.csv](keyword-page-map.csv), one proposal per keyword;
 register assignments remain UNASSIGNED pending review.
+
+
+## NCR city visibility sample — 2026-11-30
+
+Authorised T007/T009/T010 follow-up research. Existing keyword references:
+KW-002 Delhi, KW-003 Noida, KW-010 Gurugram, KW-011 Faridabad. Exact queries
+below include “in”; they are variants, not silent edits to the register.
+Method: Google browser, signed out, English hl=en, India gl=in, pws=0, existing
+desktop browser viewport (dimensions not captured). Google footer detected
+Bhagalpur, Bihar (Gurugram sample: Tilkamanjhi, Bhagalpur). City heading/query
+is not evidence of physical observation in NCR. Not fixed-config mobile ranks.
+
+| Exact query | Pages actually inspected | RushX domain observation | Sample result themes |
+|---|---|---|---|
+| ev charger repair in delhi | 1 | evchargerrepair.in not observed in sampled ordinary web results | Justdial, IndiaMART, Facebook, GridaNeo Bharat, Electrotech, ev.care; charging-station local results |
+| ev charger repair in Noida | 1–2 | RushX not observed; page 2 contained evchargerrepair.in.net, a different domain | ev.care, Noida directories, GridaNeo area page, G-EV Tech Mobility, Battwheels |
+| ev charger repair in faridabad | 1 | evchargerrepair.in not observed in sampled ordinary web results | GridaNeo Faridabad/service pages, Justdial, FixWheel, BHAN social results |
+| ev charger repair in gurugram | 1 | evchargerrepair.in not observed in sampled ordinary web results | ev.care, Attin, Justdial, Ingenium, Battwheels; charging-station local results |
+
+No top-20 absence, rank zero, all-city absence or Google delisting inferred.
+Noida corrected spelling differs from owner's earlier “repar” observation. The
+2026-11-29 sample for “ev charger repair delhi” (without “in”) showed RushX on
+page 1; different query/time prevents trend or loss claims. Today's observations
+do not disprove owner's Delhi/Noida report. Ads, AI, videos, images and local pack
+are not counted as ordinary organic website positions. No Maps rank measured.
+Do not mistake evchargerrepair.in.net for RushX or allege affiliation/impersonation.
+
+Direct provider source review (claims belong to those providers; not verified
+capabilities or proof of why they rank):
+- https://www.gridaneobharat.com/services/ev-charger-service explicitly links
+  named areas including Faridabad. Search sample's Faridabad-area snippet said
+  not open for booking; service-page availability differs. Do not copy availability.
+- https://www.attinelectronics.store/e-car-charger-repair.php describes Gurgaon
+  charger service, local address and named neighbourhoods. No RushX presence there
+  established by this competitor's claims; no warranty/same-day claims transferable.
+
+Inference: explicit useful geographic/service information is an opportunity for
+RushX, not a proven ranking cause. Source inspection of PublicPage.jsx and
+StoryPages.jsx shows Delhi NCR/Jamia Nagar pickup copy, without explicit Noida,
+Faridabad or Gurugram coverage explanation. Existing secondary map proposes
+/services for those cities; assignment remains UNASSIGNED pending review.
