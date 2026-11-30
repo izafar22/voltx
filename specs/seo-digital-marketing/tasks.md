@@ -35,7 +35,7 @@ D01–D10 remain deferred except the owner-confirmed category/shop/pickup/Delhi 
 | SEO-T014 | Repair-focused editorial briefs | SEO-T007, SEO-T010, SEO-T008 | 8–14 | IN_PROGRESS (selected draft briefs) |
 | SEO-T015 | Local eligibility and presence plan | SEO-T004, SEO-T008 | 8–14 | IN_PROGRESS |
 | SEO-T016 | Legitimate link and citation opportunity research | SEO-T007, SEO-T008 | 10–20 | PLANNED |
-| SEO-T017 | Selected technical changes | SEO-T011 | 15–21 conditional | PLANNED |
+| SEO-T017 | Selected technical changes | SEO-T011 | 15–21 conditional | IN_PROGRESS (owner-selected favicon only) |
 | SEO-T018 | Approved commercial page implementation | SEO-T013, SEO-T011 | 15–21 conditional | DONE (selected copy; production verified) |
 | SEO-T019 | Approved editorial implementation | SEO-T014 | 15–26 conditional | PLANNED |
 | SEO-T020 | Authorized local presence changes | SEO-T015 | 22–26 conditional | IN_PROGRESS (hours only) |
@@ -399,3 +399,7 @@ Next selected preparation: T011 review of branding proposal in design.md section
 in this batch. Exact design acceptance precedes code changes; merge/release remain
 separate gates. T005/T009/T012 measurement, T014 technical content review and
 T015 unmatched Ads asset remain subsequent priorities.
+
+2026-11-30: owner selected canonical square RushX mark as favicon after preview.
+T017 favicon-only implementation prepared in feature/rushx-favicon, from fetched
+origin/repair-mvp 8689b3b. Other technical corrections remain unactivated.

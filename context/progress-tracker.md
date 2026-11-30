@@ -73,3 +73,10 @@ checkpoint. PR #91 checks passed after rerun; the intermittent existing limiter
 issue is disclosed, not fixed. Owner city-search observations remain unverified
 rank evidence. Next review: existing SEO design section 15 proposes RushX site-name
 metadata and canonical-mark favicon; implementation/publication not yet activated.
+
+## 2026-11-30 — owner-selected favicon
+
+T017 favicon-only tranche: canonical square RushX symbol converted to 96×96 PNG
+and linked from frontend static head on feature/rushx-favicon. No site-name schema
+or Studio backend change selected. Validation and PR evidence in existing SEO
+spec; not yet merged or deployed.

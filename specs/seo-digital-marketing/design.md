@@ -843,3 +843,14 @@ physical signage eligibility. City-specific visibility is separate research.
 Sources checked 2026-11-30:
 - [Google site names](https://developers.google.com/search/docs/appearance/site-names)
 - [Google favicon guidance](https://developers.google.com/search/docs/appearance/favicon-in-search)
+
+## Favicon-only owner approval — 2026-11-30
+
+Owner viewed canonical symbol and explicitly instructed “yes just use the square
+symbol for favicon”. Selected T011/T017 scope: derive 96×96 PNG from
+frontend/src/assets/brand/rushx-mark.svg and declare /favicon.png in static
+frontend head. Preserve geometry/colours. This selects favicon only; site-name
+JSON-LD and Studio backend head are separate proposed changes. No new brand,
+manifest, runtime dependency, profile rename or city page. Acceptance: visual
+comparison, PNG dimensions, build copies icon and head declaration; CI checks.
+Merge and production release remain separately authorised operations.

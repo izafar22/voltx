@@ -554,3 +554,24 @@ RushX site name. Concrete proposal is design.md section 15. No website, CMS,
 profile, Ads or deployment changes in this documentation batch. Approved
 requirements/primary keyword register unchanged. Checks: git diff --check and
 relative Markdown link validation; no application tests run for prose changes.
+
+## Favicon-only implementation — 2026-11-30
+
+Owner explicitly approved canonical square mark after viewing source logo.
+feature/rushx-favicon starts at fetched origin/repair-mvp 8689b3b; adds
+frontend/public/favicon.png and rel=icon in frontend/public/index.html. PNG
+derived using macOS sips from canonical rushx-mark.svg, resized to 96×96;
+visual inspection confirms original green square/black bolt. No runtime package.
+Checks: CI=true yarn --cwd frontend build passed; PNG signature/dimensions,
+built icon byte equality and built head declaration verified; git diff --check
+passed. No extra unit test for static reversible asset; existing CI checks run
+on PR. Not merged/deployed; public icon response/Google appearance not claimed.
+Studio-rendered head and site-name schema remain separate proposals.
+
+
+PR #92 base reconciliation — 2026-11-30: owner authorised merging #91 then #92
+after checks. #91 merged at 8223ef3. Integrated latest repair-mvp without rebase
+or force push; resolved append-only spec conflicts preserving production evidence,
+branding proposal and newer favicon-only approval. Task table retains production
+copy completion and favicon IN_PROGRESS. No frontend code conflict or asset change.
+Fresh merged-head CI required before #92 merge; earlier CI is historical.
