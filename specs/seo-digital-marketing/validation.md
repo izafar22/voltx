@@ -838,3 +838,26 @@ technical review; no publication or technical approval assumed.
 Documentation-only follow-up: git diff --check passed; prior app test/build
 evidence applies to unchanged code, exact-head CI will rerun. No merge/deploy,
 paid account/trial, outreach or profile mutation.
+
+
+## Authorised contact-support attempt — 2026-12-01
+
+Owner confirms control of public phone/WhatsApp and current signage Care Services
+(RushX sign not installed). Owner explicitly authorised Google support request.
+Official delayed-edit troubleshooter selected the verified shop, then reported
+phone edit Rejected (old value unset), despite manager Business information still
+showing delayed Pending. Both observations retained; rejection date/reason unknown.
+WhatsApp was not listed in the troubleshooter's edit selector.
+
+Tool directs to Submit India phone number appeal form. Correct owner-designated
+account selected; known public business/email/phone/website and exact verified
+profile URL prepared. No submission/case confirmation. Required prior-phone-review
+request question remains unanswered: account says no matching past cases, which
+does not prove the owner never submitted one. Ask owner before selecting answer.
+Form also asks whether entire profile and phone comply with guidelines. Selected
+No because current signage/name consistency is unresolved; do not certify Yes or
+change branding to manufacture eligibility. No matching support history, case IDs,
+private session URLs or evidence files committed. Form preserved for continuation.
+No profile edit, appeal submission, attachment upload or WhatsApp support request
+completed. Next: owner confirms prior appeal history; proceed truthfully if form
+allows, otherwise seek support route that accepts explanatory context.

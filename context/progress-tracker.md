@@ -182,3 +182,10 @@ pilot proposal and unactivated tool candidate; local observer/provider validatio
 needed. Existing backlink strategy adds two named EV editorial candidates and
 unsent pitch; EB01 is next technical-review draft. Directory existence unverified
 after inconclusive/blocked lookups. No new live changes or completed city ranks.
+
+
+2026-12-01 authorised support attempt: Google troubleshooter reports phone
+Rejected while manager still shows Pending. India phone appeal prepared, not
+submitted; prior-review history required and profile compliance not certified
+because Care Services signage remains. Exact continuation in SEO local-seo and
+validation. No contact approval or support-case creation claimed.
