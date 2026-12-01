@@ -961,3 +961,34 @@ coverage, error503 fixture acceptance, accessibility/full viewport matrix, gener
 app-shell/Studio/Nginx route and slash/query handling, artifact/release integration
 and coordinated configuration rollback. No CI workflow/hosting/backend/app startup
 change; prototype not deployed or included in normal release artifact.
+
+
+## Real application route integration proof — 2026-12-01
+
+Extracted AppFrame keeps actual App provider order, outer App div and Toaster.
+Proof SSR uses same frame/public routes; client uses real App and route guards.
+Known private/app requests serve separate empty app-shell.html and createRoot;
+public documents hydrateRoot. Normal app entry remains createRoot; no runtime
+rendering activation. Local fixture server alone provides synthetic auth/profile,
+blocks POST/other mutations405, forwards no API and uses no credentials.
+
+First browser integration exposed ReferenceError process is not defined in proof
+bundle because real App imports read build-time env. Fixed proof-only compiler
+with explicit NODE_ENV production object, never inheriting local environment
+secrets. Recompiled; subsequent browser startup and route checks pass.
+
+CUA observed: public /services hydrated markertrue/no hydration error. Book a
+Repair while synthetic signed out opens actual /login phone/Google sign-in UI.
+Reload /login shows client-only marker, no hydration error. Synthetic customer
+/services reaches actual /repairs/new with charger details, physical measurements
+and address controls. No form interaction/submission. Direct /repairs/new with
+synthetic503 displays session-error text and Retry. No OTP/Google login/logout
+action, live session or write tested. Temporary tabs closed; local server stopped.
+
+verify.cjs PASS: public raw HTML and metadata, assets, generic-shell empty root
+without public marker/H1 for selected private routes, unknown404, POST405 and
+default auth401. Existing frontend20 suites/211 tests PASS after AppFrame change;
+normal production build PASS. Proof compile PASS after explicit env substitution.
+Diff check PASS. No full visual/accessibility/Nginx/Studio/real backend regression
+claim. Design section23 prepares pipeline artifact, route matrix and paired
+release/config rollback gates, not executed staging/production work.

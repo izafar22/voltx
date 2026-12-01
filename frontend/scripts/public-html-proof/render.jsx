@@ -6,7 +6,7 @@ import { publicPageMeta } from "../../src/pages/public/metadata";
 export function render(path = "/services") {
   if (!Object.hasOwn(publicPageMeta, path)) throw new Error("Not a public proof route");
   const [title, description] = publicPageMeta[path];
-  return { markup: renderToString(<StaticRouter location={path}><PublicProof queryClient={newProofClient()} /></StaticRouter>),
+  return { markup: renderToString(<PublicProof queryClient={newProofClient()} Router={StaticRouter} location={path} />),
     title: title.startsWith("RushX ") ? title : `${title} | RushX`, description };
 }
 export const paths = Object.keys(publicPageMeta);

@@ -1201,3 +1201,79 @@ then decide broader route rollout. No live configuration or deploy implied.
 React references (general contract; app stays pinned React 18):
 https://react.dev/reference/react-dom/client/createRoot
 https://react.dev/reference/react-dom/client/hydrateRoot
+
+
+## 23. Real route integration and staged activation packet — 2026-12-01
+
+Owner authorised next local route verification and staging preparation.
+Local proof client now mounts real App instead of placeholder routes; SSR reuses
+AppFrame provider/chrome structure and exact public components. AppFrame extraction
+preserves normal App provider order/Toaster and all existing route definitions.
+App supports optional initialTheme for deterministic proof only; index.js still
+uses createRoot. No rollout switch enabled.
+
+### Artifact contract proposed for the real pipeline (not activated)
+
+- Keep all normal hashed JS/CSS/assets plus dedicated generic app-shell.html.
+  Seven public documents must include actual route body and metadata.
+- Generated root hydration marker must exactly identify route; generic shell
+  must have empty root/no marker and contain no public answer snapshot.
+- Add an artifact manifest with exact source SHA, route allowlist, document and
+  asset SHA-256 values, build mode (release versus local-proof) and format version.
+  Production preflight must reject local-proof markers, proof.js, synthetic API
+  fixtures and OS temporary paths. Current proof output is never releasable.
+- CI must validate nonempty/missing documents, one H1/title/canonical, safe paths,
+  scripts/CSS/image existence, anonymous markup and no credentials/customer data.
+  Corrupt/missing/mismatched SHA input must fail packaging, not fall back silently.
+- Existing tests.yml stages frontend/build, and deploy-staging.py validates
+  index/asset manifest before switching. Extend those existing gates, not a second
+  deployment system, after release-renderer design review. Oracle helper/scripts
+  must validate the same release contract before production approval.
+
+### Routing change proposal — not installed
+
+Existing public route regex always chooses generic index.html, so generated
+files alone are insufficient. First capture live staging config and release
+paths; production read-only Nginx snapshot is in section22. Prepared route intent:
+
+| Request | Required target |
+|---|---|
+| / | Generated home document |
+| /services, /about, /how-it-works, /faq, /privacy-policy, /data-deletion | Corresponding generated route document |
+| Public trailing slash | Deliberate canonical redirect, retaining query; test status/Location before selecting301/308 |
+| /login, /app, /app/..., /repairs, /repairs/..., /owner, /admin | Generic app-shell.html; never homepage HTML |
+| /api/... | Existing unchanged backend proxy/auth boundary |
+| /blog, /blog/..., sitemap.xml, llms.txt, Studio paths | Existing backend ownership |
+| Unknown URLs and missing static assets | Preserve verified real404 contract, never a public snapshot |
+
+Prototype server demonstrates exact route/document separation but is not an Nginx
+emulator. Before merge activating rendering, run isolated Nginx configuration/
+precedence tests covering exact/regex/named fallback, slash/case/query/encoded
+paths and assets. Update backend FRONTEND_INDEX_HTML fallback explicitly if needed
+to point at generic shell, without changing unrelated backend revision. No Nginx
+copy/paste into production from this conceptual table.
+
+### Staging activation sequence and rollback
+
+1. Finish release renderer/startup/manifest and isolated serving tests. Current
+   local proof remains outside normal artifact, not staging-ready by itself.
+2. Owner selects merge scope, CI passes exact head; normal staging CD may deploy
+   ordinary CSR changes, but does not activate HTML generation automatically yet.
+3. Obtain explicit approval for staging routing/config changes before changing
+   Nginx/environment. Capture existing frontend/backend/config hashes and backups;
+   verify release candidate assets and generic shell before switch.
+4. Deploy exact tested candidate and staged routing as a coordinated pair; nginx-t
+   before reload. Check raw HTML (JS off), all public metadata and direct/browser
+   hydration, anonymous/login/booking/auth-failure boundaries, themes/mobile,
+   Studio and unknown/API routing. No production data/provider sends.
+5. If a check fails, restore both prior release target and saved Nginx/fallback
+   configuration, test syntax/reload, then verify old pages/app/API/Studio health.
+   Existing symlink-only rollback does not restore Nginx; do not claim otherwise.
+6. Record exact frontend/backend and config/artifact fingerprints in existing
+   validation/tracker. Production remains separately approved with its own paired
+   rollback rehearsal/evidence. No migration, DNS/TLS or paid tool needed.
+
+Local real-route proof passed selected entry boundaries, not complete auth/payment/
+backend behavior. No implementation-ready production artifact or live config is
+claimed. Next engineering scope is release-artifact/startup integration plus
+isolated Nginx tests; then exact staging activation review.

@@ -15,7 +15,7 @@ node frontend/scripts/public-html-proof/verify.cjs
 
 Open http://127.0.0.1:4189/services. Stop server with Ctrl-C.
 Seven existing public routes reuse PublicPage, route metadata, AuthProvider and
-ThemeProvider. No separate public-copy source. Initial HTML is anonymous; client
+ThemeProvider via shared AppFrame. No separate public-copy source. Initial HTML is anonymous; client
 auth resolves only against synthetic GET /api/auth/me on this loopback server:
 
 - Default: 401, signed out.
@@ -23,11 +23,13 @@ auth resolves only against synthetic GET /api/auth/me on this loopback server:
 - /services?proof-user=error: synthetic 503 (available fixture, not a full tested
   auth-failure acceptance claim).
 
-No cookies, production credentials, API forwarding or customer data. Other API/
-private/unknown HTTP routes return404. Client-side booking/account navigation
-lands on an explicit local placeholder, not real protected screens. Public React
-navigation is implemented; Studio/blog/compare and protected route integration
-are deliberately not served by this experiment. Trailing slash/config/real-404
+No cookies, production credentials, API forwarding or customer data. A synthetic empty customer-profile GET supports form entry. Other API requests
+are not forwarded and mutations return405. Known app/private HTTP routes get a
+separate empty app-shell (createRoot); public HTML hydrates the real App route
+tree through shared AppFrame providers. No placeholder protected screens.
+Signed-out booking/login, synthetic customer repair-form entry and session-error
+retry boundary checked without submission. Studio/blog/compare and real backend
+operations are deliberately not served by this experiment. Trailing slash/config/real-404
 integration remains before rollout. Do not treat proof as a booking demo.
 
 No-JavaScript extractability is checked by HTTP/HTML parsing, not a browser's

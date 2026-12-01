@@ -26,7 +26,7 @@ const escape = value => value.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",
   await fs.mkdir(path.join(output, "services"), { recursive: true });
   await compile({...base, target: "node", entry: path.join(__dirname,"render.jsx"),
     output: {path: output, filename: "render.cjs", library: {type:"commonjs2"}} });
-  await compile({...base, target: "web", entry: path.join(__dirname,"client.jsx"),
+  await compile({...base, target: "web", plugins: [new webpack.DefinePlugin({"process.env": JSON.stringify({NODE_ENV:"production"})})], entry: path.join(__dirname,"client.jsx"),
     output: {path: output, filename: "proof.js"} });
   const renderer = require(path.join(output,"render.cjs"));
   const manifest = JSON.parse(await fs.readFile(path.join(frontend,"build/asset-manifest.json"),"utf8"));
@@ -42,5 +42,6 @@ const escape = value => value.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",
     await fs.writeFile(path.join(directory,"index.html"),html);
   }
   await fs.writeFile(path.join(output,"routes.json"),JSON.stringify(renderer.paths));
+  await fs.writeFile(path.join(output,"app-shell.html"),`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RushX</title><link rel="stylesheet" href="${escape(css)}"></head><body><div id="root"></div><script src="/proof.js" defer></script></body></html>`);
   console.log(`Local-only public proof: ${output}`);
 })().catch(error => {console.error(error); process.exitCode=1;});

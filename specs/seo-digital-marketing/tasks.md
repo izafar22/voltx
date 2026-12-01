@@ -527,3 +527,12 @@ transition, theme restoration/toggle, mobile menu/FAQ and direct lifecycle contr
 verified locally; 211 frontend tests/build pass. Optional deterministic theme
 initialisation added, normal startup unchanged. Existing SEO validation records
 remaining protected-route, routing/artifact and deployment gates. No live change.
+
+
+2026-12-01 real-app local integration: shared AppFrame preserves actual providers/
+Toaster; proof client mounts real App. Public hydration, signed-out booking/login,
+client-only shell reload, synthetic customer form entry and503 retry boundary
+verified. 211 frontend tests/normal build and proof HTTP checks pass. Prototype
+compiler env error fixed locally; no secrets inherited. SEO design section23
+contains artifact/routing/coordinated rollback plan. Normal pipeline still CSR;
+no live routing/environment/deploy change. Release activation implementation open.

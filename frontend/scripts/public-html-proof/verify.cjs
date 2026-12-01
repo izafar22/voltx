@@ -13,7 +13,16 @@ const {JSDOM} = require("jsdom");
   assert.ok(document.querySelector('meta[name="description"]').content.includes("Inspection"));
   assert.ok(document.querySelector('a[href="/repairs/new"]'));
   for (const id of ["pcb","ac","dc","power"]) assert.ok(document.getElementById(id));
-  for (const path of ["/app/profile","/repairs/new","/admin","/unknown"]) assert.equal((await fetch(origin+path)).status,404);
+  for (const path of ["/app/profile","/repairs/new","/admin","/login"]) {
+    const app = await fetch(origin+path);
+    assert.equal(app.status,200);
+    const doc = new JSDOM(await app.text()).window.document;
+    assert.equal(doc.getElementById("root").innerHTML, "");
+    assert.equal(doc.getElementById("root").hasAttribute("data-public-proof"), false);
+    assert.equal(doc.querySelector("h1"), null);
+  }
+  assert.equal((await fetch(origin+"/unknown")).status,404);
+  assert.equal((await fetch(origin+"/api/repairs",{method:"POST"})).status,405);
   for (const el of document.querySelectorAll('script[src],link[rel="stylesheet"]')) {
     assert.equal((await fetch(origin+(el.getAttribute("src")||el.getAttribute("href")))).status,200);
   }
@@ -30,5 +39,5 @@ const {JSDOM} = require("jsdom");
     assert.equal(doc.querySelector('[aria-labelledby="coverage-heading"]').hasAttribute('data-nosnippet'),false);
     assert.ok(!doc.body.textContent.includes("synthetic-proof"));
   }
-  console.log("PASS full public HTML/shell and raw services HTML, metadata, city/section content, link destinations, asset availability and private/unknown route isolation");
+  console.log("PASS full public HTML/shell and raw services HTML, metadata, city/section content, link destinations, asset availability and public/app-shell separation, unknown-route and mutation isolation");
 })().catch(error=>{console.error(error);process.exitCode=1;});
