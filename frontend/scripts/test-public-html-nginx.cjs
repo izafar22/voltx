@@ -9,14 +9,14 @@ const listen=server=>new Promise(resolve=>server.listen(0,'127.0.0.1',()=>resolv
   const root=fs.readFileSync(path.join(os.tmpdir(),'rushx-public-html-candidate-path'),'utf8');validate(root);
   const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'rushx-nginx-check-'));
   let child;
-  const upstream=http.createServer((req,res)=>{res.writeHead(req.url.startsWith('/missing')?404:200,{'Content-Type':'text/plain'});res.end('UPSTREAM '+req.url);});
+  const upstream=http.createServer((req,res)=>{res.writeHead(/^\/(api\/|blog(?:[/?]|$)|sitemap\.xml(?:[?]|$)|llms\.txt(?:[?]|$)|studio-page(?:[?]|$))/.test(req.url)?200:404,{'Content-Type':'text/plain'});res.end('UPSTREAM '+req.url);});
   try {
     const backend=await listen(upstream),probe=net.createServer(),port=await listen(probe);
     await new Promise(resolve=>probe.close(resolve));
     const quote=s=>'"'+s.replace(/\\/g,'\\\\').replace(/"/g,'\\"')+'"';
     const locations=routes.map(route=>`location = ${route} { try_files /${routeFile(route)} =404; }`);
     for(const route of routes.filter(r=>r!=='/')) locations.push(`location = ${route}/ { return 308 ${route}$is_args$args; }`);
-    const config=`pid ${quote(path.join(tmp,'nginx.pid'))};\nerror_log stderr;\nevents {}\nhttp { access_log off; server { listen 127.0.0.1:${port}; root ${quote(root)};\n${locations.join('\n')}\nlocation ~ ^/(login|app|repairs|owner|admin)(/|$) { try_files /app-shell.html =404; }\nlocation /api/ { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /blog { proxy_pass http://127.0.0.1:${backend}; }\nlocation /blog/ { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /sitemap.xml { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /llms.txt { proxy_pass http://127.0.0.1:${backend}; }\nlocation /static/ { try_files $uri =404; }\nlocation /assets/ { try_files $uri =404; }\nlocation / { try_files $uri @studio; }\nlocation @studio { proxy_pass http://127.0.0.1:${backend}; }\n} }`;
+    const config=`pid ${quote(path.join(tmp,'nginx.pid'))};\nerror_log stderr;\nevents {}\nhttp { access_log off; server { listen 127.0.0.1:${port}; root ${quote(root)}; merge_slashes off;\nif ($request_uri ~ "^/[^?]*%") { return 400; }\nlocation = /docs { return 404; }\nlocation = /redoc { return 404; }\nlocation = /openapi.json { return 404; }\n${locations.join('\n')}\nlocation ~ ^/(login|app|repairs|owner|admin)(/|$) { try_files /app-shell.html =404; }\nlocation /api/ { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /blog { proxy_pass http://127.0.0.1:${backend}; }\nlocation /blog/ { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /sitemap.xml { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /llms.txt { proxy_pass http://127.0.0.1:${backend}; }\nlocation /static/ { try_files $uri =404; }\nlocation /assets/ { try_files $uri =404; }\nlocation / { try_files $uri @studio; }\nlocation @studio { proxy_pass http://127.0.0.1:${backend}; }\n} }`;
     const file=path.join(tmp,'nginx.conf');fs.writeFileSync(file,config);
     const nginx=process.env.NGINX_BIN||'nginx';
     execFileSync(nginx,['-t','-p',tmp+'/','-c',file],{stdio:'inherit'});
@@ -27,7 +27,9 @@ const listen=server=>new Promise(resolve=>server.listen(0,'127.0.0.1',()=>resolv
     for(const route of routes.filter(r=>r!=='/')){const res=await fetch(origin+route+'/?check=1',{redirect:'manual'});assert.equal(res.status,308);assert.ok(res.headers.get('location').endsWith(route+'?check=1'));}
     for(const route of ['/login','/app/profile','/repairs/new','/owner','/admin/users']) assert.equal(await (await fetch(origin+route)).text(),fs.readFileSync(path.join(root,'app-shell.html'),'utf8'));
     for(const route of ['/api/auth/me?probe=1','/blog','/blog/example','/sitemap.xml','/llms.txt','/studio-page']) assert.equal(await (await fetch(origin+route)).text(),'UPSTREAM '+route);
-    for(const route of ['/missing-page','/static/missing.js','/assets/missing.webp']) assert.equal((await fetch(origin+route)).status,404);
+    for(const route of ['/missing-page','/static/missing.js','/assets/missing.webp','/Services','//services','/docs','/redoc','/openapi.json']) assert.equal((await fetch(origin+route)).status,404);
+    assert.equal((await fetch(origin+'/%73ervices')).status,400);
+    assert.equal((await fetch(origin+'/services?query=%20')).status,200);
     const assets=JSON.parse(fs.readFileSync(path.join(root,'asset-manifest.json')));
     for(const asset of assets.entrypoints) assert.equal((await fetch(origin+'/'+asset)).status,200);
     console.log('PASS isolated Nginx public/query/slash, private shell, assets, upstream URI and 404 routing');
