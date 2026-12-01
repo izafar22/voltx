@@ -562,3 +562,22 @@ tests pass; syntax/diff checks pass. Mac has no Nginx and Docker daemon is unava
 so actual Nginx execution is delegated to disposable CI and remains pending.
 Next: inspect exact-head CI, reconcile proposed route fixture with current staging
 configuration, prepare paired config/artifact rollback and obtain activation review.
+
+
+2026-12-01 CI evidence: run46633147151 passed for implementation head
+93faff3b93b638f61fbae8d018d80459e4dafac7. Frontend21 suites/225 tests,
+8 artifact regressions, normal build, isolated Nginx routing and existing backend,
+public browser and Storybook gates passed. Review archive uploaded separately;
+deploy-staging skipped. No live activation. This evidence identifies the tested
+implementation SHA; later documentation-only commits have their own CI status.
+https://github.com/izafar22/voltx/actions/runs/46633147151
+
+Read-only current staging site inspection confirms root
+/var/www/rushx-staging/staging, public regex fallback to index.html, API prefix
+proxy preserved, blog/sitemap/llms backend ownership and generic named backend
+fallback. Preserve existing global X-Robots-Tag noindex/nofollow/noarchive, isolated
+payment asset alias, blocked docs prefix and proxy snippets during any activation.
+The isolated routing fixture is a proposed subset, not a drop-in live configuration
+or proof of actual FastAPI/Studio/auth behavior. No system configuration changed.
+Next: prepare paired artifact/config activation and rollback against this snapshot;
+review/explicit staging configuration approval still required before live switch.

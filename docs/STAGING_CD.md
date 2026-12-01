@@ -51,3 +51,7 @@ live Nginx configuration is changed. Candidate serving requires a separately
 reviewed artifact/configuration activation and coordinated rollback; see SEO design
 section23 and frontend/scripts/public-html-proof/README.md. Exact-head CI evidence
 must be checked before treating the new gate as verified.
+
+Candidate gate verified in run46633147151 at93faff3: exact-source generation,
+8 artifact tests and isolated Nginx checks passed; separate review archive uploaded.
+Staging deployment skipped. No live configuration or candidate activation occurred.
