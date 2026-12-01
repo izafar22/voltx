@@ -882,3 +882,37 @@ read-only; configuration/rollback dependency explicitly included. No renderer,
 startup, application, server configuration or release change implemented. T011
 design prepared; T017 local proof awaits exact scope acceptance. Documentation
 diff check passed; unchanged application tests not rerun for this design.
+
+
+## Local /services rendering proof — 2026-12-01
+
+Owner authorised local prototype after design section 22. Added isolated build/
+render/client/serve/verify scripts under frontend/scripts/public-html-proof;
+normal build/start/CI/deployment does not invoke them. Uses existing webpack/Babel/
+React packages, no dependency install. ServicesStory supplies shared content;
+public route metadata extracted unchanged to metadata.js and reused by PublicPage
+and proof. No normal application startup/hydration change or backend/hosting edit.
+
+Executed proof compile: node frontend/scripts/public-html-proof/build.cjs, PASS.
+Output in OS temporary directory, not frontend/build. Loopback server binds
+127.0.0.1:4189. verify.cjs PASS: HTTP body parsed without JS execution includes
+one H1, existing city/service answers, correct canonical/description/section IDs
+and enquiry hrefs; scripts/styles200; private/API/unknown routes404. This is raw
+HTML evidence, not a JS-disabled browser visual test.
+
+CUA live local browser confirms one H1, production /services canonical and visible
+shared copy; native AC category link navigates #ac. Final hydration effect marker
+true, no recoverable hydration marker, no captured error/warn logs. No booking or
+external send. Temporary browser tabs closed. Local server stopped after checks.
+
+CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites/210 tests
+PASS after metadata extraction. CI=true yarn --cwd frontend build: PASS.
+git diff --check PASS. No new runtime browser smoke on full normal app; existing
+unit regressions pass. Exact pushed-head CI remains pending.
+
+Proof limitation: services body only, not shared header/footer/theme/auth/FAQ/
+lifecycle/full-app route parity. Outgoing link hrefs verified, client cross-page
+navigation not implemented/tested in isolated proof. No mobile/theme rendering
+claim. No production/AI ingestion/ranking impact claim. Next extend controlled
+proof to full public shell and auth/theme parity, then routing/artifact design
+gates before considering live rollout. Do not package proof output for release.

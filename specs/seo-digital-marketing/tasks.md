@@ -510,3 +510,12 @@ read-only; configuration/rollback dependency explicitly included. No renderer,
 startup, application, server configuration or release change implemented. T011
 design prepared; T017 local proof awaits exact scope acceptance. Documentation
 diff check passed; unchanged application tests not rerun for this design.
+
+
+2026-12-01 owner-authorised local rendering proof: /services body generates
+readable HTML from ServicesStory and shared metadata; HTTP checks and local
+browser hydration complete without captured errors. Existing 210 frontend tests
+and normal build pass. Prototype isolated outside deployment pipeline; full public
+shell/theme/auth and cross-page parity remain open (not deployment-ready).
+See existing SEO validation and frontend/scripts/public-html-proof/README.md.
+No hosting/backend/startup change or production deployment.
