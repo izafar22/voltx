@@ -1,6 +1,12 @@
 // Loopback-only; exact services proof plus existing compiled static assets.
 const http = require("node:http"), fs = require("node:fs"), path = require("node:path"), os = require("node:os");
-const build = path.resolve(__dirname,"../../build"), proof = path.join(os.tmpdir(),"rushx-public-html-proof");
+const candidate = process.argv[2];
+if (candidate) {
+  if (!path.resolve(candidate).startsWith(path.resolve(os.tmpdir())+path.sep)) throw new Error("Candidate must be a local temporary directory");
+  require("../public-html-artifact.cjs").validate(candidate);
+}
+const build = candidate || path.resolve(__dirname,"../../build"), proof = candidate || path.join(os.tmpdir(),"rushx-public-html-proof");
+const port = candidate ? 4190 : 4189;
 http.createServer((req,res) => {
   const url = new URL(req.url,"http://127.0.0.1");
   if (!["GET","HEAD"].includes(req.method)) {res.writeHead(405);res.end("Local proof: mutations disabled");return;}
@@ -18,15 +24,15 @@ http.createServer((req,res) => {
     return;
   }
   let file;
-  const routes = JSON.parse(fs.readFileSync(path.join(proof,"routes.json"),"utf8"));
-  if (routes.includes(url.pathname)) file = path.join(proof,url.pathname === "/" ? "home" : url.pathname.slice(1),"index.html");
+  const routes = candidate ? JSON.parse(fs.readFileSync(path.join(proof,"public-html-manifest.json"),"utf8")).routes : JSON.parse(fs.readFileSync(path.join(proof,"routes.json"),"utf8"));
+  if (routes.includes(url.pathname)) file = path.join(proof,url.pathname === "/" ? (candidate ? "" : "home") : url.pathname.slice(1),"index.html");
   else if (/^\/(login|app|repairs|owner|admin)(\/|$)/.test(url.pathname)) file = path.join(proof,"app-shell.html");
   else if (url.pathname === "/proof.js") file = path.join(proof,"proof.js");
-  else if (url.pathname.startsWith("/static/") || url.pathname.startsWith("/assets/")) {
+  else if (["/theme-init.js","/favicon.png","/asset-manifest.json"].includes(url.pathname) || url.pathname.startsWith("/static/") || url.pathname.startsWith("/assets/")) {
     file = path.resolve(build,"." + url.pathname);
     if (!file.startsWith(build+path.sep)) file = null;
   }
   if (!file || !fs.existsSync(file) || !fs.statSync(file).isFile()) {res.writeHead(404);res.end("Local proof: route not served");return;}
   const ext=path.extname(file); const type={".html":"text/html",".js":"text/javascript",".css":"text/css",".svg":"image/svg+xml",".webp":"image/webp"}[ext]||"application/octet-stream";
   res.writeHead(200,{"Content-Type":type,"Cache-Control":"no-store"}); fs.createReadStream(file).pipe(res);
-}).listen(4189,"127.0.0.1",()=>console.log("Local proof http://127.0.0.1:4189/services"));
+}).listen(port,"127.0.0.1",()=>console.log(`Local proof http://127.0.0.1:${port}/services`));

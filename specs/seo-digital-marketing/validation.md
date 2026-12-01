@@ -992,3 +992,28 @@ normal production build PASS. Proof compile PASS after explicit env substitution
 Diff check PASS. No full visual/accessibility/Nginx/Studio/real backend regression
 claim. Design section23 prepares pipeline artifact, route matrix and paired
 release/config rollback gates, not executed staging/production work.
+
+
+2026-12-01 local normal-bundle artifact candidate: seven public HTML documents and
+separate empty app shell generated outside frontend/build. Normal startup now
+validates explicit public route markers before hydration; unmarked builds retain
+createRoot. Manifest inventory/checksums, metadata/reference checks and negative
+tests implemented. SVG manifest loader fixes invalid logo URL caught by validator.
+21 frontend suites/225 tests, normal build and8 artifact tests pass. Normal hashed
+bundle browser check passed synthetic account resolution, logo load, theme toggle
+and public navigation without captured errors/warnings. Local candidate records
+dirty source state; release mode rejects it. CI/CD/Nginx activation and coordinated
+rollback remain open. No live change or merge. See SEO validation and proof README.
+
+Candidate validation evidence: the first generation failed on an SVG import that
+rendered raw markup as an image URL. Resolving the SVG via the normal build asset
+manifest corrected it; regenerated candidate passed validation. Negative tests
+reject changed bundle bytes, missing shell, mismatched source SHA, incorrect public
+route marker, public content in app shell and symlinks. --release always rejects
+local candidate approval. Browser loaded /services?proof-user=customer using the
+normal hashed main bundle, observed My account, loaded RushX logo, switched theme,
+and navigated to /how-it-works with updated title/content. No error/warning logs
+captured. Synthetic fixtures only, no mutation or API forwarding. Temporary tab
+closed and loopback server stopped. No new real-auth, full visual, Nginx, Studio,
+CI artifact or deployed-runtime claim. Standard frontend/build remains unmarked
+CSR; candidate generation is opt-in and not part of existing CI/CD.

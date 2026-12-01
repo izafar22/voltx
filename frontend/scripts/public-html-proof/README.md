@@ -39,5 +39,32 @@ lifecycle controls; see canonical SEO validation for exact executed scope.
 
 ThemeProvider's optional initialTheme ensures deterministic markup, then restores
 real browser preference before persisting it. Normal application callers omit
-this option; normal index.js still uses createRoot. No production hydration or
+this option. Normal index.js uses createRoot for unmarked documents and validates
+the route before hydrating explicitly marked candidate documents. No production hydration or
 routing rollout performed. Generated output must never be copied to production.
+
+
+## Normal-bundle local artifact candidate
+
+```sh
+CI=true yarn --cwd frontend build
+node frontend/scripts/build-public-html-candidate.cjs
+node --test frontend/scripts/public-html-artifact.test.cjs
+# Pass the temporary candidate path printed by the generator:
+node frontend/scripts/public-html-proof/serve.cjs /absolute/temp/candidate/path
+```
+
+Candidate server uses port4190. Generation copies the normal build into a unique
+OS temporary directory, generates seven public documents plus a separate empty
+app-shell.html, and reuses normal hashed bundles/assets. It never modifies the
+normal build directory. The SVG loader resolves URLs through asset-manifest.json.
+The file inventory/checksums, route markers, metadata presence, local references
+and empty generic shell are validated. A manifest records source SHA and dirty
+status; a dirty local artifact is not exact-commit CI evidence. Tests require a
+fresh generated candidate (the generator writes an OS-temporary pointer).
+
+The validator's --release mode deliberately rejects local candidates. CI packaging,
+CD validation and Nginx activation remain unimplemented. Do not deploy this output.
+2026-12-01 normal-bundle browser check: synthetic account resolution, loaded logo,
+theme toggle and Services-to-How-it-works navigation passed with no captured error/
+warning logs. Below-fold lazy images were not all loaded in this check.

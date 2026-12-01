@@ -88,3 +88,15 @@ button payload below Meta's 128-character limit and rejects alternate textual en
 `whatsapp_service.py` adds default-off actionable estimate templates, compact HMAC-bound quick-reply payloads, a signed-webhook `whatsapp_action_inbox`, and worker-side revision-fenced approval/decline transitions. The worker revalidates the originating outbound message, current consent/phone, estimate fingerprint, expiry and repair state before changing the repair. Web and WhatsApp decisions share an audit shape. A separate default-off gate selects a reviewed HTTPS merchant-QR image-header template only for a verified positive balance; the existing text template remains the fallback. New indexes are declared in the read-only lifecycle readiness plan. This branch does not submit Meta templates, change runtime configuration, send messages or deploy.
 
 Phone replacement and WhatsApp decision commit share a short user-document identity lease. The worker acquires and refreshes the lease only for the current phone generation before the repair CAS; phone-link completion requires that no live decision lease exists. This storage fence prevents an old-phone action from committing across a concurrent phone replacement without requiring a cross-document transaction. An expired lease is recoverable after a worker interruption.
+
+
+2026-12-01 local normal-bundle artifact candidate: seven public HTML documents and
+separate empty app shell generated outside frontend/build. Normal startup now
+validates explicit public route markers before hydration; unmarked builds retain
+createRoot. Manifest inventory/checksums, metadata/reference checks and negative
+tests implemented. SVG manifest loader fixes invalid logo URL caught by validator.
+21 frontend suites/225 tests, normal build and8 artifact tests pass. Normal hashed
+bundle browser check passed synthetic account resolution, logo load, theme toggle
+and public navigation without captured errors/warnings. Local candidate records
+dirty source state; release mode rejects it. CI/CD/Nginx activation and coordinated
+rollback remain open. No live change or merge. See SEO validation and proof README.

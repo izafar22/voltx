@@ -536,3 +536,15 @@ verified. 211 frontend tests/normal build and proof HTTP checks pass. Prototype
 compiler env error fixed locally; no secrets inherited. SEO design section23
 contains artifact/routing/coordinated rollback plan. Normal pipeline still CSR;
 no live routing/environment/deploy change. Release activation implementation open.
+
+
+2026-12-01 local normal-bundle artifact candidate: seven public HTML documents and
+separate empty app shell generated outside frontend/build. Normal startup now
+validates explicit public route markers before hydration; unmarked builds retain
+createRoot. Manifest inventory/checksums, metadata/reference checks and negative
+tests implemented. SVG manifest loader fixes invalid logo URL caught by validator.
+21 frontend suites/225 tests, normal build and8 artifact tests pass. Normal hashed
+bundle browser check passed synthetic account resolution, logo load, theme toggle
+and public navigation without captured errors/warnings. Local candidate records
+dirty source state; release mode rejects it. CI/CD/Nginx activation and coordinated
+rollback remain open. No live change or merge. See SEO validation and proof README.

@@ -21,12 +21,12 @@ const escape = value => value.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",
         babelrc: false, configFile: false, presets: [[require.resolve("@babel/preset-env"), {targets: {node: "current"}}],
           [require.resolve("@babel/preset-react"), {runtime: "automatic"}]] } } },
       { test: /\.css$/, type: "asset/source" },
-      { test: /\.svg$/, type: "asset/source" }
+      { test: /\.svg$/, use: path.join(__dirname,"asset-url-loader.cjs") }
     ] }, performance: { hints: false } };
   await fs.mkdir(path.join(output, "services"), { recursive: true });
   await compile({...base, target: "node", entry: path.join(__dirname,"render.jsx"),
     output: {path: output, filename: "render.cjs", library: {type:"commonjs2"}} });
-  await compile({...base, target: "web", plugins: [new webpack.DefinePlugin({"process.env": JSON.stringify({NODE_ENV:"production"})})], entry: path.join(__dirname,"client.jsx"),
+  if (!process.argv.includes("--render-only")) await compile({...base, target: "web", plugins: [new webpack.DefinePlugin({"process.env": JSON.stringify({NODE_ENV:"production"})})], entry: path.join(__dirname,"client.jsx"),
     output: {path: output, filename: "proof.js"} });
   const renderer = require(path.join(output,"render.cjs"));
   const manifest = JSON.parse(await fs.readFile(path.join(frontend,"build/asset-manifest.json"),"utf8"));
