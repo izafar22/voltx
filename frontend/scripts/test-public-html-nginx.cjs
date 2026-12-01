@@ -4,6 +4,7 @@ const http=require('node:http'),net=require('node:net');
 const {spawn,execFileSync}=require('node:child_process');
 const assert=require('node:assert/strict');
 const {routes,routeFile,validate}=require('./public-html-artifact.cjs');
+const {publicLocations}=require('./prepare-public-html-staging.cjs');
 const listen=server=>new Promise(resolve=>server.listen(0,'127.0.0.1',()=>resolve(server.address().port)));
 (async()=>{
   const root=fs.readFileSync(path.join(os.tmpdir(),'rushx-public-html-candidate-path'),'utf8');validate(root);
@@ -14,9 +15,7 @@ const listen=server=>new Promise(resolve=>server.listen(0,'127.0.0.1',()=>resolv
     const backend=await listen(upstream),probe=net.createServer(),port=await listen(probe);
     await new Promise(resolve=>probe.close(resolve));
     const quote=s=>'"'+s.replace(/\\/g,'\\\\').replace(/"/g,'\\"')+'"';
-    const locations=routes.map(route=>`location = ${route} { try_files /${routeFile(route)} =404; }`);
-    for(const route of routes.filter(r=>r!=='/')) locations.push(`location = ${route}/ { return 308 ${route}$is_args$args; }`);
-    const config=`pid ${quote(path.join(tmp,'nginx.pid'))};\nerror_log stderr;\nevents {}\nhttp { access_log off; server { listen 127.0.0.1:${port}; root ${quote(root)}; merge_slashes off;\nif ($request_uri ~ "^/[^?]*%") { return 400; }\nlocation = /docs { return 404; }\nlocation = /redoc { return 404; }\nlocation = /openapi.json { return 404; }\n${locations.join('\n')}\nlocation ~ ^/(login|app|repairs|owner|admin)(/|$) { try_files /app-shell.html =404; }\nlocation /api/ { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /blog { proxy_pass http://127.0.0.1:${backend}; }\nlocation /blog/ { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /sitemap.xml { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /llms.txt { proxy_pass http://127.0.0.1:${backend}; }\nlocation /static/ { try_files $uri =404; }\nlocation /assets/ { try_files $uri =404; }\nlocation / { try_files $uri @studio; }\nlocation @studio { proxy_pass http://127.0.0.1:${backend}; }\n} }`;
+    const config=`pid ${quote(path.join(tmp,'nginx.pid'))};\nerror_log stderr;\nevents {}\nhttp { access_log off; server { listen 127.0.0.1:${port}; root ${quote(root)}; merge_slashes off;\nlocation = /docs { return 404; }\nlocation = /redoc { return 404; }\nlocation = /openapi.json { return 404; }\n${publicLocations()}\nlocation ~ ^/(login|app|repairs|owner|admin)(/|$) { try_files /app-shell.html =404; }\nlocation /api/ { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /blog { proxy_pass http://127.0.0.1:${backend}; }\nlocation /blog/ { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /sitemap.xml { proxy_pass http://127.0.0.1:${backend}; }\nlocation = /llms.txt { proxy_pass http://127.0.0.1:${backend}; }\nlocation /static/ { try_files $uri =404; }\nlocation /assets/ { try_files $uri =404; }\nlocation / { try_files $uri @studio; }\nlocation @studio { proxy_pass http://127.0.0.1:${backend}; }\n} }`;
     const file=path.join(tmp,'nginx.conf');fs.writeFileSync(file,config);
     const nginx=process.env.NGINX_BIN||'nginx';
     execFileSync(nginx,['-t','-p',tmp+'/','-c',file],{stdio:'inherit'});
@@ -28,7 +27,9 @@ const listen=server=>new Promise(resolve=>server.listen(0,'127.0.0.1',()=>resolv
     for(const route of ['/login','/app/profile','/repairs/new','/owner','/admin/users']) assert.equal(await (await fetch(origin+route)).text(),fs.readFileSync(path.join(root,'app-shell.html'),'utf8'));
     for(const route of ['/api/auth/me?probe=1','/blog','/blog/example','/sitemap.xml','/llms.txt','/studio-page']) assert.equal(await (await fetch(origin+route)).text(),'UPSTREAM '+route);
     for(const route of ['/missing-page','/static/missing.js','/assets/missing.webp','/Services','//services','/docs','/redoc','/openapi.json']) assert.equal((await fetch(origin+route)).status,404);
-    assert.equal((await fetch(origin+'/%73ervices')).status,400);
+    const encoded=await fetch(origin+'/%73ervices?query=1',{redirect:'manual'});
+    assert.equal(encoded.status,308);assert.ok(encoded.headers.get('location').endsWith('/services?query=1'));
+    assert.equal((await fetch(origin+'/blog/encoded%20slug')).status,200);
     assert.equal((await fetch(origin+'/services?query=%20')).status,200);
     const assets=JSON.parse(fs.readFileSync(path.join(root,'asset-manifest.json')));
     for(const asset of assets.entrypoints) assert.equal((await fetch(origin+'/'+asset)).status,200);

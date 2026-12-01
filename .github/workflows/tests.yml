@@ -55,7 +55,7 @@ jobs:
       - name: Validate isolated public HTML candidate
         run: |
           node frontend/scripts/build-public-html-candidate.cjs --ci-check
-          node --test frontend/scripts/public-html-artifact.test.cjs
+          node --test frontend/scripts/public-html-artifact.test.cjs frontend/scripts/prepare-public-html-staging.test.cjs
           sudo apt-get update -qq
           sudo apt-get install -y nginx-core
           node frontend/scripts/test-public-html-nginx.cjs

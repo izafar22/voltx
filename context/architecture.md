@@ -114,3 +114,21 @@ tests pass; syntax/diff checks pass. Mac has no Nginx and Docker daemon is unava
 so actual Nginx execution is delegated to disposable CI and remains pending.
 Next: inspect exact-head CI, reconcile proposed route fixture with current staging
 configuration, prepare paired config/artifact rollback and obtain activation review.
+
+
+2026-12-01 staging activation packet preparation: previous PR head4bf0a9c passed
+push CI46681350896 and PR CI46681372662 (PR archive uses synthetic merge SHA).
+Fresh read-only staging check finds frontend/backend8646215, backend active PID166406;
+no release/config change. Offline preparer validates clean CI artifact/source,
+patches only known public/app routing and writes fingerprinted before/proposed
+configs to OS temporary storage. Actual4bf0a9c push artifact and fresh snapshot
+rehearsal passed; seven configuration regressions pass. Shared public-location
+builder now canonicalises encoded public URLs without rejecting encoded Studio
+paths globally. Updated isolated Nginx tests await new exact-head CI.
+
+Existing STAGING_CD runbook now specifies paired release/config/fallback rollback,
+existing deployment lock, drift checks and failure acceptance. Critical activation
+prerequisite: existing CD packaging/helper must enforce the compatible public HTML
+contract for future deployments, and FastAPI FRONTEND_INDEX_HTML must select the
+generic shell. Review archives are not deployment releases. Full Nginx include/
+backend/live rollback rehearsal and owner configuration approval remain required.

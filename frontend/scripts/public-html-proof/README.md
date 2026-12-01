@@ -76,3 +76,18 @@ continues to use frontend/build. test-public-html-nginx.cjs requires Nginx (or
 NGINX_BIN), starts its own loopback-only process with a temporary full configuration
 and synthetic upstream, checks routing, and cleans up. No system config/reload used.
 This fixture does not prove current staging/production configuration compatibility.
+
+
+Offline staging review preparation (no live operations):
+
+```sh
+node frontend/scripts/prepare-public-html-staging.cjs /extracted/clean/ci/candidate /local/fresh/staging.conf EXPECTED_40_CHARACTER_SOURCE_SHA
+node --test frontend/scripts/prepare-public-html-staging.test.cjs
+```
+
+Output is a unique temporary directory containing before/proposed Nginx config
+and review.json with source/config/artifact fingerprints and unresolved gates.
+Requires a clean-source candidate and the recognised staging layout. See the
+paired activation/rollback section in docs/STAGING_CD.md. Normal CD packaging and
+installed helper compatibility must be implemented before activation; this tool
+never installs configs or deploys its review candidate.
