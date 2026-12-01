@@ -1069,3 +1069,34 @@ section, making its content eligible for Google snippets again. Corrected full
 address: C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025.
 This supersedes earlier exclusion acceptance for this section; process-led
 metadata remains. Google selects final wording. No Business Profile edit.
+
+
+## 21. AEO/GEO extension within existing SEO workflow — 2026-12-01
+
+Owner requested discoverability through AI-powered AEO/GEO/SEO and authorised
+next audit steps. Reuse T003/T005/T011/T014/T016/T017/T023 and this spec; do not
+create a parallel framework or guarantee citations/recommendations. Public access
+and identity findings recorded in technical-findings.md.
+
+Execution order:
+1. T011: design a minimal readable-first rendering option for existing public
+   answers, with React/Studio/backend routing parity and current production backend
+   boundary assessed. No implementation or backend release selected in this audit.
+2. T014: owner technical review EB01 already prepared; select final copy/page role
+   before publication. Keep clear answers on assessment, approval, coverage and
+   communications; no invented cases, certifications or service claims.
+3. T015/T020: clarify real-world RushX/Care Services branding and pending phone
+   support process; schema must reflect verified facts, not conceal mismatch.
+4. T016: verify directory identity and genuine editorial/referral opportunities;
+   outreach/placements remain separately authorised.
+5. T023: manual, separate AI observation pilot using exact fixed prompts, engine/
+   mode/date, source citations, stated location and observed outcome. Suggested
+   prompts: “Where can I get an EV charger assessed for repair in Noida?”, same
+   for Faridabad/Gurugram, and “How does RushX handle charger repair approval?”.
+   No prompts executed or AI baseline collected yet. Do not use this assistant's
+   project-informed answer as independent discovery evidence. Mentions, citations,
+   referral visits and qualified enquiries are different outcomes; record UNKNOWN
+   where source/privacy/attribution is unavailable. No recurring job activated.
+
+No rewrite of approved requirements, new metrics denominator or unapproved
+tracking script. Google selection and actual AI retrieval remain unverified.

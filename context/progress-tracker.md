@@ -189,3 +189,11 @@ Rejected while manager still shows Pending. India phone appeal prepared, not
 submitted; prior-review history required and profile compliance not certified
 because Care Services signage remains. Exact continuation in SEO local-seo and
 validation. No contact approval or support-case creation claimed.
+
+
+2026-12-01 AEO/GEO audit: existing public crawler endpoints reachable; wildcard
+robots policy allows public content. Main SPA initial HTML lacks service answers,
+while blog is server-rendered. Potential non-JS retrieval limitation, not proof
+of Google rendering failure. Existing SEO technical-findings/design section 21
+records audit and ordered rendering/content/identity/reference/measurement work.
+No code, crawler policy, live account, new metric automation or deployment change.

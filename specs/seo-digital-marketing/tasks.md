@@ -493,3 +493,11 @@ observer/provider not validated. T016 official publication candidates/unsent
 pitch added; directory identity unresolved. T014 EB01 technical approval next;
 T019 publication not activated. Evidence in local-seo, rank protocol, backlink
 strategy, content briefs and validation; no parallel tracker.
+
+
+2026-12-01 AEO/GEO audit: existing public crawler endpoints reachable; wildcard
+robots policy allows public content. Main SPA initial HTML lacks service answers,
+while blog is server-rendered. Potential non-JS retrieval limitation, not proof
+of Google rendering failure. Existing SEO technical-findings/design section 21
+records audit and ordered rendering/content/identity/reference/measurement work.
+No code, crawler policy, live account, new metric automation or deployment change.

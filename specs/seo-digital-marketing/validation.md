@@ -861,3 +861,15 @@ private session URLs or evidence files committed. Form preserved for continuatio
 No profile edit, appeal submission, attachment upload or WhatsApp support request
 completed. Next: owner confirms prior appeal history; proceed truthfully if form
 allows, otherwise seek support route that accepts explanatory context.
+
+
+## AEO/GEO public audit — 2026-12-01
+
+Executed read-only HTTPS sampling of robots, llms, sitemap, home, services, how it
+works, FAQ, about and blog. All 200; parsed sitemap contains 16 locations. Main
+SPA initial HTML title/WebSite schema and absent H1/body compared to readable blog
+HTML; actual observations/limits in technical-findings.md. Source inspected
+frontend robots/index and Studio CMS render/llms routes. No crawler impersonation,
+network/security change or authenticated data collected. Official Google/OpenAI
+crawler guidance read. No AI citation/rank outcome measured; no content published.
+Documentation diff check passed; unchanged app test/build not rerun for audit.
