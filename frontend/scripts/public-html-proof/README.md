@@ -63,16 +63,16 @@ and empty generic shell are validated. A manifest records source SHA and dirty
 status; a dirty local artifact is not exact-commit CI evidence. Tests require a
 fresh generated candidate (the generator writes an OS-temporary pointer).
 
-The validator's --release mode deliberately rejects local candidates. Deployment packaging,
-CD validation and live Nginx activation remain unimplemented. Do not deploy this output.
+The validator's --release mode deliberately rejects local candidates. Deployment component packaging and helper validation are implemented in source;
+helper installation and live Nginx activation remain pending. Do not deploy this output.
 2026-12-01 normal-bundle browser check: synthetic account resolution, loaded logo,
 theme toggle and Services-to-How-it-works navigation passed with no captured error/
 warning logs. Below-fold lazy images were not all loaded in this check.
 
 
 CI uses --ci-check to require a clean checkout matching GITHUB_SHA and packages
-only a separate review archive under RUNNER_TEMP. Existing staging-release packaging
-continues to use frontend/build. test-public-html-nginx.cjs requires Nginx (or
+only a separate review archive under RUNNER_TEMP. Existing staging-release packaging retains frontend/build at the root and now
+adds a validated public-html component through the existing package path. test-public-html-nginx.cjs requires Nginx (or
 NGINX_BIN), starts its own loopback-only process with a temporary full configuration
 and synthetic upstream, checks routing, and cleans up. No system config/reload used.
 This fixture does not prove current staging/production configuration compatibility.
@@ -88,6 +88,6 @@ node --test frontend/scripts/prepare-public-html-staging.test.cjs
 Output is a unique temporary directory containing before/proposed Nginx config
 and review.json with source/config/artifact fingerprints and unresolved gates.
 Requires a clean-source candidate and the recognised staging layout. See the
-paired activation/rollback section in docs/STAGING_CD.md. Normal CD packaging and
-installed helper compatibility must be implemented before activation; this tool
+paired activation/rollback section in docs/STAGING_CD.md. Normal CD packaging/helper compatibility is now implemented in source;
+the updated helper must be installed and verified before activation; this tool
 never installs configs or deploys its review candidate.

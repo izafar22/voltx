@@ -13,8 +13,9 @@ ssl_certificate /unchanged/certificate;
 const original=preserved+oldExact+'\n'+oldPrefix;
 test('changes only known app fallbacks and inserts shared public locations',()=>{
  const result=patchConfig(original);
- assert.equal(result.replace(publicLocations()+'\n','').replaceAll('/app-shell.html','/index.html'),original);
- assert.ok(result.startsWith(preserved));
+ assert.equal(result.replace('location = /release.json { root /var/www/rushx-staging/staging; try_files /release.json =404; }\n','').replace(publicLocations()+'\n','').replaceAll('/app-shell.html','/index.html').replace('root /var/www/rushx-staging/staging/public-html;', 'root /var/www/rushx-staging/staging;'),original);
+ assert.ok(result.includes('root /var/www/rushx-staging/staging/public-html;'));
+ assert.ok(result.includes('location = /release.json { root /var/www/rushx-staging/staging;'));
  assert.equal((result.match(/try_files \/app-shell.html/g)||[]).length,2);
 });
 test('public raw-path guard canonicalises normalized URLs without affecting Studio',()=>{

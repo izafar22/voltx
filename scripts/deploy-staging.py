@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Installed root-owned on the staging VM and called through restricted SSH."""
 import fcntl
+import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -52,6 +53,57 @@ def unpack(archive, destination):
             member.uname = member.gname = ""
             member.mode = 0o755 if member.isdir() else 0o644
         source.extractall(destination, members=members)
+
+
+
+PUBLIC_HTML_ROUTES = ("/", "/services", "/about", "/how-it-works", "/faq",
+                      "/privacy-policy", "/data-deletion")
+
+
+def validate_public_html(frontend, metadata, sha, required=False):
+    """Verify the CI-validated component before any dependency install or switch.
+
+    CI validates HTML semantics. This VM check verifies the exact bytes, inventory
+    and source identity without adding Node or a rendering service to the VM.
+    """
+    contract = metadata.get("public_html")
+    component = frontend / "public-html"
+    if contract is None:
+        if required or component.exists():
+            raise RuntimeError("Missing required public HTML release contract")
+        return False
+    if contract != {"format": 1, "directory": "public-html", "source_sha": sha}:
+        raise RuntimeError("Invalid public HTML release contract")
+    if component.is_symlink():
+        raise RuntimeError("Unsafe public HTML component")
+    manifest = json.loads((component / "public-html-manifest.json").read_text())
+    if (manifest.get("format") != 1 or manifest.get("kind") != "public-html-candidate"
+            or manifest.get("sourceSha") != sha or manifest.get("dirty") is not False
+            or sorted(manifest.get("routes", [])) != sorted(PUBLIC_HTML_ROUTES)):
+        raise RuntimeError("Public HTML source/route mismatch")
+    expected = manifest.get("files")
+    if not isinstance(expected, dict):
+        raise RuntimeError("Invalid public HTML file inventory")
+    actual = set()
+    for file in component.rglob("*"):
+        if file.is_symlink() or not (file.is_dir() or file.is_file()):
+            raise RuntimeError("Unsafe public HTML file")
+        if file.is_file() and file.relative_to(component).as_posix() != "public-html-manifest.json":
+            actual.add(file.relative_to(component).as_posix())
+    if set(expected) != actual:
+        raise RuntimeError("Public HTML inventory mismatch")
+    required_files = {"index.html", "app-shell.html", "asset-manifest.json"}
+    required_files.update(route.lstrip("/") + "/index.html" for route in PUBLIC_HTML_ROUTES if route != "/")
+    if not required_files.issubset(actual):
+        raise RuntimeError("Incomplete public HTML documents")
+    for name, digest in expected.items():
+        entry = PurePosixPath(name)
+        if (entry.is_absolute() or ".." in entry.parts or entry.as_posix() != name
+                or not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest)):
+            raise RuntimeError("Unsafe public HTML inventory entry")
+        if hashlib.sha256((component / name).read_bytes()).hexdigest() != digest:
+            raise RuntimeError("Public HTML checksum mismatch")
+    return True
 
 
 def check_http(url, expected=None):
@@ -150,6 +202,8 @@ def deploy(archive, sha, sequence):
         path = PurePosixPath(asset)
         if path.is_absolute() or ".." in path.parts or not (release / "frontend" / asset).is_file():
             raise RuntimeError("Missing or unsafe frontend asset")
+    has_public_html = validate_public_html(release / "frontend", metadata, sha,
+                                           required=bool(previous.get("public_html_required") or previous.get("public_html")))
     venv = release / "venv"
     subprocess.run(["python3", "-m", "venv", str(venv)], check=True)
     subprocess.run(["chown", "-R", user, str(venv)], check=True)
@@ -170,6 +224,7 @@ def deploy(archive, sha, sequence):
             raise RuntimeError("Backend working directory does not match the candidate")
         replace_link(LIVE, frontend_release)
         healthy((release / "release.json").read_bytes())
+        metadata["public_html_required"] = has_public_html
         metadata["previous_frontend"] = str(previous_frontend)
         metadata["previous_backend_working_directory"] = previous_backend
         metadata["backend_working_directory"] = str(release / "backend")

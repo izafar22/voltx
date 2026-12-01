@@ -18,7 +18,8 @@ function patchConfig(snapshot) {
   }
   if(snapshot.includes('data-public-rendered') || snapshot.includes('app-shell.html')) throw new Error('Configuration already changed');
   // Only replace the two known app fallbacks and insert exact public locations.
-  return snapshot.replace(oldExact,publicLocations()+'\n'+oldExact.replace('/index.html','/app-shell.html'))
+  return snapshot.replace('root /var/www/rushx-staging/staging;', 'root /var/www/rushx-staging/staging/public-html;')
+    .replace(oldExact,`location = /release.json { root /var/www/rushx-staging/staging; try_files /release.json =404; }\n`+publicLocations()+'\n'+oldExact.replace('/index.html','/app-shell.html'))
     .replace(oldPrefix,oldPrefix.replace('/index.html','/app-shell.html'));
 }
 function prepare(root,snapshotFile,expectedSha) {
@@ -32,7 +33,7 @@ function prepare(root,snapshotFile,expectedSha) {
     status:'review-only-not-authorised-for-activation',sourceSha:manifest.sourceSha,
     artifactManifestSha256:sha256(fs.readFileSync(path.join(root,'public-html-manifest.json'))),
     nginxBeforeSha256:sha256(snapshot),nginxProposedSha256:sha256(proposed),
-    requiredBackendFallback:'/var/www/rushx-staging/staging/app-shell.html',
+    requiredBackendFallback:'/var/www/rushx-staging/staging/public-html/app-shell.html',
     unresolved:['Capture and securely back up current FRONTEND_INDEX_HTML selection; do not copy other environment values into Git',
       'Validate full proposed Nginx configuration and existing included snippets on staging before reload',
       'Select exact CI artifact and existing CD coordination; review archive is not a deployment release',

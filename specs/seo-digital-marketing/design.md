@@ -1277,3 +1277,22 @@ Local real-route proof passed selected entry boundaries, not complete auth/payme
 backend behavior. No implementation-ready production artifact or live config is
 claimed. Next engineering scope is release-artifact/startup integration plus
 isolated Nginx tests; then exact staging activation review.
+
+
+## 24. Compatible staging package — 2026-12-01
+
+The activation package refines section23's direct-root proposal: retain the
+ordinary CSR frontend at the release root, put the existing validated rendered
+component in frontend/public-html, and use the same release symlink/deployment
+helper. This makes a future merged package compatible with current Nginx until
+explicit configuration activation. It adds no memory or deployment framework.
+
+The activation preview switches Nginx's root to the nested component and keeps an
+exact parent /release.json target. FastAPI fallback selects nested app-shell.html.
+Existing TLS/API/Studio/payment/noindex ownership remains. Root selection, service
+fallback and release target require coordinated rollback under the existing lock.
+The helper's source/byte/inventory gate and active.json required-component flag
+prevent future incomplete packages with the updated installed helper. Installing
+it is a prerequisite; current installed behavior must not be assumed updated.
+See docs/STAGING_CD.md for the current contract and operator sequence. No live
+configuration, helper installation or activation is performed by this change.

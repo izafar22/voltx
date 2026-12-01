@@ -1082,3 +1082,20 @@ No live mutations. Next engineering task: compatible staging-release packaging a
 existing helper validation before configuration activation; full included-config/
 real backend/paired staging failure rehearsal remains. Later docs-only head CI
 is separate from the verified implementation SHA above.
+
+
+2026-12-01 compatible staging package/helper implementation (not installed):
+existing mainline packaging retains the normal CSR frontend root and adds the
+validated candidate at frontend/public-html. Updated existing Python helper
+checks contract/source/clean flag/routes/inventory/checksums before installation
+or switching. Successful compatible releases persist public_html_required in
+existing active.json; future missing/legacy components are rejected. Failed
+candidate recovery preserves the previous release and guard; no new lock/service.
+Activation preview now selects the nested root with parent release.json exception,
+and nested generic shell for FastAPI fallback. Earlier direct-root proposal is
+superseded; standalone review archives are still not deployment releases.
+Local7 deployment tests (including7 negative subcases) and19 Node artifact/config/
+packaging tests pass; historical clean4bf0a9c CI artifact packaged and accepted by
+VM validator locally. Updated CI includes nested Nginx/VM validator interoperability.
+Exact-head CI pending; helper installation, actual full config checks, paired live
+failure rehearsal and owner activation approval remain. No live config/deploy.
