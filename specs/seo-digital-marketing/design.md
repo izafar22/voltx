@@ -1100,3 +1100,104 @@ Execution order:
 
 No rewrite of approved requirements, new metrics denominator or unapproved
 tracking script. Google selection and actual AI retrieval remain unverified.
+
+
+## 22. Readable public HTML — architecture proposal, 2026-12-01
+
+Status: design prepared for owner review, not implemented or activated.
+Goal: public service answers/metadata present in first HTTP response for people
+and fetchers without JavaScript, with unchanged React navigation/interaction.
+This improves extractability; it does not establish AI citations or rankings.
+
+### Verified constraints
+
+frontend/src/index.js uses createRoot and App providers; AuthProvider performs
+/api/auth/me on mount. PublicPage manages route metadata in an effect.
+Backend Studio already owns blog/sitemap/llms/dynamic pages; SPA routes return
+index.html. Existing static hosting intentionally keeps app routes independent
+of backend availability. Read-only production Nginx inspection on 2026-12-01
+confirms regex public services/about/how-it-works/faq routes use /index.html,
+while blog and sitemap/llms proxy to backend. Unknown paths use backend fallback.
+No hosting, route or release setting changed.
+
+### Options and recommendation
+
+| Option | Assessment |
+|---|---|
+| Build-time static rendering of existing public React components | Recommended proof: same content/components, static release artifact, no production Node service or backend content duplication. Requires deterministic server/browser initial tree and route-specific serving |
+| Request-time Node/React SSR | Feasible future option but adds production service, caching and operational dependencies; unnecessary for current versioned public copy |
+| Python copies of public page text/layout | Reject: duplicates React content and design; Studio remains owner of its current routes |
+| Bot-specific snapshots or no-script-only marketing copy | Reject: different crawler/user content or another text source would drift; serve the same public HTML to all clients |
+| Move whole application/framework | Defer: broad auth/booking/deployment migration not justified by this audit |
+
+### Proposed implementation contract
+
+1. First prove /services locally, then expand to exact allowlist /, /services,
+   /how-it-works, /about, /faq, /privacy-policy and /data-deletion. No generated
+   login/app/repair/admin/owner/user-specific pages. No new city routes.
+2. Add a build-only renderer using installed React 18 react-dom/server APIs and
+   shared public components/content/metadata. Reuse current tokens/assets.
+   Isolate browser-only dependencies behind explicit component/provider boundaries;
+   do not fake browser globals or run production auth/API/CMS calls during build.
+   Assess import graph/bundler compatibility in local proof before choosing a new
+   development dependency; no version/API from newer React docs assumed available.
+3. Share route metadata between renderer and PublicPage, including unique title,
+   description, canonical, site name and existing schema. Preserve latest owner
+   address/contact/snippet decisions from PR #98; no new entity/ratings claims.
+4. Use hydrateRoot only on explicitly marked pre-rendered public documents; use
+   createRoot for ordinary app shell. Initial server and client trees must match.
+   Initial auth/loading, theme selection, useId, lifecycle state, animations and
+   any year/time values require deterministic handling. Auth fetch/session
+   resolution remains client-side after initial parity; no session data embedded.
+   Do not suppress hydration warnings as a fix. Unknown-route fallback must not
+   hydrate a homepage tree as another route.
+5. Separate generic app-shell asset from the generated home document; protected
+   routes must never inherit cached public homepage HTML/metadata. Proposed output
+   paths inside existing frontend build: index.html (home), app-shell.html,
+   services/index.html and matching allowlisted directories. Include revision/
+   allowlist metadata only as build/deploy evidence, not product UI.
+6. Nginx explicit public-route rules should serve exact generated route documents
+   while app routes continue serving generic app-shell.html. Preserve exact-route,
+   slash/query/hash behavior deliberately, no accidental directory redirects or
+   route takeover. Static assets and existing Studio/proxy/real-404 handling remain.
+   Backend SPA fallback must remain compatible with generic shell path; assess
+   current FRONTEND_INDEX_HTML dependencies before selecting any config change.
+7. Update CI artifact creation/validation for required HTML outputs and both
+   release paths. A failed/missing route build fails closed before packaging.
+   No network fetch of production customer state. Generated HTML belongs in the
+   tested artifact, not hand-edited Git copies.
+
+### Gates and verification
+
+- Local proof: /services raw HTML has one H1, actual service/coverage answers,
+  unique canonical/title, working same-origin links and referenced assets with
+  JavaScript disabled. API/private content never captured.
+- Render parity: enabled JS hydrates without recoverable mismatch/duplicate UI;
+  theme/mobile/menu/FAQ/process/normal navigation work. Test signed-out/loading
+  and signed-in transitions without embedding auth state.
+- Route matrix: direct public/app URLs, hash links, trailing slash/query,
+  nested repair paths, Studio blog/page, sitemap/llms, unknown404 and API boundary.
+  No generic home snapshot leaks into protected/unknown routes.
+- Run applicable frontend tests/build/public browser/accessibility checks plus
+  backend route-contract and isolated Nginx routing tests for any changed path.
+- Staging deployment only after CI/merge authorization; verify raw HTML and
+  browser parity against actual Nginx before owner acceptance.
+- Production requires exact selected artifact, any backend/config dependency
+  separately identified, explicit approval, backup and coordinated rollback of
+  HTML/app-shell plus Nginx/backend fallback. Frontend-only symlink rollback does
+  not reverse Nginx changes: preserve prior config and tested restoration steps.
+
+### Proposed change locations (no files created by this design)
+
+Existing frontend/src/pages/public/ owns shared metadata/components; frontend/
+scripts/ owns build renderer; frontend/src/index.js owns startup boundary.
+Existing e2e/tests verify parity; existing workflows package tested build.
+Existing deployment docs/scripts gain route artifact/config preflight only after
+scope accepted. Studio backend modified only if a verified fallback dependency
+requires it; do not deploy unrelated integration backend.
+
+Next approval: implement local /services proof and document parity/build results,
+then decide broader route rollout. No live configuration or deploy implied.
+React references (general contract; app stays pinned React 18):
+https://react.dev/reference/react-dom/client/createRoot
+https://react.dev/reference/react-dom/client/hydrateRoot

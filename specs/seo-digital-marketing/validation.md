@@ -873,3 +873,12 @@ frontend robots/index and Studio CMS render/llms routes. No crawler impersonatio
 network/security change or authenticated data collected. Official Google/OpenAI
 crawler guidance read. No AI citation/rank outcome measured; no content published.
 Documentation diff check passed; unchanged app test/build not rerun for audit.
+
+
+2026-12-01 readable-public-HTML design: existing SEO design section 22 recommends
+a local build-time /services rendering proof reusing React components, deterministic
+hydration and separate generic app shell. Live Nginx public-route fallback inspected
+read-only; configuration/rollback dependency explicitly included. No renderer,
+startup, application, server configuration or release change implemented. T011
+design prepared; T017 local proof awaits exact scope acceptance. Documentation
+diff check passed; unchanged application tests not rerun for this design.

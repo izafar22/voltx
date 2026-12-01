@@ -501,3 +501,12 @@ while blog is server-rendered. Potential non-JS retrieval limitation, not proof
 of Google rendering failure. Existing SEO technical-findings/design section 21
 records audit and ordered rendering/content/identity/reference/measurement work.
 No code, crawler policy, live account, new metric automation or deployment change.
+
+
+2026-12-01 readable-public-HTML design: existing SEO design section 22 recommends
+a local build-time /services rendering proof reusing React components, deterministic
+hydration and separate generic app shell. Live Nginx public-route fallback inspected
+read-only; configuration/rollback dependency explicitly included. No renderer,
+startup, application, server configuration or release change implemented. T011
+design prepared; T017 local proof awaits exact scope acceptance. Documentation
+diff check passed; unchanged application tests not rerun for this design.
