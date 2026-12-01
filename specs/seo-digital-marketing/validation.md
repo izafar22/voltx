@@ -1099,3 +1099,20 @@ packaging tests pass; historical clean4bf0a9c CI artifact packaged and accepted 
 VM validator locally. Updated CI includes nested Nginx/VM validator interoperability.
 Exact-head CI pending; helper installation, actual full config checks, paired live
 failure rehearsal and owner activation approval remain. No live config/deploy.
+
+
+2026-12-01 compatible-package verification: push CI46690589635 passed implementation
+SHA2687d69498aa89d3989f4ea45665ef5791304bf9. Seven staging deployment tests,
+19 artifact/config/packaging checks, real generated-component Python-validator
+interoperability, nested Nginx/release.json routing, frontend225 tests/build,
+backend and public browser/Storybook gates passed. Deployment skipped.
+https://github.com/izafar22/voltx/actions/runs/46690589635
+No live helper/config/release changed. Read-only installed-helper fingerprint is
+c38a22c4f956c1bd378c2aeb908a8dcdfd9851b5e56442deb4a15bf59126074c,
+matching origin/repair-mvp's previous helper. Reviewed new helper fingerprint is
+82fc5604029f08116d08934f29f3d6ea713f9d71a1f7eff2cc8afa621f1542ac.
+Runbook adds helper-only upgrade preserving existing keys/sudoers/environment;
+rerunning the broader installer would overwrite those files. Next: review/merge
+scope, approved helper-only installation, then exact compatible staging release
+and separately approved paired configuration activation/rollback rehearsal.
+Later documentation-only head CI is separate from the implementation evidence.

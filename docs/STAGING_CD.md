@@ -158,3 +158,17 @@ source, tampering, extra files and symlinks. The isolated Nginx test now serves 
 nested packaged component and parent release.json. A real historical clean CI
 artifact was locally packaged and accepted by the updated VM validator. These
 checks do not establish an installed helper or live paired configuration rollback.
+
+
+### Helper-only upgrade procedure (requires approved operator action)
+
+The installed helper hash observed read-only on 2026-12-01 matches the old
+repair-mvp helper (see SEO validation). Upgrade only the reviewed
+`/usr/local/sbin/deploy-staging.py` under the existing deployment lock: save its
+bytes/owner/mode in a root-only backup, verify the selected source commit/hash,
+syntax-check the candidate, install root-owned mode0755 through an atomic sibling
+rename, and verify the installed fingerprint. Retain the backup for recovery.
+Do not rerun install-staging-cd.sh for a helper-only upgrade: it also rewrites
+SSH authorized_keys, sudoers and staging-cd.env. Existing key, dispatcher,
+permissions and environment selection should remain intact during this upgrade.
+No installer, helper upgrade or source deployment is performed by this PR.
