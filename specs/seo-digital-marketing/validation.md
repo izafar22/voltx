@@ -818,3 +818,355 @@ No backend, database, DNS, TLS, environment, GBP or GSC changes. Google has not
 been verified to recrawl or adopt the new search appearance; no ranking gain
 claimed. Next: read-only GSC freshness observation and existing measurement/local
 presence/content workstream tasks.
+
+## Visit contacts / backlink evaluation — 2026-11-30
+
+Owner selected contact links within the existing visit section. PublicPage reuses
+WHATSAPP_CHAT_URL and adds tel:+918528077908 with visible number. Both remain
+inside data-nosnippet; no change to title/description. Existing rendered test
+now checks contact destinations/new-tab safety alongside address exclusion.
+Backlink strategy records authoritative Google evidence and two researched
+directory candidates, separating unverified relationship/publication channels.
+No backlink inventory, acquired links, outreach or external edits claimed.
+
+Executed: CI=true yarn --cwd frontend test --watchAll=false --runInBand passes
+20 suites/210 tests; CI=true yarn --cwd frontend build passes. git diff --check
+passes. No new browser visual/click-to-call/WhatsApp interaction performed;
+regression assertions verify rendered link contract. Exact-head CI pending.
+
+
+## City acquisition follow-up — 2026-12-01
+
+Read-only authenticated Search Console Links report: external sections No data;
+no numeric analytics committed/exported, no completeness claim. Existing source
+services/FAQ already names selected cities and accurate pickup/shop model.
+Provider discovery found relevant Faridabad/Gurugram competitor pages; it does
+not supply controlled city Google ranks. Justdial domain lookup robots-blocked;
+RushX existing directory presence unverified. Findings and task-specific next
+actions recorded in design section 20 and backlink strategy.
+
+PR #98 both test checks passed at bc69820; contact implementation remains
+unmerged. This follow-up changes documentation only; git diff --check passed.
+No website change, merge/deploy, profile edit, indexing request, outreach, account
+creation or spend. Source timezone for GSC reports remains unconfirmed.
+
+
+## Owner address and snippet override — 2026-12-01
+
+Owner selected full address display “C-29/184, behind Zakir Nagar Post Office,
+New Delhi Delhi 110025” in visit section and matching FAQ. Subsequent explicit
+request removes data-nosnippet from visit/contact section. This supersedes prior
+exclusion scope, not the process-led title/meta description. Google may now use
+visit/contact text for snippets. Existing regression verifies exact address,
+absence of exclusion attribute and working link contracts.
+
+Final CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites /
+210 tests pass; CI=true yarn --cwd frontend build passes; git diff --check passes.
+No new browser or live contact interaction. Not merged/deployed; no GBP edit.
+
+
+## Four-priority progress — 2026-12-01
+
+Read-only fresh GBP manager and verified-shop Business information panel inspected:
+phone/chat remain delayed Pending; service area Add; daily 08:00–22:00 hours saved;
+website correct; second unverified same-business entry remains. No Save, support
+submission, deletion or profile edit. Local-seo checkpoint records exact action
+packet and unresolved signage/number-control/Ads dependency.
+
+Exact-name/domain/phone public directory lookups inconclusive; Justdial robots
+blocked. Neither existing nor absent listings fabricated. Rank protocol now has
+manual three-city pilot and researched tool alternative, both pending real
+method inputs; no controlled ranks collected. Two official EV publication contact
+pages researched and pitch concept prepared, not sent. EB01 selected for owner
+technical review; no publication or technical approval assumed.
+
+Documentation-only follow-up: git diff --check passed; prior app test/build
+evidence applies to unchanged code, exact-head CI will rerun. No merge/deploy,
+paid account/trial, outreach or profile mutation.
+
+
+## Authorised contact-support attempt — 2026-12-01
+
+Owner confirms control of public phone/WhatsApp and current signage Care Services
+(RushX sign not installed). Owner explicitly authorised Google support request.
+Official delayed-edit troubleshooter selected the verified shop, then reported
+phone edit Rejected (old value unset), despite manager Business information still
+showing delayed Pending. Both observations retained; rejection date/reason unknown.
+WhatsApp was not listed in the troubleshooter's edit selector.
+
+Tool directs to Submit India phone number appeal form. Correct owner-designated
+account selected; known public business/email/phone/website and exact verified
+profile URL prepared. No submission/case confirmation. Required prior-phone-review
+request question remains unanswered: account says no matching past cases, which
+does not prove the owner never submitted one. Ask owner before selecting answer.
+Form also asks whether entire profile and phone comply with guidelines. Selected
+No because current signage/name consistency is unresolved; do not certify Yes or
+change branding to manufacture eligibility. No matching support history, case IDs,
+private session URLs or evidence files committed. Form preserved for continuation.
+No profile edit, appeal submission, attachment upload or WhatsApp support request
+completed. Next: owner confirms prior appeal history; proceed truthfully if form
+allows, otherwise seek support route that accepts explanatory context.
+
+
+## AEO/GEO public audit — 2026-12-01
+
+Executed read-only HTTPS sampling of robots, llms, sitemap, home, services, how it
+works, FAQ, about and blog. All 200; parsed sitemap contains 16 locations. Main
+SPA initial HTML title/WebSite schema and absent H1/body compared to readable blog
+HTML; actual observations/limits in technical-findings.md. Source inspected
+frontend robots/index and Studio CMS render/llms routes. No crawler impersonation,
+network/security change or authenticated data collected. Official Google/OpenAI
+crawler guidance read. No AI citation/rank outcome measured; no content published.
+Documentation diff check passed; unchanged app test/build not rerun for audit.
+
+
+2026-12-01 readable-public-HTML design: existing SEO design section 22 recommends
+a local build-time /services rendering proof reusing React components, deterministic
+hydration and separate generic app shell. Live Nginx public-route fallback inspected
+read-only; configuration/rollback dependency explicitly included. No renderer,
+startup, application, server configuration or release change implemented. T011
+design prepared; T017 local proof awaits exact scope acceptance. Documentation
+diff check passed; unchanged application tests not rerun for this design.
+
+
+## Local /services rendering proof — 2026-12-01
+
+Owner authorised local prototype after design section 22. Added isolated build/
+render/client/serve/verify scripts under frontend/scripts/public-html-proof;
+normal build/start/CI/deployment does not invoke them. Uses existing webpack/Babel/
+React packages, no dependency install. ServicesStory supplies shared content;
+public route metadata extracted unchanged to metadata.js and reused by PublicPage
+and proof. No normal application startup/hydration change or backend/hosting edit.
+
+Executed proof compile: node frontend/scripts/public-html-proof/build.cjs, PASS.
+Output in OS temporary directory, not frontend/build. Loopback server binds
+127.0.0.1:4189. verify.cjs PASS: HTTP body parsed without JS execution includes
+one H1, existing city/service answers, correct canonical/description/section IDs
+and enquiry hrefs; scripts/styles200; private/API/unknown routes404. This is raw
+HTML evidence, not a JS-disabled browser visual test.
+
+CUA live local browser confirms one H1, production /services canonical and visible
+shared copy; native AC category link navigates #ac. Final hydration effect marker
+true, no recoverable hydration marker, no captured error/warn logs. No booking or
+external send. Temporary browser tabs closed. Local server stopped after checks.
+
+CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites/210 tests
+PASS after metadata extraction. CI=true yarn --cwd frontend build: PASS.
+git diff --check PASS. No new runtime browser smoke on full normal app; existing
+unit regressions pass. Exact pushed-head CI remains pending.
+
+Proof limitation: services body only, not shared header/footer/theme/auth/FAQ/
+lifecycle/full-app route parity. Outgoing link hrefs verified, client cross-page
+navigation not implemented/tested in isolated proof. No mobile/theme rendering
+claim. No production/AI ingestion/ranking impact claim. Next extend controlled
+proof to full public shell and auth/theme parity, then routing/artifact design
+gates before considering live rollout. Do not package proof output for release.
+
+
+## Full public-shell local proof — 2026-12-01
+
+Owner authorised next proof step. Local renderer now covers seven existing
+public routes with actual PublicPage, AuthProvider, QueryClient provider and
+ThemeProvider. Route metadata remains shared. Prototype route fallback explicitly
+labels unsupported client destinations; no production auth screens simulated.
+Only GET /api/auth/me is a synthetic loopback response (401/default, customer200
+or error503); no API forwarding/cookies/customer state. Other private/API HTTP
+requests404. Initial generated HTML is anonymous and contains no fixture identity.
+
+ThemeProvider gains optional deterministic initialTheme plus SSR-safe layout
+effect selection and window guard. Normal callers omit it and preserve previous
+preference behaviour; normal app startup stays createRoot. New regression verifies
+initial light markup does not overwrite stored dark preference and toggles still
+persist. No global auth-provider change.
+
+Executed: local proof compile and verify.cjs PASS. HTTP parser (no JS execution)
+checks all seven public H1/header/footer/canonical/contact/snippet eligibility,
+services answers and section IDs, assets, anonymous initial content, private/
+unknown route isolation and default synthetic401. This supersedes body-only proof
+limits for shared chrome; not a JS-disabled browser visual acceptance.
+
+Browser CUA: /services with delayed1500ms synthetic customer initially shows Sign
+In, then My account; hydration markertrue/errorabsent. Theme restored dark from
+existing local preference, toggled light. Public link navigates How it works
+with correct heading/title while retaining synthetic session state. At375x900,
+menu opens and FAQ navigation closes it; address question expands with corrected
+copy. FAQ light/dark scrollWidth375; dark preference survives full reload and
+anonymous Sign In returns under default fixture. No captured error/warn logs or
+hydration marker errors. Direct /how-it-works hydration passes and Next stage
+changes Request to Accepted. Viewport reset and temporary tabs closed. Local
+server stopped after checks. No screenshot visual review or layout-flash claim.
+
+CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites/211 tests
+PASS (including new preference regression). CI=true yarn --cwd frontend build
+PASS. git diff --check PASS. Proof compiler succeeds using existing dependencies.
+
+Remaining before deployment-ready claim: actual full application auth/booking
+entry integration (placeholders are not tests), all-route direct browser hydration
+coverage, error503 fixture acceptance, accessibility/full viewport matrix, generic
+app-shell/Studio/Nginx route and slash/query handling, artifact/release integration
+and coordinated configuration rollback. No CI workflow/hosting/backend/app startup
+change; prototype not deployed or included in normal release artifact.
+
+
+## Real application route integration proof — 2026-12-01
+
+Extracted AppFrame keeps actual App provider order, outer App div and Toaster.
+Proof SSR uses same frame/public routes; client uses real App and route guards.
+Known private/app requests serve separate empty app-shell.html and createRoot;
+public documents hydrateRoot. Normal app entry remains createRoot; no runtime
+rendering activation. Local fixture server alone provides synthetic auth/profile,
+blocks POST/other mutations405, forwards no API and uses no credentials.
+
+First browser integration exposed ReferenceError process is not defined in proof
+bundle because real App imports read build-time env. Fixed proof-only compiler
+with explicit NODE_ENV production object, never inheriting local environment
+secrets. Recompiled; subsequent browser startup and route checks pass.
+
+CUA observed: public /services hydrated markertrue/no hydration error. Book a
+Repair while synthetic signed out opens actual /login phone/Google sign-in UI.
+Reload /login shows client-only marker, no hydration error. Synthetic customer
+/services reaches actual /repairs/new with charger details, physical measurements
+and address controls. No form interaction/submission. Direct /repairs/new with
+synthetic503 displays session-error text and Retry. No OTP/Google login/logout
+action, live session or write tested. Temporary tabs closed; local server stopped.
+
+verify.cjs PASS: public raw HTML and metadata, assets, generic-shell empty root
+without public marker/H1 for selected private routes, unknown404, POST405 and
+default auth401. Existing frontend20 suites/211 tests PASS after AppFrame change;
+normal production build PASS. Proof compile PASS after explicit env substitution.
+Diff check PASS. No full visual/accessibility/Nginx/Studio/real backend regression
+claim. Design section23 prepares pipeline artifact, route matrix and paired
+release/config rollback gates, not executed staging/production work.
+
+
+2026-12-01 local normal-bundle artifact candidate: seven public HTML documents and
+separate empty app shell generated outside frontend/build. Normal startup now
+validates explicit public route markers before hydration; unmarked builds retain
+createRoot. Manifest inventory/checksums, metadata/reference checks and negative
+tests implemented. SVG manifest loader fixes invalid logo URL caught by validator.
+21 frontend suites/225 tests, normal build and8 artifact tests pass. Normal hashed
+bundle browser check passed synthetic account resolution, logo load, theme toggle
+and public navigation without captured errors/warnings. Local candidate records
+dirty source state; release mode rejects it. CI/CD/Nginx activation and coordinated
+rollback remain open. No live change or merge. See SEO validation and proof README.
+
+Candidate validation evidence: the first generation failed on an SVG import that
+rendered raw markup as an image URL. Resolving the SVG via the normal build asset
+manifest corrected it; regenerated candidate passed validation. Negative tests
+reject changed bundle bytes, missing shell, mismatched source SHA, incorrect public
+route marker, public content in app shell and symlinks. --release always rejects
+local candidate approval. Browser loaded /services?proof-user=customer using the
+normal hashed main bundle, observed My account, loaded RushX logo, switched theme,
+and navigated to /how-it-works with updated title/content. No error/warning logs
+captured. Synthetic fixtures only, no mutation or API forwarding. Temporary tab
+closed and loopback server stopped. No new real-auth, full visual, Nginx, Studio,
+CI artifact or deployed-runtime claim. Standard frontend/build remains unmarked
+CSR; candidate generation is opt-in and not part of existing CI/CD.
+
+
+2026-12-01 CI public-HTML gate prepared: existing Tests workflow now generates an
+isolated candidate after the normal build, requires clean checkout/exact GITHUB_SHA,
+runs artifact regressions and disposable loopback Nginx routing checks, then uploads
+a separate review tarball. Staging packaging still copies ordinary frontend/build;
+no candidate activation or installed helper/config change. Routing fixture covers
+seven public pages, queries, slash redirects, empty private shells, static files,
+URI-preserving API/Studio proxy and unknown404. It is an isolated proposed contract,
+not the current live Nginx configuration. Local candidate regeneration and8 artifact
+tests pass; syntax/diff checks pass. Mac has no Nginx and Docker daemon is unavailable,
+so actual Nginx execution is delegated to disposable CI and remains pending.
+Next: inspect exact-head CI, reconcile proposed route fixture with current staging
+configuration, prepare paired config/artifact rollback and obtain activation review.
+
+
+2026-12-01 CI evidence: run46633147151 passed for implementation head
+93faff3b93b638f61fbae8d018d80459e4dafac7. Frontend21 suites/225 tests,
+8 artifact regressions, normal build, isolated Nginx routing and existing backend,
+public browser and Storybook gates passed. Review archive uploaded separately;
+deploy-staging skipped. No live activation. This evidence identifies the tested
+implementation SHA; later documentation-only commits have their own CI status.
+https://github.com/izafar22/voltx/actions/runs/46633147151
+
+Read-only current staging site inspection confirms root
+/var/www/rushx-staging/staging, public regex fallback to index.html, API prefix
+proxy preserved, blog/sitemap/llms backend ownership and generic named backend
+fallback. Preserve existing global X-Robots-Tag noindex/nofollow/noarchive, isolated
+payment asset alias, blocked docs prefix and proxy snippets during any activation.
+The isolated routing fixture is a proposed subset, not a drop-in live configuration
+or proof of actual FastAPI/Studio/auth behavior. No system configuration changed.
+Next: prepare paired artifact/config activation and rollback against this snapshot;
+review/explicit staging configuration approval still required before live switch.
+
+
+2026-12-01 staging activation packet preparation: previous PR head4bf0a9c passed
+push CI46681350896 and PR CI46681372662 (PR archive uses synthetic merge SHA).
+Fresh read-only staging check finds frontend/backend8646215, backend active PID166406;
+no release/config change. Offline preparer validates clean CI artifact/source,
+patches only known public/app routing and writes fingerprinted before/proposed
+configs to OS temporary storage. Actual4bf0a9c push artifact and fresh snapshot
+rehearsal passed; seven configuration regressions pass. Shared public-location
+builder now canonicalises encoded public URLs without rejecting encoded Studio
+paths globally. Updated isolated Nginx tests await new exact-head CI.
+
+Existing STAGING_CD runbook now specifies paired release/config/fallback rollback,
+existing deployment lock, drift checks and failure acceptance. Critical activation
+prerequisite: existing CD packaging/helper must enforce the compatible public HTML
+contract for future deployments, and FastAPI FRONTEND_INDEX_HTML must select the
+generic shell. Review archives are not deployment releases. Full Nginx include/
+backend/live rollback rehearsal and owner configuration approval remain required.
+
+
+2026-12-01 packet verification complete: push CI46684451465 passed implementation
+SHAe1ffdeca069c0e391e59423a25cc7a705996b088, including225 frontend tests,
+15 artifact/config checks, shared public-location Nginx checks, backend, public
+browser and Storybook gates. Review archive uploaded; deployment skipped.
+https://github.com/izafar22/voltx/actions/runs/46684451465
+Read-only running-process lookup confirms current backend FRONTEND_INDEX_HTML is
+/var/www/rushx-staging/staging/index.html (only that variable inspected/output).
+Paired rollback must restore that selection as well as config and release link.
+No live mutations. Next engineering task: compatible staging-release packaging and
+existing helper validation before configuration activation; full included-config/
+real backend/paired staging failure rehearsal remains. Later docs-only head CI
+is separate from the verified implementation SHA above.
+
+
+2026-12-01 compatible staging package/helper implementation (not installed):
+existing mainline packaging retains the normal CSR frontend root and adds the
+validated candidate at frontend/public-html. Updated existing Python helper
+checks contract/source/clean flag/routes/inventory/checksums before installation
+or switching. Successful compatible releases persist public_html_required in
+existing active.json; future missing/legacy components are rejected. Failed
+candidate recovery preserves the previous release and guard; no new lock/service.
+Activation preview now selects the nested root with parent release.json exception,
+and nested generic shell for FastAPI fallback. Earlier direct-root proposal is
+superseded; standalone review archives are still not deployment releases.
+Local7 deployment tests (including7 negative subcases) and19 Node artifact/config/
+packaging tests pass; historical clean4bf0a9c CI artifact packaged and accepted by
+VM validator locally. Updated CI includes nested Nginx/VM validator interoperability.
+Exact-head CI pending; helper installation, actual full config checks, paired live
+failure rehearsal and owner activation approval remain. No live config/deploy.
+
+
+2026-12-01 compatible-package verification: push CI46690589635 passed implementation
+SHA2687d69498aa89d3989f4ea45665ef5791304bf9. Seven staging deployment tests,
+19 artifact/config/packaging checks, real generated-component Python-validator
+interoperability, nested Nginx/release.json routing, frontend225 tests/build,
+backend and public browser/Storybook gates passed. Deployment skipped.
+https://github.com/izafar22/voltx/actions/runs/46690589635
+No live helper/config/release changed. Read-only installed-helper fingerprint is
+c38a22c4f956c1bd378c2aeb908a8dcdfd9851b5e56442deb4a15bf59126074c,
+matching origin/repair-mvp's previous helper. Reviewed new helper fingerprint is
+82fc5604029f08116d08934f29f3d6ea713f9d71a1f7eff2cc8afa621f1542ac.
+Runbook adds helper-only upgrade preserving existing keys/sudoers/environment;
+rerunning the broader installer would overwrite those files. Next: review/merge
+scope, approved helper-only installation, then exact compatible staging release
+and separately approved paired configuration activation/rollback rehearsal.
+Later documentation-only head CI is separate from the implementation evidence.
+
+
+2026-12-01 owner explicitly authorised merging PRs97 and98. PR97 merged into
+repair-mvp at12c8bb5b964bf545afbb0eeac49189e170f80670. PR98 reconciles the
+three overlapping documentation appendices, preserving production1.4.3 evidence
+before later checkpoints. No application/deployment source changed during
+reconciliation. Fresh CI must pass before the authorised PR98 merge; automatic
+staging CD follows. No helper installation or rendering activation authorised
+by the merge request. Production remains unchanged.

@@ -82,7 +82,7 @@ export const faqs = [
   ],
   [
     "Where is your shop, and can I request pickup from another NCR city?",
-    "Our shop is at C-29/184, behind Zakir Nagar Post Office, Jamia Nagar, New Delhi 110025. You can visit every day from 8 am to 10 pm. Customers in Noida, Greater Noida, Faridabad and Gurugram can request free pickup; timing and equipment arrangements are confirmed before collection.",
+    "Our shop is at C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025. You can visit every day from 8 am to 10 pm. Customers in Noida, Greater Noida, Faridabad and Gurugram can request free pickup; timing and equipment arrangements are confirmed before collection.",
   ],
   [
     "Should I send my charger straight away?",

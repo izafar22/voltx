@@ -994,3 +994,305 @@ Owner approval: “yes” to exact assistant proposal, after explicitly preferri
 process-led organic preview over Jamia Nagar/address-led wording. Earlier section
 14 homepage title/lead is superseded only for this selected scope. Merge and
 production promotion require separate approval. Google may rewrite previews.
+
+
+## 19. Visit-section contacts — owner-selected 2026-11-30
+
+Owner requested contact details in the existing visit section. Reuse existing
+public support number +91 85280 77908 for tel link and existing WhatsApp chat URL
+for text link. Keep contacts inside the data-nosnippet section, preserving exact
+home metadata and process copy. No new contact form, customer-data capture,
+provider send or additional availability promise. Existing body/link styles
+suffice; no separate visual design needed for this scoped addition.
+Acceptance: visible phone and clearly named WhatsApp link, correct destinations,
+new-tab safety/notice, address exclusion retained, current tests/build pass.
+
+
+## 20. Noida, Faridabad and Gurugram acquisition execution — 2026-12-01
+
+Owner reiterated page-one objective for these three cities and asked to continue.
+Use existing primary-v2 KW-003/010/011 and approved /services mapping; no new
+keyword register, city-rank tracker or cloned location-page framework. Rankings
+remain objectives; current controlled city ranks remain UNKNOWN.
+
+Verified source: existing services pickup section names Noida, Faridabad and
+Gurugram (Gurgaon), and FAQ covers actual free pickup and New Delhi shop.
+PR #93 already released this scope; adding the same city names repeatedly is
+not the next evidence-backed action. PR #98 visit contact links improve enquiry
+access but are not evidence of a ranking improvement.
+
+### Ordered execution within existing tasks
+
+| Order | Existing task | Action and acceptance | Gate / status |
+|---|---|---|---|
+| 1 | T018/T022 | Finish PR #98 contact-link review, then separately authorised staging/production checks. Preserve current homepage process metadata | Both PR test checks passed at bc69820 before these docs; no merge authorised by city objective |
+| 2 | T009 | Obtain reproducible observations for exact KW-003/010/011, same device/language/depth and independently evidenced city point; report organic and Maps separately | No valid city method yet; Google Choose area changes query and IP remains Bhagalpur, so not controlled ranks |
+| 3 | T016 | Baseline Search Console Links report and check actual existing RushX listings before any new listing. Review Justdial/IndiaMART audience, exact identity, category and website link | Links report inspected read-only; no export/placement. Focused domain searches did not verify RushX entries; Justdial access blocked by robots. Unknown existence, not absence |
+| 4 | T015/T020 | Resolve saved GBP phone/chat pending status and signage/duplicate identity; prepare exact service-area fields for supported cities using real operational model | Existing dated profile evidence only, not fresh manager audit. Any save/support message/duplicate removal requires exact authorisation; no fake local branches |
+| 5 | T014/T019 | Owner-review existing useful assessment/charger-type drafts; publish selected content and link naturally to /services and How it works after content acceptance | Technical review pending; genuine case/photos still deferred; no invented case or credential |
+| 6 | T016 | Validate real installer/workshop/fleet referral prospects in the three cities. Propose named recipients and customer-useful destination before outreach | No relationship assumed; no outreach/paid placements selected |
+| 7 | T005/T023 | Compare complete comparable GSC windows after reprocessing and record qualified enquiry outcomes when permitted attribution exists | No city rank from GSC averages; privacy/attribution decisions remain open; manual review only |
+
+### City content decision
+
+Keep /services as the single city-intent landing page for now. Separate city
+pages may be reconsidered only with useful, verified differences (actual intake/
+pickup logistics, service constraints, original evidence and customer questions).
+Currently these operational differences and genuine case evidence are unavailable.
+Do not copy three pages with substituted city names or imply local premises.
+Google's doorway-abuse guidance is a reason to require real customer value, not
+a blanket prohibition on legitimate location pages:
+https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse
+
+Research discovery examples (not Google rank measurements or verified quality):
+[Faridabad competitor service-area page](https://www.gridaneobharat.com/locations/faridabad)
+explicitly discloses no walk-in office;
+[Gurugram repair provider](https://www.attinelectronics.store/e-car-charger-repair.php)
+markets local charger repair. Their existence shows relevant alternatives, not
+why RushX ranks at a particular position. Provider query results are not a city
+Google baseline. No distinct Noida competitor conclusion made in this sample.
+
+Next concrete operational work: verify existing-listing identity and review exact
+profile contact/service-area proposals; next website release is PR #98, not another
+unmeasured title rewrite. No new live/account action performed by this plan.
+
+
+2026-12-01 owner-selected address display: shorten the full public address in
+the visit section and matching FAQ to “C-29/184, behind Zakir Nagar Post Office,
+New Delhi Delhi 110025.” Preserve data-nosnippet and existing contacts/hours. This is
+website display wording, not a shop relocation or Business Profile edit.
+Implemented within PR #98; merge/deployment remain separately gated.
+
+
+2026-12-01 subsequent owner override: remove data-nosnippet from visit/contact
+section, making its content eligible for Google snippets again. Corrected full
+address: C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025.
+This supersedes earlier exclusion acceptance for this section; process-led
+metadata remains. Google selects final wording. No Business Profile edit.
+
+
+## 21. AEO/GEO extension within existing SEO workflow — 2026-12-01
+
+Owner requested discoverability through AI-powered AEO/GEO/SEO and authorised
+next audit steps. Reuse T003/T005/T011/T014/T016/T017/T023 and this spec; do not
+create a parallel framework or guarantee citations/recommendations. Public access
+and identity findings recorded in technical-findings.md.
+
+Execution order:
+1. T011: design a minimal readable-first rendering option for existing public
+   answers, with React/Studio/backend routing parity and current production backend
+   boundary assessed. No implementation or backend release selected in this audit.
+2. T014: owner technical review EB01 already prepared; select final copy/page role
+   before publication. Keep clear answers on assessment, approval, coverage and
+   communications; no invented cases, certifications or service claims.
+3. T015/T020: clarify real-world RushX/Care Services branding and pending phone
+   support process; schema must reflect verified facts, not conceal mismatch.
+4. T016: verify directory identity and genuine editorial/referral opportunities;
+   outreach/placements remain separately authorised.
+5. T023: manual, separate AI observation pilot using exact fixed prompts, engine/
+   mode/date, source citations, stated location and observed outcome. Suggested
+   prompts: “Where can I get an EV charger assessed for repair in Noida?”, same
+   for Faridabad/Gurugram, and “How does RushX handle charger repair approval?”.
+   No prompts executed or AI baseline collected yet. Do not use this assistant's
+   project-informed answer as independent discovery evidence. Mentions, citations,
+   referral visits and qualified enquiries are different outcomes; record UNKNOWN
+   where source/privacy/attribution is unavailable. No recurring job activated.
+
+No rewrite of approved requirements, new metrics denominator or unapproved
+tracking script. Google selection and actual AI retrieval remain unverified.
+
+
+## 22. Readable public HTML — architecture proposal, 2026-12-01
+
+Status: design prepared for owner review, not implemented or activated.
+Goal: public service answers/metadata present in first HTTP response for people
+and fetchers without JavaScript, with unchanged React navigation/interaction.
+This improves extractability; it does not establish AI citations or rankings.
+
+### Verified constraints
+
+frontend/src/index.js uses createRoot and App providers; AuthProvider performs
+/api/auth/me on mount. PublicPage manages route metadata in an effect.
+Backend Studio already owns blog/sitemap/llms/dynamic pages; SPA routes return
+index.html. Existing static hosting intentionally keeps app routes independent
+of backend availability. Read-only production Nginx inspection on 2026-12-01
+confirms regex public services/about/how-it-works/faq routes use /index.html,
+while blog and sitemap/llms proxy to backend. Unknown paths use backend fallback.
+No hosting, route or release setting changed.
+
+### Options and recommendation
+
+| Option | Assessment |
+|---|---|
+| Build-time static rendering of existing public React components | Recommended proof: same content/components, static release artifact, no production Node service or backend content duplication. Requires deterministic server/browser initial tree and route-specific serving |
+| Request-time Node/React SSR | Feasible future option but adds production service, caching and operational dependencies; unnecessary for current versioned public copy |
+| Python copies of public page text/layout | Reject: duplicates React content and design; Studio remains owner of its current routes |
+| Bot-specific snapshots or no-script-only marketing copy | Reject: different crawler/user content or another text source would drift; serve the same public HTML to all clients |
+| Move whole application/framework | Defer: broad auth/booking/deployment migration not justified by this audit |
+
+### Proposed implementation contract
+
+1. First prove /services locally, then expand to exact allowlist /, /services,
+   /how-it-works, /about, /faq, /privacy-policy and /data-deletion. No generated
+   login/app/repair/admin/owner/user-specific pages. No new city routes.
+2. Add a build-only renderer using installed React 18 react-dom/server APIs and
+   shared public components/content/metadata. Reuse current tokens/assets.
+   Isolate browser-only dependencies behind explicit component/provider boundaries;
+   do not fake browser globals or run production auth/API/CMS calls during build.
+   Assess import graph/bundler compatibility in local proof before choosing a new
+   development dependency; no version/API from newer React docs assumed available.
+3. Share route metadata between renderer and PublicPage, including unique title,
+   description, canonical, site name and existing schema. Preserve latest owner
+   address/contact/snippet decisions from PR #98; no new entity/ratings claims.
+4. Use hydrateRoot only on explicitly marked pre-rendered public documents; use
+   createRoot for ordinary app shell. Initial server and client trees must match.
+   Initial auth/loading, theme selection, useId, lifecycle state, animations and
+   any year/time values require deterministic handling. Auth fetch/session
+   resolution remains client-side after initial parity; no session data embedded.
+   Do not suppress hydration warnings as a fix. Unknown-route fallback must not
+   hydrate a homepage tree as another route.
+5. Separate generic app-shell asset from the generated home document; protected
+   routes must never inherit cached public homepage HTML/metadata. Proposed output
+   paths inside existing frontend build: index.html (home), app-shell.html,
+   services/index.html and matching allowlisted directories. Include revision/
+   allowlist metadata only as build/deploy evidence, not product UI.
+6. Nginx explicit public-route rules should serve exact generated route documents
+   while app routes continue serving generic app-shell.html. Preserve exact-route,
+   slash/query/hash behavior deliberately, no accidental directory redirects or
+   route takeover. Static assets and existing Studio/proxy/real-404 handling remain.
+   Backend SPA fallback must remain compatible with generic shell path; assess
+   current FRONTEND_INDEX_HTML dependencies before selecting any config change.
+7. Update CI artifact creation/validation for required HTML outputs and both
+   release paths. A failed/missing route build fails closed before packaging.
+   No network fetch of production customer state. Generated HTML belongs in the
+   tested artifact, not hand-edited Git copies.
+
+### Gates and verification
+
+- Local proof: /services raw HTML has one H1, actual service/coverage answers,
+  unique canonical/title, working same-origin links and referenced assets with
+  JavaScript disabled. API/private content never captured.
+- Render parity: enabled JS hydrates without recoverable mismatch/duplicate UI;
+  theme/mobile/menu/FAQ/process/normal navigation work. Test signed-out/loading
+  and signed-in transitions without embedding auth state.
+- Route matrix: direct public/app URLs, hash links, trailing slash/query,
+  nested repair paths, Studio blog/page, sitemap/llms, unknown404 and API boundary.
+  No generic home snapshot leaks into protected/unknown routes.
+- Run applicable frontend tests/build/public browser/accessibility checks plus
+  backend route-contract and isolated Nginx routing tests for any changed path.
+- Staging deployment only after CI/merge authorization; verify raw HTML and
+  browser parity against actual Nginx before owner acceptance.
+- Production requires exact selected artifact, any backend/config dependency
+  separately identified, explicit approval, backup and coordinated rollback of
+  HTML/app-shell plus Nginx/backend fallback. Frontend-only symlink rollback does
+  not reverse Nginx changes: preserve prior config and tested restoration steps.
+
+### Proposed change locations (no files created by this design)
+
+Existing frontend/src/pages/public/ owns shared metadata/components; frontend/
+scripts/ owns build renderer; frontend/src/index.js owns startup boundary.
+Existing e2e/tests verify parity; existing workflows package tested build.
+Existing deployment docs/scripts gain route artifact/config preflight only after
+scope accepted. Studio backend modified only if a verified fallback dependency
+requires it; do not deploy unrelated integration backend.
+
+Next approval: implement local /services proof and document parity/build results,
+then decide broader route rollout. No live configuration or deploy implied.
+React references (general contract; app stays pinned React 18):
+https://react.dev/reference/react-dom/client/createRoot
+https://react.dev/reference/react-dom/client/hydrateRoot
+
+
+## 23. Real route integration and staged activation packet — 2026-12-01
+
+Owner authorised next local route verification and staging preparation.
+Local proof client now mounts real App instead of placeholder routes; SSR reuses
+AppFrame provider/chrome structure and exact public components. AppFrame extraction
+preserves normal App provider order/Toaster and all existing route definitions.
+App supports optional initialTheme for deterministic proof only; index.js still
+uses createRoot. No rollout switch enabled.
+
+### Artifact contract proposed for the real pipeline (not activated)
+
+- Keep all normal hashed JS/CSS/assets plus dedicated generic app-shell.html.
+  Seven public documents must include actual route body and metadata.
+- Generated root hydration marker must exactly identify route; generic shell
+  must have empty root/no marker and contain no public answer snapshot.
+- Add an artifact manifest with exact source SHA, route allowlist, document and
+  asset SHA-256 values, build mode (release versus local-proof) and format version.
+  Production preflight must reject local-proof markers, proof.js, synthetic API
+  fixtures and OS temporary paths. Current proof output is never releasable.
+- CI must validate nonempty/missing documents, one H1/title/canonical, safe paths,
+  scripts/CSS/image existence, anonymous markup and no credentials/customer data.
+  Corrupt/missing/mismatched SHA input must fail packaging, not fall back silently.
+- Existing tests.yml stages frontend/build, and deploy-staging.py validates
+  index/asset manifest before switching. Extend those existing gates, not a second
+  deployment system, after release-renderer design review. Oracle helper/scripts
+  must validate the same release contract before production approval.
+
+### Routing change proposal — not installed
+
+Existing public route regex always chooses generic index.html, so generated
+files alone are insufficient. First capture live staging config and release
+paths; production read-only Nginx snapshot is in section22. Prepared route intent:
+
+| Request | Required target |
+|---|---|
+| / | Generated home document |
+| /services, /about, /how-it-works, /faq, /privacy-policy, /data-deletion | Corresponding generated route document |
+| Public trailing slash | Deliberate canonical redirect, retaining query; test status/Location before selecting301/308 |
+| /login, /app, /app/..., /repairs, /repairs/..., /owner, /admin | Generic app-shell.html; never homepage HTML |
+| /api/... | Existing unchanged backend proxy/auth boundary |
+| /blog, /blog/..., sitemap.xml, llms.txt, Studio paths | Existing backend ownership |
+| Unknown URLs and missing static assets | Preserve verified real404 contract, never a public snapshot |
+
+Prototype server demonstrates exact route/document separation but is not an Nginx
+emulator. Before merge activating rendering, run isolated Nginx configuration/
+precedence tests covering exact/regex/named fallback, slash/case/query/encoded
+paths and assets. Update backend FRONTEND_INDEX_HTML fallback explicitly if needed
+to point at generic shell, without changing unrelated backend revision. No Nginx
+copy/paste into production from this conceptual table.
+
+### Staging activation sequence and rollback
+
+1. Finish release renderer/startup/manifest and isolated serving tests. Current
+   local proof remains outside normal artifact, not staging-ready by itself.
+2. Owner selects merge scope, CI passes exact head; normal staging CD may deploy
+   ordinary CSR changes, but does not activate HTML generation automatically yet.
+3. Obtain explicit approval for staging routing/config changes before changing
+   Nginx/environment. Capture existing frontend/backend/config hashes and backups;
+   verify release candidate assets and generic shell before switch.
+4. Deploy exact tested candidate and staged routing as a coordinated pair; nginx-t
+   before reload. Check raw HTML (JS off), all public metadata and direct/browser
+   hydration, anonymous/login/booking/auth-failure boundaries, themes/mobile,
+   Studio and unknown/API routing. No production data/provider sends.
+5. If a check fails, restore both prior release target and saved Nginx/fallback
+   configuration, test syntax/reload, then verify old pages/app/API/Studio health.
+   Existing symlink-only rollback does not restore Nginx; do not claim otherwise.
+6. Record exact frontend/backend and config/artifact fingerprints in existing
+   validation/tracker. Production remains separately approved with its own paired
+   rollback rehearsal/evidence. No migration, DNS/TLS or paid tool needed.
+
+Local real-route proof passed selected entry boundaries, not complete auth/payment/
+backend behavior. No implementation-ready production artifact or live config is
+claimed. Next engineering scope is release-artifact/startup integration plus
+isolated Nginx tests; then exact staging activation review.
+
+
+## 24. Compatible staging package — 2026-12-01
+
+The activation package refines section23's direct-root proposal: retain the
+ordinary CSR frontend at the release root, put the existing validated rendered
+component in frontend/public-html, and use the same release symlink/deployment
+helper. This makes a future merged package compatible with current Nginx until
+explicit configuration activation. It adds no memory or deployment framework.
+
+The activation preview switches Nginx's root to the nested component and keeps an
+exact parent /release.json target. FastAPI fallback selects nested app-shell.html.
+Existing TLS/API/Studio/payment/noindex ownership remains. Root selection, service
+fallback and release target require coordinated rollback under the existing lock.
+The helper's source/byte/inventory gate and active.json required-component flag
+prevent future incomplete packages with the updated installed helper. Installing
+it is a prerequisite; current installed behavior must not be assumed updated.
+See docs/STAGING_CD.md for the current contract and operator sequence. No live
+configuration, helper installation or activation is performed by this change.

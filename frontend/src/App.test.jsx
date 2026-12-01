@@ -105,7 +105,7 @@ test('repair destination is retained at the existing login boundary', async () =
 });
 
 
-test('homepage search preview leads with repair process while address stays visible but excluded from snippets', async () => {
+test('homepage search preview leads with repair process while visit contacts remain snippet eligible', async () => {
   mockUser = null;
   // Static branding metadata must be reused rather than duplicated on navigation.
   const siteName = document.createElement('meta');
@@ -116,9 +116,14 @@ test('homepage search preview leads with repair process while address stays visi
   expect(document.title).toBe('EV Charger Repair in Delhi NCR | RushX');
   expect(document.querySelector('meta[name="description"]').content).toBe('RushX assesses your EV charger, explains the proposed repair and keeps you informed through inspection, approval, testing and return.');
   const address = container.querySelector('[aria-labelledby="coverage-heading"]');
-  expect(address.hasAttribute('data-nosnippet')).toBe(true);
+  expect(address.hasAttribute('data-nosnippet')).toBe(false);
+  expect(address.querySelector('a[href="tel:+918528077908"]').textContent).toBe('+91 85280 77908');
+  const contactChat = address.querySelector('a[href^="https://wa.me/918528077908"]');
+  expect(contactChat.target).toBe('_blank');
+  expect(contactChat.rel).toContain('noopener');
   expect(address.textContent).toContain('C-29/184');
-  expect(address.textContent).toContain('Jamia Nagar');
+  expect(address.textContent).toContain('C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025.');
+  expect(address.textContent).not.toContain('Jamia Nagar');
   const summary = container.querySelector('[aria-label="Repair process at a glance"]');
   expect([...summary.querySelectorAll('li')].map(x => x.textContent)).toEqual(['Assessment', 'Quotation & approval', 'Repair & testing', 'Return']);
   expect(container.querySelector('.rx-story-next a[href="/how-it-works"]').textContent).toContain('See how it works');

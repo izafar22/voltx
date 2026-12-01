@@ -166,3 +166,18 @@ Publication gate: owner approves exact revisions and FAQ/page placement, then
 implement through existing components/Studio as appropriate with relevant checks.
 Keep protected booking/auth routes unchanged, preserve image disclosures, do not
 turn this review packet into a live page or schema claim without that approval.
+
+
+## Technical review priority — 2026-12-01
+
+Select existing EB01 draft for next owner technical review, before a new city
+article or publisher pitch. Review exact checklist (brand/model, symptoms, existing
+messages/photos, locality), assessment/quotation approval order, repair-feasibility
+qualifications and whether any requested information should be optional. No
+DIY electrical testing added. Owner is the nominated reviewer; no approval assumed.
+
+When accepted, implement via existing Studio/public architecture with a distinct
+informational page role and natural /services and /how-it-works links. Preserve
+transactional city intent on /services; do not publish copied city variants.
+Current address wording in any publication must follow the owner's newest display
+decision, not the older EB03 review draft. Genuine case/images still deferred.

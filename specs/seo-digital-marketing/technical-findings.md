@@ -92,3 +92,48 @@ CSS/JS critical path and actual delivered cache headers remain hypotheses to tes
 No font removed, preloaded, self-hosted or deployment/header setting changed.
 This advances source diagnosis while T006 repeat independence is unresolved; T017
 implementation remains PLANNED. Existing app visual/theme/accessibility gates apply.
+
+
+## AEO/GEO access and identity audit — 2026-12-01
+
+Public HTTPS GET samples: /robots.txt, /llms.txt, /sitemap.xml, /, /services,
+/how-it-works, /faq, /about and /blog all 200. No sampled X-Robots-Tag header.
+robots.txt wildcard group allows public routes and excludes signed-in/API routes;
+no specific OAI-SearchBot/GPTBot blocks. This is published permission evidence,
+not proof of real crawler visits, WAF/CDN allowance, indexing or recommendations.
+Do not weaken protected routes. Search crawler access and model-training choices
+are separate; no policy changes selected.
+
+Live sitemap parsed: 16 URLs (new sample, not historical baseline rewrite).
+llms.txt is readable, identifies RushX, Delhi/NCR, feasibility/approval limits,
+contact and canonical service/process links. It includes current Studio posts/
+guides, including vehicle comparison and broader charging subjects. Those are
+existing content, not owner-reviewed repair evidence or new publication in this
+audit. llms.txt availability alone is not an AI indexing/ranking guarantee.
+
+Main SPA sample initial HTML: 1,403 characters, no H1 or substantive service
+body; same homepage fallback title across sampled routes, one WebSite JSON-LD
+node naming RushX/root URL. Blog sample initial HTML has Blog H1 and body.
+Potential gap: non-JavaScript retrieval may miss main answers/location coverage,
+while route-specific metadata depends on rendering. Google has previously shown
+rendered home/services crawl success: no assertion that Google cannot index.
+No non-Google crawler's JavaScript capability or actual ingestion tested.
+
+Identity: site WebSite name RushX/production URL consistent with selected brand.
+No LocalBusiness schema observed in sampled initial HTML; absence alone is not
+proof of ranking loss or reason to fabricate entity claims. GBP saved name rushx
+versus owner-confirmed Care Services sign is unresolved. Latest shorter website
+address/contact/no-exclusion changes are PR #98, not deployed evidence.
+
+Prioritise a scoped rendering design/experiment for existing public routes,
+reusing Studio/FastAPI/React route ownership, before choosing SSR/prerender
+implementation. Must preserve app/auth/API behavior, route canonicals, real 404s,
+content parity and deployment separation. No bot-only different copy/cloaking or
+new site/harness. Proposed change requires exact design acceptance and tests.
+
+Official sources reviewed:
+- https://developers.google.com/search/docs/appearance/ai-features
+  (foundational SEO applies; no special additional AI optimisation required).
+- https://developers.openai.com/api/docs/bots
+  (OAI-SearchBot search discovery versus GPTBot training controls).
+No special schema, paid AEO tool or llms.txt rewrite selected.

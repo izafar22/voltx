@@ -52,6 +52,21 @@ jobs:
       - run: corepack enable && cd frontend && yarn install --frozen-lockfile
       - run: cd frontend && CI=true yarn test --watchAll=false --runInBand
       - run: cd frontend && yarn build
+      - name: Validate isolated public HTML candidate
+        run: |
+          node frontend/scripts/build-public-html-candidate.cjs --ci-check
+          node --test frontend/scripts/public-html-artifact.test.cjs frontend/scripts/prepare-public-html-staging.test.cjs frontend/scripts/package-staging-public-html.test.cjs
+          sudo apt-get update -qq
+          sudo apt-get install -y nginx-core
+          node frontend/scripts/test-public-html-nginx.cjs
+        env:
+          CI: 'true'
+      - name: Upload public HTML review candidate (not deployed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-html-review-${{ github.sha }}
+          path: ${{ runner.temp }}/public-html-review.tar.gz
+          if-no-files-found: error
       - name: Public education browser checks
         run: |
           cd frontend/e2e
@@ -80,11 +95,13 @@ jobs:
         run: |
           mkdir -p staging-release/frontend
           cp -a frontend/build/. staging-release/frontend/
+          node frontend/scripts/package-staging-public-html.cjs staging-release/frontend
           git archive HEAD backend | tar -x -C staging-release
           python -m pip freeze > staging-release/requirements.lock
           python - <<'PY'
           import json, os, pathlib
           metadata = dict(sha=os.environ["GITHUB_SHA"], branch="repair-mvp",
+                          public_html=dict(format=1, directory="public-html", source_sha=os.environ["GITHUB_SHA"]),
                           run_number=int(os.environ["GITHUB_RUN_NUMBER"]),
                           run_url=os.environ["GITHUB_SERVER_URL"] + "/" + os.environ["GITHUB_REPOSITORY"] + "/actions/runs/" + os.environ["GITHUB_RUN_ID"])
           pathlib.Path("staging-release/release.json").write_text(json.dumps(metadata) + "\n")

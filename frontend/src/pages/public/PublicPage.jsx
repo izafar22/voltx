@@ -9,7 +9,7 @@ import {
   RepairLink,
 } from "./storytelling/StoryPages";
 import { ThemeToggle } from "../../components/ThemeToggle";
-import WhatsAppChatLink from "../../components/WhatsAppChatLink";
+import WhatsAppChatLink, { WHATSAPP_CHAT_URL } from "../../components/WhatsAppChatLink";
 import { Logo } from "../../components/Logo";
 import { useAuth } from "../../context/AuthContext";
 import { homeFor } from "../../components/ProtectedRoute";
@@ -17,42 +17,14 @@ import { FAQ } from "../../components/patterns/RepairPatterns";
 import { faqs } from "./content";
 import { DataDeletion, PrivacyPolicy } from "./PolicyPages";
 import "./PublicPage.css";
+import { publicPageMeta as meta } from "./metadata";
 const nav = [
   ["/services", "Services"],
   ["/how-it-works", "How it works"],
   ["/about", "About"],
   ["/faq", "FAQ"],
 ];
-const meta = {
-  "/": [
-    "EV Charger Repair in Delhi NCR",
-    "RushX assesses your EV charger, explains the proposed repair and keeps you informed through inspection, approval, testing and return.",
-  ],
-  "/services": [
-    "EV Charger Repair in Delhi NCR",
-    "Charger repair for e-rickshaws, electric scooters, cars and trucks in Delhi NCR. Inspection, repair approval and free pickup arranged with RushX.",
-  ],
-  "/how-it-works": [
-    "How EV charger repair works in Delhi NCR",
-    "Follow RushX's transparent EV charger repair system in Delhi NCR: inspection acceptance, diagnosis, estimate approval, testing, payment and return milestones.",
-  ],
-  "/about": [
-    "About our repair-first mission",
-    "Meet RushX, an independent multi-brand EV charger repair enquiry and electronics service. Repair when possible. Replace when necessary.",
-  ],
-  "/faq": [
-    "Repair questions, answered",
-    "Learn about RushX repair eligibility, coverage, courier enquiries, quotations and service terms before requesting an assessment.",
-  ],
-  "/privacy-policy": [
-    "Privacy Policy",
-    "Learn how RushX handles information used for accounts, charger repairs, service updates and support requests.",
-  ],
-  "/data-deletion": [
-    "Data-deletion Instructions",
-    "Learn how to ask RushX to review or delete information associated with your account or charger repair.",
-  ],
-};
+
 const normalizePublicPath = (value) => {
   let decoded = value;
   try {
@@ -202,15 +174,19 @@ export default function PublicPage() {
           <section
             className="rx-story-coverage"
             aria-labelledby="coverage-heading"
-            data-nosnippet=""
           >
             <h2 id="coverage-heading">Visit RushX or arrange pickup</h2>
             <p>
-              Visit RushX: C-29/184, behind Zakir Nagar Post Office, Jamia Nagar,
-              New Delhi 110025. Shop open every day, 8 am–10 pm. Online enquiries
+              Visit RushX: C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025. Shop open every day, 8 am–10 pm. Online enquiries
               can be submitted 24/7. Free pickup within Delhi NCR; timing and
               equipment arrangements are confirmed with you. Return arrangements
               and any related charges are confirmed separately.
+            </p>
+            <p>
+              Call <a href="tel:+918528077908">+91 85280 77908</a> or{' '}
+              <a href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener noreferrer">
+                chat with RushX on WhatsApp (opens a new tab)
+              </a> to discuss your charger fault or arrange pickup.
             </p>
           </section>
           <p className="rx-story-global-note">

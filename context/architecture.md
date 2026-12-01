@@ -88,3 +88,64 @@ button payload below Meta's 128-character limit and rejects alternate textual en
 `whatsapp_service.py` adds default-off actionable estimate templates, compact HMAC-bound quick-reply payloads, a signed-webhook `whatsapp_action_inbox`, and worker-side revision-fenced approval/decline transitions. The worker revalidates the originating outbound message, current consent/phone, estimate fingerprint, expiry and repair state before changing the repair. Web and WhatsApp decisions share an audit shape. A separate default-off gate selects a reviewed HTTPS merchant-QR image-header template only for a verified positive balance; the existing text template remains the fallback. New indexes are declared in the read-only lifecycle readiness plan. This branch does not submit Meta templates, change runtime configuration, send messages or deploy.
 
 Phone replacement and WhatsApp decision commit share a short user-document identity lease. The worker acquires and refreshes the lease only for the current phone generation before the repair CAS; phone-link completion requires that no live decision lease exists. This storage fence prevents an old-phone action from committing across a concurrent phone replacement without requiring a cross-document transaction. An expired lease is recoverable after a worker interruption.
+
+
+2026-12-01 local normal-bundle artifact candidate: seven public HTML documents and
+separate empty app shell generated outside frontend/build. Normal startup now
+validates explicit public route markers before hydration; unmarked builds retain
+createRoot. Manifest inventory/checksums, metadata/reference checks and negative
+tests implemented. SVG manifest loader fixes invalid logo URL caught by validator.
+21 frontend suites/225 tests, normal build and8 artifact tests pass. Normal hashed
+bundle browser check passed synthetic account resolution, logo load, theme toggle
+and public navigation without captured errors/warnings. Local candidate records
+dirty source state; release mode rejects it. CI/CD/Nginx activation and coordinated
+rollback remain open. No live change or merge. See SEO validation and proof README.
+
+
+2026-12-01 CI public-HTML gate prepared: existing Tests workflow now generates an
+isolated candidate after the normal build, requires clean checkout/exact GITHUB_SHA,
+runs artifact regressions and disposable loopback Nginx routing checks, then uploads
+a separate review tarball. Staging packaging still copies ordinary frontend/build;
+no candidate activation or installed helper/config change. Routing fixture covers
+seven public pages, queries, slash redirects, empty private shells, static files,
+URI-preserving API/Studio proxy and unknown404. It is an isolated proposed contract,
+not the current live Nginx configuration. Local candidate regeneration and8 artifact
+tests pass; syntax/diff checks pass. Mac has no Nginx and Docker daemon is unavailable,
+so actual Nginx execution is delegated to disposable CI and remains pending.
+Next: inspect exact-head CI, reconcile proposed route fixture with current staging
+configuration, prepare paired config/artifact rollback and obtain activation review.
+
+
+2026-12-01 staging activation packet preparation: previous PR head4bf0a9c passed
+push CI46681350896 and PR CI46681372662 (PR archive uses synthetic merge SHA).
+Fresh read-only staging check finds frontend/backend8646215, backend active PID166406;
+no release/config change. Offline preparer validates clean CI artifact/source,
+patches only known public/app routing and writes fingerprinted before/proposed
+configs to OS temporary storage. Actual4bf0a9c push artifact and fresh snapshot
+rehearsal passed; seven configuration regressions pass. Shared public-location
+builder now canonicalises encoded public URLs without rejecting encoded Studio
+paths globally. Updated isolated Nginx tests await new exact-head CI.
+
+Existing STAGING_CD runbook now specifies paired release/config/fallback rollback,
+existing deployment lock, drift checks and failure acceptance. Critical activation
+prerequisite: existing CD packaging/helper must enforce the compatible public HTML
+contract for future deployments, and FastAPI FRONTEND_INDEX_HTML must select the
+generic shell. Review archives are not deployment releases. Full Nginx include/
+backend/live rollback rehearsal and owner configuration approval remain required.
+
+
+2026-12-01 compatible staging package/helper implementation (not installed):
+existing mainline packaging retains the normal CSR frontend root and adds the
+validated candidate at frontend/public-html. Updated existing Python helper
+checks contract/source/clean flag/routes/inventory/checksums before installation
+or switching. Successful compatible releases persist public_html_required in
+existing active.json; future missing/legacy components are rejected. Failed
+candidate recovery preserves the previous release and guard; no new lock/service.
+Activation preview now selects the nested root with parent release.json exception,
+and nested generic shell for FastAPI fallback. Earlier direct-root proposal is
+superseded; standalone review archives are still not deployment releases.
+Local7 deployment tests (including7 negative subcases) and19 Node artifact/config/
+packaging tests pass; historical clean4bf0a9c CI artifact packaged and accepted by
+VM validator locally. Updated CI includes nested Nginx/VM validator interoperability.
+Exact-head CI pending; helper installation, actual full config checks, paired live
+failure rehearsal and owner activation approval remain. No live config/deploy.

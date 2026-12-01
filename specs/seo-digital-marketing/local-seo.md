@@ -345,3 +345,66 @@ account should intentionally use only the verified shop before duplicate cleanup
 No location source, campaign, budget, link or profile changed; duplicate removal
 remains deferred and requires exact-target approval. Advertiser verification UI
 shows a 28 December 2026 deadline; no identity documents submitted.
+
+
+## Fresh verified-shop audit — 2026-12-01
+
+Read-only Business Profile Manager inspection under owner-designated account
+confirms two RushX entries: verified New Delhi shop and unverified service-area
+entry. Owner previously confirmed same business. No deletion/merge or new listing.
+
+Verified shop information panel currently shows:
+- Phone 085280 77908: Pending, with delayed-review/contact-support notice.
+- Chat https://wa.me/918528077908: same Pending notice.
+- Website https://evchargerrepair.in/: saved correctly.
+- Service area: Add (no saved areas displayed).
+- Hours Monday–Sunday 08:00–22:00: saved, no hours-pending notice.
+- Name rushx; category Electronics repair shop.
+- Saved location still contains Jamia Nagar; owner website-display shortening
+  did not authorise a Business Profile address edit.
+
+No field editor Save, support submission, verification or profile mutation
+performed. Prior signage and Ads-dependency gaps remain unresolved; no current
+photographic evidence or matched RUSH–India asset identity supplied.
+
+Action packet: preserve verified entry and pending edits. Existing support draft
+above remains appropriate; confirm number control and original submission date
+(if known), then authorise in-product Google Business Profile Support submission
+for the phone/chat delay. Do not assert an unverified elapsed duration.
+
+Exact proposed service-area scope for the owner-selected city tranche: Delhi,
+Noida, Greater Noida, Faridabad and Gurugram, using only Google's matching locality
+choices. No India-wide label or additional premises. Ghaziabad in older proposal
+is not selected in this narrower packet. Before Save confirm current signage/
+real-world hybrid eligibility and selectable boundary coverage. Profile save
+requires explicit owner authorisation; changing service areas does not establish
+city Maps ranking. Google guidance rechecked:
+https://support.google.com/business/answer/9157481
+
+Public directory searches for RushX/domain/phone did not verify an exact entry
+through available provider. Justdial lookup robots-blocked, IndiaMART exact RushX
+entry not established. Status UNKNOWN, not ABSENT; account-owner listing lookup
+is the next check before proposing creation. No automated submissions.
+
+
+## Authorised contact-support attempt — 2026-12-01
+
+Owner confirms control of public phone/WhatsApp and current signage Care Services
+(RushX sign not installed). Owner explicitly authorised Google support request.
+Official delayed-edit troubleshooter selected the verified shop, then reported
+phone edit Rejected (old value unset), despite manager Business information still
+showing delayed Pending. Both observations retained; rejection date/reason unknown.
+WhatsApp was not listed in the troubleshooter's edit selector.
+
+Tool directs to Submit India phone number appeal form. Correct owner-designated
+account selected; known public business/email/phone/website and exact verified
+profile URL prepared. No submission/case confirmation. Required prior-phone-review
+request question remains unanswered: account says no matching past cases, which
+does not prove the owner never submitted one. Ask owner before selecting answer.
+Form also asks whether entire profile and phone comply with guidelines. Selected
+No because current signage/name consistency is unresolved; do not certify Yes or
+change branding to manufacture eligibility. No matching support history, case IDs,
+private session URLs or evidence files committed. Form preserved for continuation.
+No profile edit, appeal submission, attachment upload or WhatsApp support request
+completed. Next: owner confirms prior appeal history; proceed truthfully if form
+allows, otherwise seek support route that accepts explanatory context.

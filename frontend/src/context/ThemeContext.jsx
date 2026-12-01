@@ -9,6 +9,7 @@ import {
 const ThemeContext = createContext();
 const validTheme = (value) => value === "light" || value === "dark";
 const systemTheme = () =>
+  typeof window !== "undefined" &&
   typeof window.matchMedia === "function" &&
   window.matchMedia("(prefers-color-scheme: dark)").matches
     ? "dark"
@@ -27,15 +28,27 @@ export const ThemeProvider = ({
   children,
   theme: controlledTheme,
   onThemeChange,
+  initialTheme,
 }) => {
-  const [preference, setPreference] = useState(preferredTheme);
+  // Optional deterministic first render for pre-rendered public HTML.
+  // Normal application callers omit initialTheme and retain existing behaviour.
+  const [preference, setPreference] = useState(() =>
+    validTheme(initialTheme) ? initialTheme : preferredTheme(),
+  );
+  const [preferenceReady, setPreferenceReady] = useState(!validTheme(initialTheme));
   const theme = validTheme(controlledTheme) ? controlledTheme : preference;
   const setTheme = (value) => {
     if (!validTheme(value)) return;
     setPreference(value);
     onThemeChange?.(value);
   };
-  useLayoutEffect(() => {
+  const useBrowserLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+  useBrowserLayoutEffect(() => {
+    if (!preferenceReady) {
+      setPreference(preferredTheme());
+      setPreferenceReady(true);
+      return;
+    }
     document.documentElement.classList.toggle("dark", theme === "dark");
     document.documentElement.style.colorScheme = theme;
     try {
@@ -43,7 +56,7 @@ export const ThemeProvider = ({
     } catch {
       /* Theme still works without persistence. */
     }
-  }, [theme]);
+  }, [theme, preferenceReady]);
   useEffect(() => {
     const sync = (event) => {
       if (event.key === "rushx-theme")

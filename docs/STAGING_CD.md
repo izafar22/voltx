@@ -1,5 +1,12 @@
 # Automatic staging deployment
 
+Current public HTML source status (2026-12-01, unmerged PR #98): mainline packaging
+now includes a validated `frontend/public-html/` component beside the unchanged
+CSR root. The helper source validates its bytes/source and persists a required-
+component guard in existing active.json after success. It is not installed on the
+VM yet. Current live routing/fallback remain unchanged. Earlier dated candidate
+paragraphs below describe checkpoints superseded by this packaging integration.
+
 Activated and verified on 2026-11-18. Run [44178531783](https://github.com/izafar22/voltx/actions/runs/44178531783) passed CI and deployed both components at `49acf600cddc29cf2caadd0d81cf25813b897b13` on retry. Its first attempt exposed an Nginx traversal permission failure and verified restoration of both previous components. The installed helper correction publishes frontend assets under the Nginx webroot. Read-only SSH independently confirmed both active revisions and an active backend after the retry.
 
 The `deploy-staging` job in `.github/workflows/tests.yml` follows the successful `test` job for pushes to `repair-mvp`. It deploys both components from that run's artifact. PR CI runs do not deploy.
@@ -39,3 +46,129 @@ GitHub job failures and the workflow summary report the deployment outcome. Enab
 - Rehearse a failed release on the staging VM and verify both previous revisions are restored.
 
 Implementation and live activation are separate checkpoints. Record the successful GitHub deployment run and any outstanding live checks in `context/progress-tracker.md`.
+
+
+## Public HTML candidate gate (2026-12-01, PR #98)
+
+Tests now separately generates and checks a public HTML review candidate and a
+disposable Nginx routing fixture. It uploads public-html-review-<SHA>; that artifact
+is **not** consumed by deploy-staging. Existing staging-release-<SHA> still packages
+frontend/build with its unmarked client-rendered index. No installed helper or
+live Nginx configuration is changed. Candidate serving requires a separately
+reviewed artifact/configuration activation and coordinated rollback; see SEO design
+section23 and frontend/scripts/public-html-proof/README.md. Exact-head CI evidence
+must be checked before treating the new gate as verified.
+
+Candidate gate verified in run46633147151 at93faff3: exact-source generation,
+8 artifact tests and isolated Nginx checks passed; separate review archive uploaded.
+Staging deployment skipped. No live configuration or candidate activation occurred.
+
+
+## Public HTML paired activation review packet (prepared, not activated)
+
+Use `frontend/scripts/prepare-public-html-staging.cjs` with an extracted clean
+CI candidate, a fresh local copy of the staging site configuration and its expected
+source SHA. It validates the artifact, rejects unexpected or already patched
+configuration, and writes before/proposed configs plus fingerprinted `review.json`
+to a unique OS temporary directory. It performs no live operation. A PR run may
+build a synthetic merge SHA; use the manifest's actual source, not an assumed PR
+head. Run46681350896 supplied the exact push-head4bf0a9c review candidate used in
+the 2026-12-01 packet rehearsal. Its review artifact is not a deployment release.
+
+The proposed patch selects the nested public-html root, adds exact public
+locations/canonical slash redirects and changes the two known app fallback rules
+to app-shell.html. An exact /release.json exception still reads the parent release
+metadata. The root CSR build remains intact for pre-activation compatibility. Raw public paths
+normalised by Nginx redirect to the canonical spelling before hydration; encoded
+Studio paths remain owned by the backend. Existing TLS, API forwarding, noindex,
+payment alias, blocked docs and Studio proxy snippets remain in the snapshot.
+Full included-configuration validation and actual backend tests are still needed.
+
+Before any approved activation, complete these implementation prerequisites:
+
+1. Review and install the updated existing staging helper before activation;
+   its source and CI package integration now validate the public HTML contract. Every subsequent CD
+   release must contain all public documents and the generic shell; otherwise
+   persistent Nginx rules would break the next ordinary CSR deployment. Do not
+   manually substitute the review tarball into the existing deployment command.
+2. Account for `FRONTEND_INDEX_HTML` in the actual running backend. Select
+   `/var/www/rushx-staging/staging/public-html/app-shell.html` for the FastAPI fallback and
+   restart through the reviewed existing service mechanism. Securely preserve its
+   previous value/absence; do not dump the full environment into logs or Git.
+3. Use the existing `/opt/rushx-staging/cd/deploy.lock` to serialize the whole
+   config/artifact transition with CD, without invoking the helper recursively
+   while holding its lock. Define one owner for lock acquisition and switching.
+   No second deployment service or lock architecture is proposed.
+
+The authorised operator's activation transaction must capture the current release
+symlink, backend working directory/drop-in and fallback selection, resolved Nginx
+site target/bytes/mode, included snippet fingerprints and active release metadata.
+Keep backups outside the webroot with restricted access. Re-read/compare snapshot
+fingerprints immediately before mutation and stop on drift. Validate candidate
+assets and all shell/documents first. Stage the proposed config; run `nginx -t`
+against a full configuration with the current includes. Switch the tested artifact,
+fallback selection and Nginx configuration under the existing lock, then reload
+and run HTTP/browser checks. These are sequential changes, not an atomic switch;
+a bounded staging interruption must be planned. Preserve backend revision unless
+an approved exact tested pair requires changing it.
+
+On failure, while holding the same lock, restore the prior symlink, Nginx site
+bytes/mode/target, fallback selection and any changed backend service drop-in.
+Test Nginx syntax before reload; restart the backend only as required by restored
+configuration. Check original home/services/login/app/API/Studio responses,
+noindex, actual service state and release metadata before reporting rollback.
+Restore active metadata only after recovery verifies. A recovery failure requires
+operator intervention and must not be reported as success. Never prune either
+side of the rollback pair during this operation. Database/provider effects remain
+outside this frontend/configuration rollback.
+
+Acceptance must cover raw seven-page HTML/canonicals, query/slash/encoded paths,
+missing assets/unknown404, generic login/booking shells, synthetic/real approved
+auth boundaries, theme/mobile hydration, API URI/auth, Studio content and noindex.
+Then exercise a deliberately failed staging candidate and verify the entire prior
+pair recovers. The offline packet and isolated Nginx tests do not constitute that
+live rehearsal. Owner approval is still required for configuration activation.
+
+
+### Compatible package and helper contract
+
+`package-staging-public-html.cjs` copies the validated clean/exact-SHA component
+into the existing release frontend/public-html directory. It requires the root
+index bytes to match the candidate's original generic app shell and leaves that
+root untouched. CI release.json declares public_html format1, directory public-html
+and source_sha. This component remains anonymous build output, not a separate
+release archive or deployment service. Standalone review archives stay ineligible
+for the existing deployment command.
+
+The existing Python helper verifies the declared contract, source SHA/clean flag,
+seven-route allowlist, required documents, exact file inventory and every SHA256
+before dependency installation or any switch. CI performs semantic HTML checks;
+the VM needs no Node/rendering process. Legacy releases are accepted only while
+active.json has neither a public_html descriptor nor a public_html_required guard; a successful compatible deployment
+persists that guard so subsequent incomplete/legacy candidates fail before switch.
+This monotonic capability guard does not change Nginx or activate rendering.
+An earlier compatible descriptor also requires the component, covering packages
+previously deployed by the legacy helper. Installed legacy helpers do not enforce it, so helper installation is mandatory
+before any configuration activation. Keep rollback releases intact; automatic
+recovery restores the prior release and metadata/guard state.
+
+Local tests cover failed compatible-candidate recovery/retry, retained guard,
+legacy downgrade rejection before dependency install, missing shell, dirty/wrong
+source, tampering, extra files and symlinks. The isolated Nginx test now serves the
+nested packaged component and parent release.json. A real historical clean CI
+artifact was locally packaged and accepted by the updated VM validator. These
+checks do not establish an installed helper or live paired configuration rollback.
+
+
+### Helper-only upgrade procedure (requires approved operator action)
+
+The installed helper hash observed read-only on 2026-12-01 matches the old
+repair-mvp helper (see SEO validation). Upgrade only the reviewed
+`/usr/local/sbin/deploy-staging.py` under the existing deployment lock: save its
+bytes/owner/mode in a root-only backup, verify the selected source commit/hash,
+syntax-check the candidate, install root-owned mode0755 through an atomic sibling
+rename, and verify the installed fingerprint. Retain the backup for recovery.
+Do not rerun install-staging-cd.sh for a helper-only upgrade: it also rewrites
+SSH authorized_keys, sudoers and staging-cd.env. Existing key, dispatcher,
+permissions and environment selection should remain intact during this upgrade.
+No installer, helper upgrade or source deployment is performed by this PR.

@@ -148,3 +148,217 @@ identity and rendered homepage/process link verified. Backend remains active at
 0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1, PID 143931. Previous frontend
 f3bff3f retained for rollback. See existing SEO validation/tasks checkpoint.
 Google recrawl/snippet selection and acquisition outcomes remain unverified.
+
+## 2026-11-30 — visit contacts and legitimate link evaluation
+
+Owner selected public call/WhatsApp links in the existing visit section.
+feature/visit-contact-links reuses the existing chat URL and public number,
+retaining data-nosnippet and process-led metadata. SEO-T016 initial legitimate
+link/citation evaluation is in the existing SEO spec's backlink-strategy.md;
+actual backlink inventory and placements remain unverified. No outreach,
+submissions, paid tools, merge or deployment authorised in this tranche.
+
+
+## 2026-12-01 — three-city acquisition checkpoint
+
+Owner reaffirmed Noida/Faridabad/Gurugram organic objective. Existing SEO design
+section 20 sequences measurement, listing/contact verification, genuine link
+opportunities and approved content. GSC Links report inspected read-only; no
+external-link inventory available in displayed sections. No city ranks inferred.
+Services/FAQ already covers actual pickup cities; no cloned city pages added.
+PR #98 contact-link CI passed before documentation follow-up; no merge/deploy.
+
+
+2026-12-01 owner-selected address display: shorten the full public address in
+the visit section and matching FAQ to “C-29/184, behind Zakir Nagar Post Office,
+New Delhi Delhi 110025.” Preserve data-nosnippet and existing contacts/hours. This is
+website display wording, not a shop relocation or Business Profile edit.
+Implemented within PR #98; merge/deployment remain separately gated.
+
+
+2026-12-01 subsequent owner override: remove data-nosnippet from visit/contact
+section, making its content eligible for Google snippets again. Corrected full
+address: C-29/184, behind Zakir Nagar Post Office, New Delhi Delhi 110025.
+This supersedes earlier exclusion acceptance for this section; process-led
+metadata remains. Google selects final wording. No Business Profile edit.
+
+
+## 2026-12-01 — local acquisition execution packet
+
+Fresh GBP read-only check confirms delayed phone/chat and empty service areas;
+saved daily hours correct. Existing SEO local-seo.md contains exact five-city
+proposal and support-preparation gates. Rank protocol has a reproducible manual
+pilot proposal and unactivated tool candidate; local observer/provider validation
+needed. Existing backlink strategy adds two named EV editorial candidates and
+unsent pitch; EB01 is next technical-review draft. Directory existence unverified
+after inconclusive/blocked lookups. No new live changes or completed city ranks.
+
+
+2026-12-01 authorised support attempt: Google troubleshooter reports phone
+Rejected while manager still shows Pending. India phone appeal prepared, not
+submitted; prior-review history required and profile compliance not certified
+because Care Services signage remains. Exact continuation in SEO local-seo and
+validation. No contact approval or support-case creation claimed.
+
+
+2026-12-01 AEO/GEO audit: existing public crawler endpoints reachable; wildcard
+robots policy allows public content. Main SPA initial HTML lacks service answers,
+while blog is server-rendered. Potential non-JS retrieval limitation, not proof
+of Google rendering failure. Existing SEO technical-findings/design section 21
+records audit and ordered rendering/content/identity/reference/measurement work.
+No code, crawler policy, live account, new metric automation or deployment change.
+
+
+2026-12-01 readable-public-HTML design: existing SEO design section 22 recommends
+a local build-time /services rendering proof reusing React components, deterministic
+hydration and separate generic app shell. Live Nginx public-route fallback inspected
+read-only; configuration/rollback dependency explicitly included. No renderer,
+startup, application, server configuration or release change implemented. T011
+design prepared; T017 local proof awaits exact scope acceptance. Documentation
+diff check passed; unchanged application tests not rerun for this design.
+
+
+2026-12-01 owner-authorised local rendering proof: /services body generates
+readable HTML from ServicesStory and shared metadata; HTTP checks and local
+browser hydration complete without captured errors. Existing 210 frontend tests
+and normal build pass. Prototype isolated outside deployment pipeline; full public
+shell/theme/auth and cross-page parity remain open (not deployment-ready).
+See existing SEO validation and frontend/scripts/public-html-proof/README.md.
+No hosting/backend/startup change or production deployment.
+
+
+2026-12-01 full local public-shell proof: seven routes now share actual PublicPage
+and providers, with synthetic loopback auth only. Anonymous HTML, delayed account
+transition, theme restoration/toggle, mobile menu/FAQ and direct lifecycle controls
+verified locally; 211 frontend tests/build pass. Optional deterministic theme
+initialisation added, normal startup unchanged. Existing SEO validation records
+remaining protected-route, routing/artifact and deployment gates. No live change.
+
+
+2026-12-01 real-app local integration: shared AppFrame preserves actual providers/
+Toaster; proof client mounts real App. Public hydration, signed-out booking/login,
+client-only shell reload, synthetic customer form entry and503 retry boundary
+verified. 211 frontend tests/normal build and proof HTTP checks pass. Prototype
+compiler env error fixed locally; no secrets inherited. SEO design section23
+contains artifact/routing/coordinated rollback plan. Normal pipeline still CSR;
+no live routing/environment/deploy change. Release activation implementation open.
+
+
+2026-12-01 local normal-bundle artifact candidate: seven public HTML documents and
+separate empty app shell generated outside frontend/build. Normal startup now
+validates explicit public route markers before hydration; unmarked builds retain
+createRoot. Manifest inventory/checksums, metadata/reference checks and negative
+tests implemented. SVG manifest loader fixes invalid logo URL caught by validator.
+21 frontend suites/225 tests, normal build and8 artifact tests pass. Normal hashed
+bundle browser check passed synthetic account resolution, logo load, theme toggle
+and public navigation without captured errors/warnings. Local candidate records
+dirty source state; release mode rejects it. CI/CD/Nginx activation and coordinated
+rollback remain open. No live change or merge. See SEO validation and proof README.
+
+
+2026-12-01 CI public-HTML gate prepared: existing Tests workflow now generates an
+isolated candidate after the normal build, requires clean checkout/exact GITHUB_SHA,
+runs artifact regressions and disposable loopback Nginx routing checks, then uploads
+a separate review tarball. Staging packaging still copies ordinary frontend/build;
+no candidate activation or installed helper/config change. Routing fixture covers
+seven public pages, queries, slash redirects, empty private shells, static files,
+URI-preserving API/Studio proxy and unknown404. It is an isolated proposed contract,
+not the current live Nginx configuration. Local candidate regeneration and8 artifact
+tests pass; syntax/diff checks pass. Mac has no Nginx and Docker daemon is unavailable,
+so actual Nginx execution is delegated to disposable CI and remains pending.
+Next: inspect exact-head CI, reconcile proposed route fixture with current staging
+configuration, prepare paired config/artifact rollback and obtain activation review.
+
+
+2026-12-01 CI evidence: run46633147151 passed for implementation head
+93faff3b93b638f61fbae8d018d80459e4dafac7. Frontend21 suites/225 tests,
+8 artifact regressions, normal build, isolated Nginx routing and existing backend,
+public browser and Storybook gates passed. Review archive uploaded separately;
+deploy-staging skipped. No live activation. This evidence identifies the tested
+implementation SHA; later documentation-only commits have their own CI status.
+https://github.com/izafar22/voltx/actions/runs/46633147151
+
+Read-only current staging site inspection confirms root
+/var/www/rushx-staging/staging, public regex fallback to index.html, API prefix
+proxy preserved, blog/sitemap/llms backend ownership and generic named backend
+fallback. Preserve existing global X-Robots-Tag noindex/nofollow/noarchive, isolated
+payment asset alias, blocked docs prefix and proxy snippets during any activation.
+The isolated routing fixture is a proposed subset, not a drop-in live configuration
+or proof of actual FastAPI/Studio/auth behavior. No system configuration changed.
+Next: prepare paired artifact/config activation and rollback against this snapshot;
+review/explicit staging configuration approval still required before live switch.
+
+
+2026-12-01 staging activation packet preparation: previous PR head4bf0a9c passed
+push CI46681350896 and PR CI46681372662 (PR archive uses synthetic merge SHA).
+Fresh read-only staging check finds frontend/backend8646215, backend active PID166406;
+no release/config change. Offline preparer validates clean CI artifact/source,
+patches only known public/app routing and writes fingerprinted before/proposed
+configs to OS temporary storage. Actual4bf0a9c push artifact and fresh snapshot
+rehearsal passed; seven configuration regressions pass. Shared public-location
+builder now canonicalises encoded public URLs without rejecting encoded Studio
+paths globally. Updated isolated Nginx tests await new exact-head CI.
+
+Existing STAGING_CD runbook now specifies paired release/config/fallback rollback,
+existing deployment lock, drift checks and failure acceptance. Critical activation
+prerequisite: existing CD packaging/helper must enforce the compatible public HTML
+contract for future deployments, and FastAPI FRONTEND_INDEX_HTML must select the
+generic shell. Review archives are not deployment releases. Full Nginx include/
+backend/live rollback rehearsal and owner configuration approval remain required.
+
+
+2026-12-01 packet verification complete: push CI46684451465 passed implementation
+SHAe1ffdeca069c0e391e59423a25cc7a705996b088, including225 frontend tests,
+15 artifact/config checks, shared public-location Nginx checks, backend, public
+browser and Storybook gates. Review archive uploaded; deployment skipped.
+https://github.com/izafar22/voltx/actions/runs/46684451465
+Read-only running-process lookup confirms current backend FRONTEND_INDEX_HTML is
+/var/www/rushx-staging/staging/index.html (only that variable inspected/output).
+Paired rollback must restore that selection as well as config and release link.
+No live mutations. Next engineering task: compatible staging-release packaging and
+existing helper validation before configuration activation; full included-config/
+real backend/paired staging failure rehearsal remains. Later docs-only head CI
+is separate from the verified implementation SHA above.
+
+
+2026-12-01 compatible staging package/helper implementation (not installed):
+existing mainline packaging retains the normal CSR frontend root and adds the
+validated candidate at frontend/public-html. Updated existing Python helper
+checks contract/source/clean flag/routes/inventory/checksums before installation
+or switching. Successful compatible releases persist public_html_required in
+existing active.json; future missing/legacy components are rejected. Failed
+candidate recovery preserves the previous release and guard; no new lock/service.
+Activation preview now selects the nested root with parent release.json exception,
+and nested generic shell for FastAPI fallback. Earlier direct-root proposal is
+superseded; standalone review archives are still not deployment releases.
+Local7 deployment tests (including7 negative subcases) and19 Node artifact/config/
+packaging tests pass; historical clean4bf0a9c CI artifact packaged and accepted by
+VM validator locally. Updated CI includes nested Nginx/VM validator interoperability.
+Exact-head CI pending; helper installation, actual full config checks, paired live
+failure rehearsal and owner activation approval remain. No live config/deploy.
+
+
+2026-12-01 compatible-package verification: push CI46690589635 passed implementation
+SHA2687d69498aa89d3989f4ea45665ef5791304bf9. Seven staging deployment tests,
+19 artifact/config/packaging checks, real generated-component Python-validator
+interoperability, nested Nginx/release.json routing, frontend225 tests/build,
+backend and public browser/Storybook gates passed. Deployment skipped.
+https://github.com/izafar22/voltx/actions/runs/46690589635
+No live helper/config/release changed. Read-only installed-helper fingerprint is
+c38a22c4f956c1bd378c2aeb908a8dcdfd9851b5e56442deb4a15bf59126074c,
+matching origin/repair-mvp's previous helper. Reviewed new helper fingerprint is
+82fc5604029f08116d08934f29f3d6ea713f9d71a1f7eff2cc8afa621f1542ac.
+Runbook adds helper-only upgrade preserving existing keys/sudoers/environment;
+rerunning the broader installer would overwrite those files. Next: review/merge
+scope, approved helper-only installation, then exact compatible staging release
+and separately approved paired configuration activation/rollback rehearsal.
+Later documentation-only head CI is separate from the implementation evidence.
+
+
+2026-12-01 owner explicitly authorised merging PRs97 and98. PR97 merged into
+repair-mvp at12c8bb5b964bf545afbb0eeac49189e170f80670. PR98 reconciles the
+three overlapping documentation appendices, preserving production1.4.3 evidence
+before later checkpoints. No application/deployment source changed during
+reconciliation. Fresh CI must pass before the authorised PR98 merge; automatic
+staging CD follows. No helper installation or rendering activation authorised
+by the merge request. Production remains unchanged.
