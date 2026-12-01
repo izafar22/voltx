@@ -3,8 +3,18 @@ const http = require("node:http"), fs = require("node:fs"), path = require("node
 const build = path.resolve(__dirname,"../../build"), proof = path.join(os.tmpdir(),"rushx-public-html-proof");
 http.createServer((req,res) => {
   const url = new URL(req.url,"http://127.0.0.1");
+  // Only synthetic GET session fixtures, never forwarded to an API.
+  if (url.pathname === "/api/auth/me" && req.method === "GET") {
+    const ref = new URL(req.headers.referer || "/", "http://127.0.0.1:4189");
+    const role = ref.searchParams.get("proof-user");
+    const delay = Math.min(2000, Math.max(0, Number(ref.searchParams.get("proof-delay")) || 0));
+    const status = role === "error" ? 503 : role === "customer" ? 200 : 401;
+    setTimeout(() => {res.writeHead(status,{"Content-Type":"application/json","Cache-Control":"no-store"});res.end(JSON.stringify(status === 200 ? {id:"synthetic-proof",role:"customer"} : {detail:"Synthetic proof response"}));}, delay);
+    return;
+  }
   let file;
-  if (url.pathname === "/services") file = path.join(proof,"services/index.html");
+  const routes = JSON.parse(fs.readFileSync(path.join(proof,"routes.json"),"utf8"));
+  if (routes.includes(url.pathname)) file = path.join(proof,url.pathname === "/" ? "home" : url.pathname.slice(1),"index.html");
   else if (url.pathname === "/proof.js") file = path.join(proof,"proof.js");
   else if (url.pathname.startsWith("/static/") || url.pathname.startsWith("/assets/")) {
     file = path.resolve(build,"." + url.pathname);

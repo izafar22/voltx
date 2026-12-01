@@ -79,3 +79,14 @@ test("preference syncs when another tab changes storage", () => {
   );
   expect(container.textContent).toBe("dark");
 });
+
+
+test("deterministic public first render restores stored preference before overwriting storage", () => {
+  localStorage.setItem("rushx-theme", "dark");
+  render({ initialTheme: "light" });
+  expect(container.textContent).toBe("dark");
+  expect(localStorage.getItem("rushx-theme")).toBe("dark");
+  act(() => container.querySelector("button").click());
+  expect(container.textContent).toBe("light");
+  expect(localStorage.getItem("rushx-theme")).toBe("light");
+});

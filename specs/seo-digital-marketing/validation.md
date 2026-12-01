@@ -916,3 +916,48 @@ navigation not implemented/tested in isolated proof. No mobile/theme rendering
 claim. No production/AI ingestion/ranking impact claim. Next extend controlled
 proof to full public shell and auth/theme parity, then routing/artifact design
 gates before considering live rollout. Do not package proof output for release.
+
+
+## Full public-shell local proof — 2026-12-01
+
+Owner authorised next proof step. Local renderer now covers seven existing
+public routes with actual PublicPage, AuthProvider, QueryClient provider and
+ThemeProvider. Route metadata remains shared. Prototype route fallback explicitly
+labels unsupported client destinations; no production auth screens simulated.
+Only GET /api/auth/me is a synthetic loopback response (401/default, customer200
+or error503); no API forwarding/cookies/customer state. Other private/API HTTP
+requests404. Initial generated HTML is anonymous and contains no fixture identity.
+
+ThemeProvider gains optional deterministic initialTheme plus SSR-safe layout
+effect selection and window guard. Normal callers omit it and preserve previous
+preference behaviour; normal app startup stays createRoot. New regression verifies
+initial light markup does not overwrite stored dark preference and toggles still
+persist. No global auth-provider change.
+
+Executed: local proof compile and verify.cjs PASS. HTTP parser (no JS execution)
+checks all seven public H1/header/footer/canonical/contact/snippet eligibility,
+services answers and section IDs, assets, anonymous initial content, private/
+unknown route isolation and default synthetic401. This supersedes body-only proof
+limits for shared chrome; not a JS-disabled browser visual acceptance.
+
+Browser CUA: /services with delayed1500ms synthetic customer initially shows Sign
+In, then My account; hydration markertrue/errorabsent. Theme restored dark from
+existing local preference, toggled light. Public link navigates How it works
+with correct heading/title while retaining synthetic session state. At375x900,
+menu opens and FAQ navigation closes it; address question expands with corrected
+copy. FAQ light/dark scrollWidth375; dark preference survives full reload and
+anonymous Sign In returns under default fixture. No captured error/warn logs or
+hydration marker errors. Direct /how-it-works hydration passes and Next stage
+changes Request to Accepted. Viewport reset and temporary tabs closed. Local
+server stopped after checks. No screenshot visual review or layout-flash claim.
+
+CI=true yarn --cwd frontend test --watchAll=false --runInBand: 20 suites/211 tests
+PASS (including new preference regression). CI=true yarn --cwd frontend build
+PASS. git diff --check PASS. Proof compiler succeeds using existing dependencies.
+
+Remaining before deployment-ready claim: actual full application auth/booking
+entry integration (placeholders are not tests), all-route direct browser hydration
+coverage, error503 fixture acceptance, accessibility/full viewport matrix, generic
+app-shell/Studio/Nginx route and slash/query handling, artifact/release integration
+and coordinated configuration rollback. No CI workflow/hosting/backend/app startup
+change; prototype not deployed or included in normal release artifact.

@@ -28,11 +28,19 @@ const escape = value => value.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",
     output: {path: output, filename: "render.cjs", library: {type:"commonjs2"}} });
   await compile({...base, target: "web", entry: path.join(__dirname,"client.jsx"),
     output: {path: output, filename: "proof.js"} });
-  const {markup,title,description} = require(path.join(output,"render.cjs")).render();
+  const renderer = require(path.join(output,"render.cjs"));
   const manifest = JSON.parse(await fs.readFile(path.join(frontend,"build/asset-manifest.json"),"utf8"));
   const css = manifest.files["main.css"];
-  if (!css || !markup.includes("Noida") || !markup.includes("Faridabad") || !markup.includes("Gurugram")) throw new Error("Missing proof input");
-  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)}</title><meta name="description" content="${escape(description)}"><link rel="canonical" href="https://evchargerrepair.in/services"><link rel="stylesheet" href="${escape(css)}"></head><body><div id="root" data-public-proof="services">${markup}</div><script src="/proof.js" defer></script></body></html>`;
-  await fs.writeFile(path.join(output,"services/index.html"),html);
-  console.log(`Local-only services proof: ${output}`);
+  if (!css) throw new Error("Missing built stylesheet");
+  for (const route of renderer.paths) {
+    const {markup,title,description} = renderer.render(route);
+    if (!markup.includes('id="public-main"')) throw new Error("Missing public content");
+    const canonical = `https://evchargerrepair.in${route}`;
+    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)}</title><meta name="description" content="${escape(description)}"><link rel="canonical" href="${escape(canonical)}"><meta property="og:site_name" content="RushX"><link rel="stylesheet" href="${escape(css)}"></head><body><div id="root" data-public-proof="${escape(route)}">${markup}</div><script src="/proof.js" defer></script></body></html>`;
+    const directory = path.join(output,route === "/" ? "home" : route.slice(1));
+    await fs.mkdir(directory,{recursive:true});
+    await fs.writeFile(path.join(directory,"index.html"),html);
+  }
+  await fs.writeFile(path.join(output,"routes.json"),JSON.stringify(renderer.paths));
+  console.log(`Local-only public proof: ${output}`);
 })().catch(error => {console.error(error); process.exitCode=1;});

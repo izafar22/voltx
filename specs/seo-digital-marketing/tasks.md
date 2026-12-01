@@ -519,3 +519,11 @@ and normal build pass. Prototype isolated outside deployment pipeline; full publ
 shell/theme/auth and cross-page parity remain open (not deployment-ready).
 See existing SEO validation and frontend/scripts/public-html-proof/README.md.
 No hosting/backend/startup change or production deployment.
+
+
+2026-12-01 full local public-shell proof: seven routes now share actual PublicPage
+and providers, with synthetic loopback auth only. Anonymous HTML, delayed account
+transition, theme restoration/toggle, mobile menu/FAQ and direct lifecycle controls
+verified locally; 211 frontend tests/build pass. Optional deterministic theme
+initialisation added, normal startup unchanged. Existing SEO validation records
+remaining protected-route, routing/artifact and deployment gates. No live change.

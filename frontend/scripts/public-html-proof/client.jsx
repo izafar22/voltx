@@ -1,16 +1,17 @@
 import React, { useEffect } from "react";
 import { hydrateRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
-import { ServicesProof } from "./view";
+import { PublicProof, newProofClient } from "./view";
+import { publicPageMeta } from "../../src/pages/public/metadata";
 const root = document.getElementById("root");
-// This bundle is served only by the isolated local proof, never the app build.
-if (location.pathname !== "/services" || root?.dataset.publicProof !== "services") {
+if (!Object.hasOwn(publicPageMeta, location.pathname) || root?.dataset.publicProof !== location.pathname) {
   throw new Error("Public HTML proof route mismatch");
 }
-function HydratedServices() {
+const queryClient = newProofClient();
+function HydratedPublicPage() {
   useEffect(() => { root.dataset.proofHydrated = "true"; }, []);
-  return <ServicesProof />;
+  return <PublicProof queryClient={queryClient} />;
 }
-hydrateRoot(root, <BrowserRouter><HydratedServices /></BrowserRouter>, {
+hydrateRoot(root, <BrowserRouter><HydratedPublicPage /></BrowserRouter>, {
   onRecoverableError(error) { console.error("Public HTML proof hydration:", error); root.dataset.hydrationError = "true"; },
 });
