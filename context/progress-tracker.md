@@ -244,3 +244,17 @@ bundle browser check passed synthetic account resolution, logo load, theme toggl
 and public navigation without captured errors/warnings. Local candidate records
 dirty source state; release mode rejects it. CI/CD/Nginx activation and coordinated
 rollback remain open. No live change or merge. See SEO validation and proof README.
+
+
+2026-12-01 CI public-HTML gate prepared: existing Tests workflow now generates an
+isolated candidate after the normal build, requires clean checkout/exact GITHUB_SHA,
+runs artifact regressions and disposable loopback Nginx routing checks, then uploads
+a separate review tarball. Staging packaging still copies ordinary frontend/build;
+no candidate activation or installed helper/config change. Routing fixture covers
+seven public pages, queries, slash redirects, empty private shells, static files,
+URI-preserving API/Studio proxy and unknown404. It is an isolated proposed contract,
+not the current live Nginx configuration. Local candidate regeneration and8 artifact
+tests pass; syntax/diff checks pass. Mac has no Nginx and Docker daemon is unavailable,
+so actual Nginx execution is delegated to disposable CI and remains pending.
+Next: inspect exact-head CI, reconcile proposed route fixture with current staging
+configuration, prepare paired config/artifact rollback and obtain activation review.

@@ -39,3 +39,15 @@ GitHub job failures and the workflow summary report the deployment outcome. Enab
 - Rehearse a failed release on the staging VM and verify both previous revisions are restored.
 
 Implementation and live activation are separate checkpoints. Record the successful GitHub deployment run and any outstanding live checks in `context/progress-tracker.md`.
+
+
+## Public HTML candidate gate (2026-12-01, PR #98)
+
+Tests now separately generates and checks a public HTML review candidate and a
+disposable Nginx routing fixture. It uploads public-html-review-<SHA>; that artifact
+is **not** consumed by deploy-staging. Existing staging-release-<SHA> still packages
+frontend/build with its unmarked client-rendered index. No installed helper or
+live Nginx configuration is changed. Candidate serving requires a separately
+reviewed artifact/configuration activation and coordinated rollback; see SEO design
+section23 and frontend/scripts/public-html-proof/README.md. Exact-head CI evidence
+must be checked before treating the new gate as verified.

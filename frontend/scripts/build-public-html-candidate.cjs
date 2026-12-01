@@ -1,4 +1,4 @@
-// Builds a local candidate from the real normal build; no workflow/deployment hook.
+// Builds an isolated review candidate; never changes the deployment artifact.
 const fs = require('node:fs');
 const path = require('node:path');
 const os = require('node:os');
@@ -32,5 +32,10 @@ const dirty=Boolean(execFileSync('git',['status','--porcelain'],{cwd:frontend,en
 const files=Object.fromEntries(filesIn(output).map(file=>[file,sha256(fs.readFileSync(path.join(output,file)))]));
 fs.writeFileSync(path.join(output,'public-html-manifest.json'),JSON.stringify({format:1,kind:'public-html-candidate',sourceSha,dirty,routes,files},null,2)+'\n');
 validate(output,{expectedSha:sourceSha});
+if (process.argv.includes('--ci-check')) {
+  if (process.env.CI !== 'true' || !process.env.GITHUB_SHA || sourceSha !== process.env.GITHUB_SHA || dirty) throw new Error('CI candidate requires clean exact-source checkout');
+  if (!process.env.RUNNER_TEMP) throw new Error('Missing CI temporary directory');
+  execFileSync('tar',['-C',output,'-czf',path.join(process.env.RUNNER_TEMP,'public-html-review.tar.gz'),'.']);
+}
 fs.writeFileSync(path.join(os.tmpdir(),'rushx-public-html-candidate-path'),output);
 console.log('VALIDATED local candidate '+output+' (not an approved CI release)');

@@ -1,7 +1,7 @@
 # Local public HTML proof
 
-Local experiment only: normal build/start, CI packaging and deployment do not
-invoke it. Output lives in the OS temporary directory outside frontend/build.
+Isolated experiment: normal build/start and deployment do not invoke it.
+The Tests workflow separately generates and uploads a review candidate. Output lives in the OS temporary directory outside frontend/build.
 
 From repository root, with frontend dependencies installed:
 
@@ -63,8 +63,16 @@ and empty generic shell are validated. A manifest records source SHA and dirty
 status; a dirty local artifact is not exact-commit CI evidence. Tests require a
 fresh generated candidate (the generator writes an OS-temporary pointer).
 
-The validator's --release mode deliberately rejects local candidates. CI packaging,
-CD validation and Nginx activation remain unimplemented. Do not deploy this output.
+The validator's --release mode deliberately rejects local candidates. Deployment packaging,
+CD validation and live Nginx activation remain unimplemented. Do not deploy this output.
 2026-12-01 normal-bundle browser check: synthetic account resolution, loaded logo,
 theme toggle and Services-to-How-it-works navigation passed with no captured error/
 warning logs. Below-fold lazy images were not all loaded in this check.
+
+
+CI uses --ci-check to require a clean checkout matching GITHUB_SHA and packages
+only a separate review archive under RUNNER_TEMP. Existing staging-release packaging
+continues to use frontend/build. test-public-html-nginx.cjs requires Nginx (or
+NGINX_BIN), starts its own loopback-only process with a temporary full configuration
+and synthetic upstream, checks routing, and cleans up. No system config/reload used.
+This fixture does not prove current staging/production configuration compatibility.

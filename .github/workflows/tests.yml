@@ -52,6 +52,21 @@ jobs:
       - run: corepack enable && cd frontend && yarn install --frozen-lockfile
       - run: cd frontend && CI=true yarn test --watchAll=false --runInBand
       - run: cd frontend && yarn build
+      - name: Validate isolated public HTML candidate
+        run: |
+          node frontend/scripts/build-public-html-candidate.cjs --ci-check
+          node --test frontend/scripts/public-html-artifact.test.cjs
+          sudo apt-get update -qq
+          sudo apt-get install -y nginx-core
+          node frontend/scripts/test-public-html-nginx.cjs
+        env:
+          CI: 'true'
+      - name: Upload public HTML review candidate (not deployed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-html-review-${{ github.sha }}
+          path: ${{ runner.temp }}/public-html-review.tar.gz
+          if-no-files-found: error
       - name: Public education browser checks
         run: |
           cd frontend/e2e
