@@ -473,6 +473,17 @@ No GBP action or new lifecycle engine; T022 staging/production verification
 requires CI/merge/release gates. Evidence in validation.md.
 
 
+## Process-led preview production acceptance — 2026-11-30
+
+PR #96 merged at 8646215; exact integration CI and staging deployment passed.
+Owner accepted staging and authorised production. Selected T017/T018/T022
+process-preview tranche DONE: release_20261130_version1.4.3, same tested frontend
+artifact, live metadata/summary/address exclusion/link verified. Other task scope
+remains open. T005 next action: read-only stored crawl/asset freshness check after
+Google reprocessing; no new indexing request performed. Search appearance/ranks
+and organic-enquiry outcomes are not established by deployment. Details and
+rollback in validation.md.
+
 2026-11-30 owner-selected visit-contact tranche: T018 IN_PROGRESS for public
 phone/WhatsApp links in the existing snippet-excluded section (design section 19).
 T016 initial evaluation recorded in [backlink strategy](backlink-strategy.md);
@@ -647,3 +658,12 @@ rerunning the broader installer would overwrite those files. Next: review/merge
 scope, approved helper-only installation, then exact compatible staging release
 and separately approved paired configuration activation/rollback rehearsal.
 Later documentation-only head CI is separate from the implementation evidence.
+
+
+2026-12-01 owner explicitly authorised merging PRs97 and98. PR97 merged into
+repair-mvp at12c8bb5b964bf545afbb0eeac49189e170f80670. PR98 reconciles the
+three overlapping documentation appendices, preserving production1.4.3 evidence
+before later checkpoints. No application/deployment source changed during
+reconciliation. Fresh CI must pass before the authorised PR98 merge; automatic
+staging CD follows. No helper installation or rendering activation authorised
+by the merge request. Production remains unchanged.

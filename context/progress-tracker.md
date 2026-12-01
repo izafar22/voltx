@@ -139,6 +139,16 @@ local mobile/metadata/link checks pass. See SEO design section 18/validation.
 No new production or GBP change; Google display/recrawl not guaranteed.
 
 
+## 2026-11-30 — process-led homepage production checkpoint
+
+PR #96 merged at 86462158127987fd7b58155bdbaef7b25d9bb119. Owner accepted
+staging and explicitly authorised production promotion. Frontend
+release_20261130_version1.4.3 now serves that exact CI artifact; public asset
+identity and rendered homepage/process link verified. Backend remains active at
+0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1, PID 143931. Previous frontend
+f3bff3f retained for rollback. See existing SEO validation/tasks checkpoint.
+Google recrawl/snippet selection and acquisition outcomes remain unverified.
+
 ## 2026-11-30 — visit contacts and legitimate link evaluation
 
 Owner selected public call/WhatsApp links in the existing visit section.
@@ -343,3 +353,12 @@ rerunning the broader installer would overwrite those files. Next: review/merge
 scope, approved helper-only installation, then exact compatible staging release
 and separately approved paired configuration activation/rollback rehearsal.
 Later documentation-only head CI is separate from the implementation evidence.
+
+
+2026-12-01 owner explicitly authorised merging PRs97 and98. PR97 merged into
+repair-mvp at12c8bb5b964bf545afbb0eeac49189e170f80670. PR98 reconciles the
+three overlapping documentation appendices, preserving production1.4.3 evidence
+before later checkpoints. No application/deployment source changed during
+reconciliation. Fresh CI must pass before the authorised PR98 merge; automatic
+staging CD follows. No helper installation or rendering activation authorised
+by the merge request. Production remains unchanged.
