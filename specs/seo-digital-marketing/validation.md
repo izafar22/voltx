@@ -1170,3 +1170,33 @@ before later checkpoints. No application/deployment source changed during
 reconciliation. Fresh CI must pass before the authorised PR98 merge; automatic
 staging CD follows. No helper installation or rendering activation authorised
 by the merge request. Production remains unchanged.
+
+
+## 2026-12-02 — PR97/98 merged and staging verified
+
+Owner authorised both merges. PR97 merged at
+12c8bb5b964bf545afbb0eeac49189e170f80670. PR98 retained that evidence while
+resolving three documentation conflicts; fresh branch/integration CI passed,
+then merged at c18469a3189f14103208c3a42354105845326744.
+Post-merge Tests and deploy-staging run46696464973 passed (run719):
+https://github.com/izafar22/voltx/actions/runs/46696464973
+
+Read-only 2026-12-02 verification finds frontend at
+/var/www/rushx-staging/cd-releases/c18469a3189f14103208c3a42354105845326744-719
+and backend at
+/opt/rushx-staging/cd/releases/c18469a3189f14103208c3a42354105845326744-719/backend.
+Backend ActiveState=active, MainPID=205592. Public release.json identifies that
+same SHA/run and public_html contract. API returns200. Home/services/how-it-works/
+FAQ/login return200 with noindex and retain unmarked CSR startup. Deployed public
+HTML component has matching clean source, exact70-file inventory/checksums;
+root index bytes equal its generic app-shell. Raw packaged services contains
+expected route marker, owner address and call link without data-nosnippet.
+
+Restricted staging-check SSH authentication failed; operator-key read-only SSH
+plus HTTPS checks independently verified the above. Installed helper hash remains
+c38a22c4f956c1bd378c2aeb908a8dcdfd9851b5e56442deb4a15bf59126074c (old helper).
+No helper installation, Nginx/environment change, rendering activation or production
+operation performed. This is deployment/HTTP/artifact verification, not owner UI
+acceptance or a real auth/repair/provider test. Owner staging testing is next;
+then review the approved-scope helper-only installation and separately authorise
+paired routing/fallback activation with rollback rehearsal. No ranking gain claimed.
