@@ -1,11 +1,11 @@
 # Automatic staging deployment
 
-Current public HTML source status (2026-12-01, unmerged PR #98): mainline packaging
-now includes a validated `frontend/public-html/` component beside the unchanged
-CSR root. The helper source validates its bytes/source and persists a required-
-component guard in existing active.json after success. It is not installed on the
-VM yet. Current live routing/fallback remain unchanged. Earlier dated candidate
-paragraphs below describe checkpoints superseded by this packaging integration.
+Current public HTML runtime status (2026-12-02): owner-authorised rendering is
+active on staging at c18469a/run719. Nginx selects the public-html component;
+FastAPI uses its generic app-shell.html. The reviewed helper is installed and
+active.json requires compatible public HTML packages. Production is unchanged.
+Activation, checks and restoration rehearsal are recorded in SEO validation's
+2026-12-02 checkpoint. Earlier dated sections below preserve pre-activation history.
 
 Activated and verified on 2026-11-18. Run [44178531783](https://github.com/izafar22/voltx/actions/runs/44178531783) passed CI and deployed both components at `49acf600cddc29cf2caadd0d81cf25813b897b13` on retry. Its first attempt exposed an Nginx traversal permission failure and verified restoration of both previous components. The installed helper correction publishes frontend assets under the Nginx webroot. Read-only SSH independently confirmed both active revisions and an active backend after the retry.
 
@@ -64,7 +64,7 @@ Candidate gate verified in run46633147151 at93faff3: exact-source generation,
 Staging deployment skipped. No live configuration or candidate activation occurred.
 
 
-## Public HTML paired activation review packet (prepared, not activated)
+## Public HTML paired activation review packet (historical preparation)
 
 Use `frontend/scripts/prepare-public-html-staging.cjs` with an extracted clean
 CI candidate, a fresh local copy of the staging site configuration and its expected
@@ -171,4 +171,40 @@ rename, and verify the installed fingerprint. Retain the backup for recovery.
 Do not rerun install-staging-cd.sh for a helper-only upgrade: it also rewrites
 SSH authorized_keys, sudoers and staging-cd.env. Existing key, dispatcher,
 permissions and environment selection should remain intact during this upgrade.
-No installer, helper upgrade or source deployment is performed by this PR.
+The source PR did not perform installation. The owner-authorised 2026-12-02
+operation installed only the reviewed helper; it did not rerun the installer.
+
+
+## 2026-12-02 staging rendering activation
+
+User explicitly requested activation after PR97/98 staging verification. Release
+selection remains c18469a/run719 for both components. The existing deployment
+lock serialized the operation. Reviewed helper82fc5604 is installed; Nginx selects
+`/var/www/rushx-staging/staging/public-html`, /release.json still reads the parent
+release, and FRONTEND_INDEX_HTML selects the nested generic app-shell.html.
+Existing noindex, API prefix/headers, Studio, payment alias, TLS and DNS remain.
+
+Root-only backup:
+`/opt/rushx-staging/cd/rendering-backups/20261201T222811Z`
+(The directory uses UTC; activation was 2026-12-02 in Asia/Kolkata.)
+It contains baseline.json with source paths, file modes/owners and fingerprints,
+original nginx/environment/helper/active/dropin bytes, full prior Nginx config,
+and activation.json. Environment backups remain on the VM; never commit them.
+
+After a successful first switch, an injected acceptance failure exercised actual
+restoration of config/fallback/helper/metadata with the release SHA unchanged.
+Old CSR HTTP/API/private/Studio/release/fallback checks passed; rendering was then
+reapplied and verified. This is a live configuration restoration rehearsal, not a
+claim that a different failed application release was deployed. Nginx syntax
+passed before reloads. A drop-in mtime notice from restoration was cleared with
+systemctl daemon-reload; final NeedDaemonReload=no and backend active.
+
+For recovery, take the same deployment lock, inspect baseline.json, and restore
+the saved file bytes/ownership/modes and matching release selection as a pair.
+Run daemon-reload if restoring the service drop-in, nginx-t before reload,
+restart the staging API for restored environment selection, reload Nginx, and
+verify old CSR pages/API/private/Studio/release metadata and actual process
+fallback before reporting success. Never restore only an old helper or legacy
+frontend while leaving rendered routing active. Keep backups and rollback release
+paths until the next reviewed retention decision. Detailed hashes/check scope are
+in canonical SEO validation; source application/assets were not changed.

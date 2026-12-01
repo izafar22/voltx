@@ -1200,3 +1200,52 @@ operation performed. This is deployment/HTTP/artifact verification, not owner UI
 acceptance or a real auth/repair/provider test. Owner staging testing is next;
 then review the approved-scope helper-only installation and separately authorise
 paired routing/fallback activation with rollback rehearsal. No ranking gain claimed.
+
+
+## 2026-12-02 — authorised staging rendering activation
+
+Owner request: “activate rendering”, in the staging context. Activated the already
+CI-tested/deployed c18469a3189f14103208c3a42354105845326744/run719 component;
+no application, frontend artifact, backend revision or production change.
+
+Existing deployment lock held across drift checks, backups, helper-only atomic
+installation, Nginx full-config syntax checks, fallback selection, API restarts,
+reloads, restoration rehearsal and final checks. Root-only backup directory:
+/opt/rushx-staging/cd/rendering-backups/20261201T222811Z.
+Activation timestamp2026-12-01T22:28:35.625905Z =2026-12-02 03:58:35 IST.
+Original site fingerprint88ac1582e95f93b7655cce346b1af967f65a248bcc8e444890dae85e06ec38bc;
+active site3441af8e387427ea716e070798dbb848b2e490b8232bbd49db9ecc49b8f2bf30.
+Installed reviewed helper82fc5604029f08116d08934f29f3d6ea713f9d71a1f7eff2cc8afa621f1542ac;
+prior helperc38a22c4f956c1bd378c2aeb908a8dcdfd9851b5e56442deb4a15bf59126074c
+is backed up. Existing SSH keys, dispatcher and sudoers were not changed; installer
+not rerun. Environment changed only FRONTEND_INDEX_HTML from the root index to
+/var/www/rushx-staging/staging/public-html/app-shell.html. APP_ENV and all unrelated
+values preserved without disclosure. Active metadata public_html_required=True.
+
+After the first successful switch, deliberately forced acceptance failure/restoration
+returned actual config/environment/helper/active metadata to their previous bytes.
+Old CSR pages, API/private/Studio/statuses, release identity and process fallback
+verified. Reapplied rendering and verified again. Release target stayed c18469a
+throughout; this does not test a different bad application release or database
+rollback. Nginx syntax passed. Restoration touched drop-in mtime; daemon-reload
+cleared the warning. Final service ActiveState=active, MainPID215109,
+NeedDaemonReload=no; working directory remains c18469a-719/backend.
+
+Final HTTP checks: all seven public routes return exact rendered file SHA256s,
+one H1, expected route markers, production canonicals and staging noindex.
+Main JS/CSS/favicon bytes match the manifest and MIME types are correct. Private
+login/app/repairs/owner/admin routes use empty unmarked app shell. Public
+/release.json retains parent metadata/c18469a. API200, anonymous auth401,
+blog/sitemap/llms and existing payment-asset statuses preserved. Unknown/static-
+missing/docs/redoc/openapi return404. Public slash/encoded-path308 retain query.
+
+Live CUA: Services loaded expected content/logo and no captured warning/error logs;
+theme toggle and navigation to How-it-works worked. Direct reload hydrated the
+journey, Next stage selected Accepted for inspection. Signed-out Book a Repair
+opened real login; direct login reload had no public marker. Mobile375px dark
+home screenshot inspected, theme restored to initial light, menu/FAQ navigation
+and coverage accordion worked; document width375 equalled viewport375 on home/FAQ.
+Temporary viewport reset and test tab closed. No OTP/Google login, repair submission,
+payment, provider send, real authenticated flow or full four-viewport audit tested.
+No synthetic live session substituted. Owner staging acceptance remains next;
+production still requires its own exact tested release selection and approval.
