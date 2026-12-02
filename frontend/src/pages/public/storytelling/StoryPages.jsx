@@ -46,11 +46,11 @@ export function HomeStory() {
             <em>Replace when necessary.</em>
           </h1>
           <p className="rx-lead">
-            RushX assesses your EV charger, explains the proposed repair and keeps
-            you informed through inspection, approval, testing and return. We
-            consider chargers used with e-rickshaws, scooters, cars and trucks in
-            New Delhi and Delhi NCR. Repair feasibility depends on the model,
-            fault, parts and safe testing.
+            RushX assesses and repairs chargers for electric scooters, e-rickshaws
+            and cars, subject to technical feasibility. Serving New Delhi and Delhi
+            NCR, we explain the findings and quotation and seek your approval before
+            repair, with clear progress updates throughout the repair lifecycle.
+            Repair feasibility depends on the model, fault, parts and safe testing.
           </p>
           <div className="rx-actions">
             <RepairLink />
@@ -132,8 +132,8 @@ export function ServicesStory() {
         label="RushX / Services"
         title="EV charger repair services in Delhi NCR"
       >
-        A charger fault can interrupt your work or daily travel. RushX assesses
-        multi-brand EV chargers and carries out repairs where technically feasible.
+        RushX assesses and repairs chargers for electric scooters, e-rickshaws and
+        cars, subject to technical feasibility.
         Share the charger details and symptoms so we can confirm compatibility,
         inspection and pickup arrangements. An assessment may recommend replacement
         when repair is unsuitable.
@@ -153,10 +153,6 @@ export function ServicesStory() {
         <p>Repair enquiries for compatible EV car charging equipment. Tell us the
           exact charger model and type so we can confirm what can be inspected and
           safely tested. Acceptance is specific to the equipment and fault.</p>
-        <h3>EV truck charger repair</h3>
-        <p>We also consider chargers used with electric trucks. Contact us with
-          equipment details before transport so we can confirm assessment, handling
-          and testing options.</p>
       </section>
       <nav className="rx-service-jumps" aria-label="Service categories">
         {services.map((s) => (

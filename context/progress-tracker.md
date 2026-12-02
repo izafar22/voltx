@@ -385,3 +385,13 @@ HTTP/API/private/Studio checks and selected live browser/mobile checks passed.
 See SEO validation and STAGING_CD for fingerprints and restricted backup location.
 Next: owner staging acceptance; production selection/promotion requires separate
 approval. No production changes or ranking gains claimed.
+
+
+## 2026-12-03 — owner-approved homepage search wording
+
+Owner approved restoring the homepage title **Transparent EV charger repair in Delhi NCR | RushX** and description **RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.**. This supersedes the earlier homepage metadata selection only. Shared route metadata supplies both React and pre-rendered public HTML; the static fallback head matches. Existing process summary, visit/contact details and snippet eligibility remain intact. Google may rewrite search results; no ranking outcome is claimed. Implementation is on feature/seo-transparent-homepage-title from fetched origin/repair-mvp at 9c3f923. Merge and production promotion require separate approval.
+
+
+### 2026-12-03 — owner-approved vehicle focus
+
+Owner accepted: “RushX assesses and repairs chargers for electric scooters, e-rickshaws and cars, subject to technical feasibility.” Homepage/Services copy and Services metadata now focus on these categories; truck section removed from public marketing. This supersedes earlier commercial truck copy, not the historical owner-reported capability. Historical requirements/research evidence is retained; truck targeting is deferred, outside current acquisition priorities. No application booking eligibility or technical acceptance policy changed. Included in PR #101; merge/deployment approval remains separate.
