@@ -387,6 +387,19 @@ Next: owner staging acceptance; production selection/promotion requires separate
 approval. No production changes or ranking gains claimed.
 
 
+## 2026-12-02 — production rendering1.4.4 verified
+
+Owner authorised PR99 merge and production promotion with rollback. PR99 merged
+at9c3f923. Production frontend now c18469a (release_20261202_version1.4.4);
+backend remains0d82d7a, active PID173834 without restart/environment change.
+Exact existing frontend artifact passed production-backend compatibility CI46836113783.
+Seven public pages and17 assets verified; production hydration/navigation/login
+checks passed. Previous frontend8646215 plus matching Nginx config and root-only
+rollback script retained. Full evidence/recovery procedure: SEO validation and
+ORACLE_PRODUCTION_DEPLOYMENT checkpoint below. Next: owner production acceptance,
+then read-only crawl/acquisition monitoring; no ranking improvement claimed.
+
+
 ## 2026-12-03 — owner-approved homepage search wording
 
 Owner approved restoring the homepage title **Transparent EV charger repair in Delhi NCR | RushX** and description **RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.**. This supersedes the earlier homepage metadata selection only. Shared route metadata supplies both React and pre-rendered public HTML; the static fallback head matches. Existing process summary, visit/contact details and snippet eligibility remain intact. Google may rewrite search results; no ranking outcome is claimed. Implementation is on feature/seo-transparent-homepage-title from fetched origin/repair-mvp at 9c3f923. Merge and production promotion require separate approval.

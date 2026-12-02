@@ -72,3 +72,40 @@ A `401` on protected routes is not automatically an outage. Check application lo
 - Confirm exact `www` redirect destination, current DNS propagation, and HTTPS redirect behavior.
 - Audit the Emergent-hosted script, log/metric collection, certificate renewal dry-run, backup and restore, and deployment rollback process.
 - Reconcile older `context/architecture.md` and `context/progress-tracker.md` statements about Render with this newer **operator-observed** Oracle deployment.
+
+
+## 2026-12-02 — current public HTML production release and recovery
+
+Owner-approved frontend release_20261202_version1.4.4 is active atc18469a; backend
+stays0d82d7a with unchanged PID173834. Exact immutable frontend artifact was checked
+with that production backend in CI46836113783 before promotion; see canonical SEO
+validation for complete fingerprints/tests. Current Nginx root is
+/var/www/rushx/frontend/public-html; parent frontend/index.html stays an empty
+app shell, preserving the backend's existing fallback without restart/env changes.
+API/Studio/TLS/DNS routing and existing restricted release helper remain unchanged.
+
+Rollback pair: previous frontend86462158127987fd7b58155bdbaef7b25d9bb119 and the
+original Nginx site configuration. Root-only snapshot/recovery command:
+
+```sh
+sudo python3 /var/backups/rushx/rendering-20261202T080117Z/rollback.py --check
+# Only when recovery is authorised/required for this release:
+sudo python3 /var/backups/rushx/rendering-20261202T080117Z/rollback.py --apply
+```
+
+--check passed. The script rejects frontend/config/backend/environment drift,
+uses the existing production locks, validates the retained release, restores CSR
+configuration while the compatible new package still has its generic root, then
+switches the prior frontend and checks public/API health. Backend is unchanged.
+Do not restore only a legacy frontend while keeping rendered routing. Backups
+include baseline.json, nginx.before.conf, full prior Nginx config and promotion.json;
+keep them and both release snapshots until a reviewed retention decision. No
+production rollback was needed or deliberately induced during this promotion.
+
+Automatic production deployment remains disabled. Existing legacy frontend-only
+build artifacts do not contain the nested rendered component: future production
+promotions must validate compatible public HTML packages and the actual backend
+pair, or deliberately restore the CSR configuration as part of the same operation.
+Do not enable the automatic pipeline until its packaging/validation is reviewed
+for this live layout. The one-off compatibility branch is CI evidence, not a new
+production automation path or code to merge by default.
