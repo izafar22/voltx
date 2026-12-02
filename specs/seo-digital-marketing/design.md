@@ -1306,3 +1306,8 @@ Owner approved restoring the homepage title **Transparent EV charger repair in D
 ### 2026-12-03 — owner-approved vehicle focus
 
 Owner accepted: “RushX assesses and repairs chargers for electric scooters, e-rickshaws and cars, subject to technical feasibility.” Homepage/Services copy and Services metadata now focus on these categories; truck section removed from public marketing. This supersedes earlier commercial truck copy, not the historical owner-reported capability. Historical requirements/research evidence is retained; truck targeting is deferred, outside current acquisition priorities. No application booking eligibility or technical acceptance policy changed. Included in PR #101; merge/deployment approval remains separate.
+
+
+## 2026-12-03 — owner-approved Home navigation
+
+Owner approved a visible Home link first in the public navigation, shared by desktop/mobile. Existing NavLink styling supplies the active indicator; Home uses exact-root matching. Existing logo-to-home and menu-close behavior retained. Shared footer list also includes Home consistently. No route, booking/auth or metadata changes. Branch feature/public-home-navigation from latest fetched origin/repair-mvp at cbcabb2; merge and production promotion remain separately gated.

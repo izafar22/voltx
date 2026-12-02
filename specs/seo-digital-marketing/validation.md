@@ -1299,3 +1299,8 @@ Owner approved restoring Transparent EV charger repair in Delhi NCR | RushX and 
 ### 2026-12-03 — priority vehicle copy follow-up
 
 Owner-approved scooter/e-rickshaw/car wording applied to homepage and Services; removed public truck category/metadata references. Existing two frontend suites: 45/45 passed. Production build and public HTML candidate validation passed; generated home/services documents directly checked for all three categories and absence of truck marketing. Historical evidence retained, current acquisition focus superseded in design/tracker. No merge/deployment or ranking outcome claimed.
+
+
+## 2026-12-03 — Home navigation verification
+
+Owner-approved first Home link uses existing shared desktop/mobile navigation, exact root active styling and existing close-on-click behavior; shared footer also gains Home. App.test.jsx39/39 passed, including actual Services-to-Home click, active state, mobile menu close and homepage content. Production build and existing public HTML candidate validation passed. Generated home/services first link/href and exact aria-current state verified directly. git diff --check passed. Full CI and viewport/browser visual review remain separate; no merge or deployment performed.

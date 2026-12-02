@@ -137,3 +137,22 @@ test('homepage search preview leads with repair process while visit contacts rem
   root = createRoot(container);
   siteName.remove();
 });
+
+
+test('Home navigation returns from Services, marks the root active and closes the menu', async () => {
+  mockUser = null;
+  await mount('/services');
+  const nav = container.querySelector('[aria-label="Main navigation"]');
+  const home = nav.querySelector('a');
+  expect(home.textContent).toBe('Home');
+  expect(home.getAttribute('href')).toBe('/');
+  expect(home.hasAttribute('aria-current')).toBe(false);
+  await act(async () => container.querySelector('.rx-menu-toggle').click());
+  expect(nav.classList.contains('is-open')).toBe(true);
+  await act(async () => home.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })));
+  expect(window.location.pathname).toBe('/');
+  expect(home.getAttribute('aria-current')).toBe('page');
+  expect(nav.classList.contains('is-open')).toBe(false);
+  expect(container.querySelector('.rx-menu-toggle').getAttribute('aria-expanded')).toBe('false');
+  expect(container.querySelector('h1').textContent).toContain('Repair when possible.');
+});
