@@ -1289,3 +1289,21 @@ Lighthouse/field Core Web Vitals, real authenticated repair/payment acceptance o
 Google/AI ranking/citation assessment. Staging intentionally noindex. No production
 changes made. Temporary JSON output stayed outside Git; this checkpoint persists
 summary evidence in the existing harness.
+
+
+## 2026-12-02 — authorised production promotion preparation
+
+Owner authorised merging PR99 and promotion with rollback. PR99 merged at
+9c3f923410e8a06e4fd49f8f9e0621feea7c9c25. Production read-only baseline:
+frontend8646215, backend0d82d7a, active PID173834. Restricted check key failed;
+operator SSH verified actual release paths and Nginx configuration. Existing
+production CMS source fingerprint matches0d82d7a and supports the index fallback.
+Automatic production deployment variable is false; no production changes yet.
+
+Preserve backend0d82d7a rather than promoting unrelated staging backend changes.
+One-off branch-scoped mode of existing Tests checks that frontend source is exactly
+c18469a, restores the production backend in disposable CI, downloads the immutable
+c18469a staging artifact from run46696464973 and tests that exact frontend without
+rebuilding. Existing backend/frontend/browser/artifact gates are reused; no new
+runtime/deployment harness. Production frontend/config/fallback rollback must be
+coordinated; previous frontend8646215 remains rollback target. Exact-pair CI pending.
