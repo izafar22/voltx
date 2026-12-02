@@ -1289,3 +1289,8 @@ Lighthouse/field Core Web Vitals, real authenticated repair/payment acceptance o
 Google/AI ranking/citation assessment. Staging intentionally noindex. No production
 changes made. Temporary JSON output stayed outside Git; this checkpoint persists
 summary evidence in the existing harness.
+
+
+## 2026-12-03 — approved transparent homepage metadata
+
+Owner approved restoring Transparent EV charger repair in Delhi NCR | RushX and the assessment/findings/quotation/approval/progress description recorded in design. Static fallback and shared React/pre-render metadata updated. Focused App.test.jsx: 38/38 passed; production build compiled; local public HTML candidate validation passed across the existing route contract; direct generated homepage title/description/og:title assertions passed; git diff --check passed. Initial test run exposed that the old test used replaceState without notifying BrowserRouter, leaving the homepage mounted; corrected it to click the real Services link and verify destination plus unchanged Services title. No new test suite or runtime navigation change. No merge, deployment, Google setting or ranking change claimed. Full CI remains separate.

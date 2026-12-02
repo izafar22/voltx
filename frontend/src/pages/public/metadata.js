@@ -1,7 +1,7 @@
 export const publicPageMeta = {
   "/": [
-    "EV Charger Repair in Delhi NCR",
-    "RushX assesses your EV charger, explains the proposed repair and keeps you informed through inspection, approval, testing and return.",
+    "Transparent EV charger repair in Delhi NCR",
+    "RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.",
   ],
   "/services": [
     "EV Charger Repair in Delhi NCR",

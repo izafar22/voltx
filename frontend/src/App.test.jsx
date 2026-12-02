@@ -113,8 +113,8 @@ test('homepage search preview leads with repair process while visit contacts rem
   siteName.content = 'RushX';
   document.head.appendChild(siteName);
   await mount('/');
-  expect(document.title).toBe('EV Charger Repair in Delhi NCR | RushX');
-  expect(document.querySelector('meta[name="description"]').content).toBe('RushX assesses your EV charger, explains the proposed repair and keeps you informed through inspection, approval, testing and return.');
+  expect(document.title).toBe('Transparent EV charger repair in Delhi NCR | RushX');
+  expect(document.querySelector('meta[name="description"]').content).toBe('RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.');
   const address = container.querySelector('[aria-labelledby="coverage-heading"]');
   expect(address.hasAttribute('data-nosnippet')).toBe(false);
   expect(address.querySelector('a[href="tel:+918528077908"]').textContent).toBe('+91 85280 77908');
@@ -129,7 +129,8 @@ test('homepage search preview leads with repair process while visit contacts rem
   expect(container.querySelector('.rx-story-next a[href="/how-it-works"]').textContent).toContain('See how it works');
   expect(container.querySelector('.rx-lead').textContent).toContain('New Delhi');
   expect(container.querySelector('.rx-lead').textContent).not.toContain('Jamia Nagar');
-  await mount('/services');
+  await act(async () => container.querySelector('a[href="/services"]').dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })));
+  expect(window.location.pathname).toBe('/services');
   expect(document.querySelectorAll('meta[property="og:site_name"]')).toHaveLength(1);
   expect(document.title).toBe('EV Charger Repair in Delhi NCR | RushX');
   await act(async () => root.unmount());

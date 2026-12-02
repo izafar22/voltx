@@ -1296,3 +1296,8 @@ prevent future incomplete packages with the updated installed helper. Installing
 it is a prerequisite; current installed behavior must not be assumed updated.
 See docs/STAGING_CD.md for the current contract and operator sequence. No live
 configuration, helper installation or activation is performed by this change.
+
+
+## 2026-12-03 — owner-approved homepage search wording
+
+Owner approved restoring the homepage title **Transparent EV charger repair in Delhi NCR | RushX** and description **RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.**. This supersedes the earlier homepage metadata selection only. Shared route metadata supplies both React and pre-rendered public HTML; the static fallback head matches. Existing process summary, visit/contact details and snippet eligibility remain intact. Google may rewrite search results; no ranking outcome is claimed. Implementation is on feature/seo-transparent-homepage-title from fetched origin/repair-mvp at 9c3f923. Merge and production promotion require separate approval.
