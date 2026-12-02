@@ -1,5 +1,8 @@
 name: Tests
 on: [push, pull_request]
+permissions:
+  contents: read
+  actions: read
 jobs:
   test:
     # MongoDB 8 refuses kernels 6.19+ used by the moving ubuntu-latest image.
@@ -14,6 +17,8 @@ jobs:
           --health-timeout 5s
           --health-retries 12
     env:
+      # One-off exact-artifact production pair check; normal integration behavior is unchanged.
+      PRODUCTION_PAIR_CHECK: ${{ github.ref == 'refs/heads/feature/production-pr101-compatibility' || github.head_ref == 'feature/production-pr101-compatibility' }}
       MONGO_URL: mongodb://127.0.0.1:27017
       DB_NAME: voltx_ci
       JWT_SECRET: ci-only-secret-at-least-thirty-two-characters
@@ -25,6 +30,14 @@ jobs:
       RUSHX_DISPATCH_ADDRESS: Synthetic CI intake address (not for real dispatch)
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Select approved production backend for exact-artifact compatibility
+        if: env.PRODUCTION_PAIR_CHECK == 'true'
+        run: |
+          git diff --exit-code cbcabb2fe8413a76517c49fdf29c9d85034c50e8 -- frontend
+          git restore --source=0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1 -- backend
+          echo 'Testing frontend artifact cbcabb2 with unchanged production backend 0d82d7a; no deployment'
       - name: Oracle frontend deploy regression tests
         run: bash scripts/test-oracle-frontend-deploy.sh
       - name: Staging deployment regression tests
@@ -34,6 +47,8 @@ jobs:
           python-version: '3.12'
       - run: pip install -r backend/requirements.txt -r backend/requirements-test.txt
       - name: Start disposable API
+        env:
+          FRONTEND_INDEX_HTML: ${{ env.PRODUCTION_PAIR_CHECK == 'true' && format('{0}/frontend/build/index.html', github.workspace) || '/var/www/rushx/frontend/index.html' }}
         run: |
           cd backend
           uvicorn server:app --port 8001 > /tmp/voltx-api.log 2>&1 &
@@ -52,9 +67,59 @@ jobs:
       - run: corepack enable && cd frontend && yarn install --frozen-lockfile
       - run: cd frontend && CI=true yarn test --watchAll=false --runInBand
       - run: cd frontend && yarn build
+        if: env.PRODUCTION_PAIR_CHECK != 'true'
+      - name: Download exact staging-tested frontend artifact
+        if: env.PRODUCTION_PAIR_CHECK == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 46965971772
+          name: staging-release-cbcabb2fe8413a76517c49fdf29c9d85034c50e8
+          path: compatibility-input
+      - name: Validate and use exact artifact without rebuilding
+        if: env.PRODUCTION_PAIR_CHECK == 'true'
+        run: |
+          python - <<'PYTEST'
+          import importlib.util,json,pathlib,shutil,hashlib
+          spec=importlib.util.spec_from_file_location('deploy','scripts/deploy-staging.py')
+          deploy=importlib.util.module_from_spec(spec);spec.loader.exec_module(deploy)
+          root=pathlib.Path('compatibility-release');root.mkdir()
+          archive=pathlib.Path('compatibility-input/staging-release.tar.gz')
+          with archive.open('rb') as f: deploy.unpack(f,root)
+          metadata=json.loads((root/'release.json').read_text())
+          sha='cbcabb2fe8413a76517c49fdf29c9d85034c50e8'
+          assert metadata['sha']==sha and metadata['run_number']==736
+          assert deploy.validate_public_html(root/'frontend',metadata,sha,required=True)
+          shutil.copytree(root/'frontend','frontend/build')
+          pathlib.Path('production-pair.json').write_text(json.dumps(dict(frontend_sha=sha,backend_sha='0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1',source_run=46965971772,archive_sha256=hashlib.sha256(archive.read_bytes()).hexdigest(),rebuilt=False)))
+          PYTEST
+          node - <<'JS'
+          const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+          const root=path.resolve('frontend/build/public-html');
+          require('./frontend/scripts/public-html-artifact.cjs').validate(root,{expectedSha:'cbcabb2fe8413a76517c49fdf29c9d85034c50e8'});
+          fs.writeFileSync(path.join(os.tmpdir(),'rushx-public-html-candidate-path'),root);
+          JS
+      - name: Check actual preserved backend HTML fallback
+        if: env.PRODUCTION_PAIR_CHECK == 'true'
+        run: |
+          python - <<'PYTEST'
+          import urllib.request,urllib.error,pathlib
+          with urllib.request.urlopen('http://localhost:8001/app/profile') as r:
+            assert r.status==200 and r.read()==pathlib.Path('frontend/build/public-html/app-shell.html').read_bytes()
+          try: urllib.request.urlopen('http://localhost:8001/api/auth/me')
+          except urllib.error.HTTPError as e: assert e.code==401
+          else: raise AssertionError('Anonymous auth must fail')
+          PYTEST
+      - uses: actions/upload-artifact@v4
+        if: env.PRODUCTION_PAIR_CHECK == 'true'
+        with:
+          name: production-pair-evidence
+          path: production-pair.json
       - name: Validate isolated public HTML candidate
         run: |
-          node frontend/scripts/build-public-html-candidate.cjs --ci-check
+          if [[ "$PRODUCTION_PAIR_CHECK" != true ]]; then
+            node frontend/scripts/build-public-html-candidate.cjs --ci-check
+          fi
           node --test frontend/scripts/public-html-artifact.test.cjs frontend/scripts/prepare-public-html-staging.test.cjs frontend/scripts/package-staging-public-html.test.cjs
           sudo apt-get update -qq
           sudo apt-get install -y nginx-core
@@ -62,6 +127,7 @@ jobs:
         env:
           CI: 'true'
       - name: Upload public HTML review candidate (not deployed)
+        if: env.PRODUCTION_PAIR_CHECK != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: public-html-review-${{ github.sha }}
