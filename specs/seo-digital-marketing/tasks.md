@@ -690,3 +690,10 @@ HTTP/API/private/Studio checks and selected live browser/mobile checks passed.
 See SEO validation and STAGING_CD for fingerprints and restricted backup location.
 Next: owner staging acceptance; production selection/promotion requires separate
 approval. No production changes or ranking gains claimed.
+
+
+2026-12-02 fresh owner-requested staging evaluation:7/7 raw pre-rendered pages,
+17/17 referenced asset hashes and12/12 internal destination HTTP responses pass;
+selected browser hydration/theme/navigation/login checks pass. Detailed scope and
+limits in validation. Staging noindex retained; no production changes. Next remains
+owner staging acceptance and a separately authorised exact production selection.

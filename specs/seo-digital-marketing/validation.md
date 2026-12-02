@@ -1249,3 +1249,43 @@ Temporary viewport reset and test tab closed. No OTP/Google login, repair submis
 payment, provider send, real authenticated flow or full four-viewport audit tested.
 No synthetic live session substituted. Owner staging acceptance remains next;
 production still requires its own exact tested release selection and approval.
+
+
+## 2026-12-02 — requested fresh staging pre-rendering evaluation
+
+Release remains c18469a/run719. Raw HTTPS responses were parsed with JSDOM's
+script execution disabled (default); this proves source availability before
+JavaScript, not a browser's JavaScript-disabled visual mode. All7 public pages
+passed HTTP200, correct route marker, one H1, nonempty main text, title/description,
+production canonical, staging noindex and exact deployed-manifest document hash.
+
+| Route | Main text characters before JavaScript | Result |
+|---|---:|---|
+| / | 1489 | PASS |
+| /services | 4102 | PASS |
+| /about | 1150 | PASS |
+| /how-it-works | 2330 | PASS |
+| /faq | 1794 | PASS |
+| /privacy-policy | 3043 | PASS |
+| /data-deletion | 1532 | PASS |
+
+All17 unique referenced local assets returned200 and matched manifest SHA256s.
+All12 unique internal destination paths found in public HTML returned200; this is
+an HTTP destination check, not full functional acceptance of every destination.
+Selected login/app-profile/repair-new raw responses retained empty unmarked shells.
+No unexpected data-nosnippet or failed page/asset checks found in this scope.
+
+Fresh live browser evaluation: homepage theme toggled and restored; Services link
+navigation and direct Services reload showed expected content, loaded logos and
+/services document marker with no captured warning/error logs. Signed-out Book a
+Repair reached sign-in; a separate direct login startup completed to actual sign-in
+UI without warnings/errors. No OTP or other submission performed. A transient
+Checking your session state was observed during reload; independent direct startup
+completed normally. Test tabs closed; no live config/application change.
+
+Verdict: pre-rendering and selected hydration/metadata/asset checks PASS. Remaining
+limits: no browser JS-disabled visual run, new full responsive/accessibility audit,
+Lighthouse/field Core Web Vitals, real authenticated repair/payment acceptance or
+Google/AI ranking/citation assessment. Staging intentionally noindex. No production
+changes made. Temporary JSON output stayed outside Git; this checkpoint persists
+summary evidence in the existing harness.
