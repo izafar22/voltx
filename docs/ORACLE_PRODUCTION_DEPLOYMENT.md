@@ -72,3 +72,20 @@ A `401` on protected routes is not automatically an outage. Check application lo
 - Confirm exact `www` redirect destination, current DNS propagation, and HTTPS redirect behavior.
 - Audit the Emergent-hosted script, log/metric collection, certificate renewal dry-run, backup and restore, and deployment rollback process.
 - Reconcile older `context/architecture.md` and `context/progress-tracker.md` statements about Render with this newer **operator-observed** Oracle deployment.
+
+
+## 2026-12-03 — PR101 frontend release1.4.5
+
+Live frontend is cbcabb2fe8413a76517c49fdf29c9d85034c50e8 via
+release_20261203_version1.4.5; backend remains0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1,
+active PID173834. Existing Nginx root /var/www/rushx/frontend/public-html unchanged.
+Exact staging artifact passed preserved-backend compatibility CI46970021489.
+See SEO validation2026-12-03 for full evidence and fingerprints.
+
+Previous rendered frontend c18469a retained. Root-only recovery snapshot:
+/var/backups/rushx/pr101-20261202T211006Z. Rollback preflight passed:
+`sudo python3 /var/backups/rushx/pr101-20261202T211006Z/rollback.py --check`.
+Use `--apply` only for authorised/required recovery. No Nginx changes are needed for
+this rendered-to-rendered rollback. Earlier CSR rollback instructions describe older
+release pairs and must not be used for this selection. Backend/env/DNS/TLS unchanged;
+automatic production deploy remains disabled. Verify live state before later releases.

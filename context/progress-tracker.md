@@ -395,3 +395,14 @@ Owner approved restoring the homepage title **Transparent EV charger repair in D
 ### 2026-12-03 — owner-approved vehicle focus
 
 Owner accepted: “RushX assesses and repairs chargers for electric scooters, e-rickshaws and cars, subject to technical feasibility.” Homepage/Services copy and Services metadata now focus on these categories; truck section removed from public marketing. This supersedes earlier commercial truck copy, not the historical owner-reported capability. Historical requirements/research evidence is retained; truck targeting is deferred, outside current acquisition priorities. No application booking eligibility or technical acceptance policy changed. Included in PR #101; merge/deployment approval remains separate.
+
+
+## 2026-12-03 — PR101 production release1.4.5 verified
+
+Owner authorised promoting PR101. Frontend now cbcabb2 (release_20261203_version1.4.5)
+from the exact staging run736 artifact, checked with unchanged production backend
+0d82d7a in compatibility CI46970021489. Backend active PID173834, unchanged.
+Seven public pages/17 assets/12 links and approved metadata/category wording verified.
+Previous rendered frontend c18469a retained; guarded rollback preflight passed.
+Full provenance, hashes, limits and recovery: SEO validation checkpoint2026-12-03.
+No Nginx/backend/data/provider changes or ranking outcome claimed.

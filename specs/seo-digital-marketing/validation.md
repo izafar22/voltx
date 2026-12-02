@@ -1299,3 +1299,47 @@ Owner approved restoring Transparent EV charger repair in Delhi NCR | RushX and 
 ### 2026-12-03 — priority vehicle copy follow-up
 
 Owner-approved scooter/e-rickshaw/car wording applied to homepage and Services; removed public truck category/metadata references. Existing two frontend suites: 45/45 passed. Production build and public HTML candidate validation passed; generated home/services documents directly checked for all three categories and absence of truck marketing. Historical evidence retained, current acquisition focus superseded in design/tracker. No merge/deployment or ranking outcome claimed.
+
+
+## 2026-12-03 — PR101 production promotion, release1.4.5
+
+Owner explicitly authorised promoting merged PR101 from staging. PR101 merged into
+repair-mvp at cbcabb2fe8413a76517c49fdf29c9d85034c50e8. Staging run46965971772/run736
+passed; operator SSH confirmed both staging components at that SHA and active backend.
+Seven raw staging public pages matched the source artifact byte-for-byte with noindex.
+
+Production frontend before this promotion was c18469a3189f14103208c3a42354105845326744
+(release1.4.4). Backend was and remains 0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1,
+active PID173834. Dedicated restricted release-check keys returned publickey denial;
+operator SSH supplied the verified live paths/service state instead.
+
+Exact production combination CI46970021489 on feature/production-pr101-compatibility
+at0f5b831 reused existing test workflow with preserved production backend and downloaded
+staging artifact, without rebuilding frontend. Passed:446 backend tests (3 skipped),
+225 frontend tests,172 public browser checks and163 Storybook checks, plus existing
+artifact/routing/deployment checks. This evidence-only CI branch is not integration
+code to merge. Its artifact evidence confirms rebuilt=false and source archive hash
+8249d1ddb63262dbd3dd0d5dd957dc02c8cc3b89c8b4c2149a4cf8206efbe6ff.
+
+Frontend files were promoted unchanged; only parent release.json identifies the
+production selection. Production package SHA256:
+a224a97e52051d1200e0afa683a4ed6b1d5b0086de77ab853ea68fcc4bf79b3f.
+Active frontend: /var/www/rushx/releases/cbcabb2fe8413a76517c49fdf29c9d85034c50e8,
+release_20261203_version1.4.5. Completed2026-12-02T21:10:07Z (03December02:40IST).
+Existing snapshot-copy validation/locks reused; atomic frontend symlink switch only.
+No Nginx configuration/reload, backend restart/environment, database, DNS, TLS or
+provider changes. Automatic production deployment remains disabled.
+
+Post-promotion HTTP checks:7 public documents/17 assets hash-match;12 internal links
+resolve; private shells/API authentication/Studio/sitemap/llms and unknown404 preserved.
+Live homepage title and description match owner approval, home/services contain
+scooter/e-rickshaw/car wording and no truck marketing. No ranking outcome claimed.
+
+Rollback retained previous rendered release c18469a with unchanged rendered Nginx.
+Root-only backup: /var/backups/rushx/pr101-20261202T211006Z, containing baseline,
+Nginx snapshot, promotion record and guarded rollback.py. Command:
+`sudo python3 /var/backups/rushx/pr101-20261202T211006Z/rollback.py --check`
+passed. `--apply` switches to retained c18469a, verifies previous public documents,
+and restores the new release if verification fails. No production rollback was induced.
+Promotion itself had automatic rollback on post-switch failure; it was not needed.
+Next: owner production acceptance and normal crawl/acquisition monitoring.
