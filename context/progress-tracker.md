@@ -362,3 +362,26 @@ before later checkpoints. No application/deployment source changed during
 reconciliation. Fresh CI must pass before the authorised PR98 merge; automatic
 staging CD follows. No helper installation or rendering activation authorised
 by the merge request. Production remains unchanged.
+
+
+## 2026-12-02 — PR97/98 merged and staging verified
+
+PR97 merged at12c8bb5; PR98 atc18469a. Post-merge run46696464973/run719
+passed CI and automatic staging deployment. Read-only SSH/HTTPS confirms both
+components atc18469a, active backend, matching70-file rendered component and
+preserved CSR root. Detailed evidence: SEO validation checkpoint of this date.
+Next: owner staging UI acceptance, then reviewed helper-only installation and
+separately approved paired rendering activation/rollback. Old helper and live
+routing remain unchanged; no production changes or ranking gain claimed.
+
+
+## 2026-12-02 — staging rendering activated
+
+Owner explicitly authorised activation. Tested c18469a/run719 remains the frontend/
+backend source. Reviewed helper installed; Nginx and FastAPI select nested rendered
+pages/generic app shell, with compatible-package guard enabled. Actual configuration
+restoration rehearsal and reactivation passed. Seven raw document/asset checks,
+HTTP/API/private/Studio checks and selected live browser/mobile checks passed.
+See SEO validation and STAGING_CD for fingerprints and restricted backup location.
+Next: owner staging acceptance; production selection/promotion requires separate
+approval. No production changes or ranking gains claimed.
