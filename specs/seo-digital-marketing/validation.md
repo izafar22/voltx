@@ -1304,3 +1304,8 @@ Owner-approved scooter/e-rickshaw/car wording applied to homepage and Services; 
 ## 2026-12-03 — Home navigation verification
 
 Owner-approved first Home link uses existing shared desktop/mobile navigation, exact root active styling and existing close-on-click behavior; shared footer also gains Home. App.test.jsx39/39 passed, including actual Services-to-Home click, active state, mobile menu close and homepage content. Production build and existing public HTML candidate validation passed. Generated home/services first link/href and exact aria-current state verified directly. git diff --check passed. Full CI and viewport/browser visual review remain separate; no merge or deployment performed.
+
+
+### 2026-12-03 — navbar request action follow-up
+
+Replaced only navbar tracking link with Request a repair at /repairs/new; Sign In and footer tracking remain. App.test.jsx40/40 passed, including a real navbar click through the signed-out login boundary retaining /repairs/new. Production build and refreshed public HTML candidate validation passed; git diff --check passed. Full CI pending; no merge or deployment.

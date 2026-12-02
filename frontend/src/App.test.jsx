@@ -156,3 +156,18 @@ test('Home navigation returns from Services, marks the root active and closes th
   expect(container.querySelector('.rx-menu-toggle').getAttribute('aria-expanded')).toBe('false');
   expect(container.querySelector('h1').textContent).toContain('Repair when possible.');
 });
+
+
+test('navbar repair request retains booking destination at sign-in and closes the menu', async () => {
+  mockUser = null;
+  await mount('/');
+  const nav = container.querySelector('[aria-label="Main navigation"]');
+  const request = nav.querySelector('a[href="/repairs/new"]');
+  expect(request.textContent).toBe('Request a repair');
+  expect(nav.textContent).not.toContain('Track a repair');
+  expect(nav.querySelector('a[href="/login"]').textContent).toBe('Sign In');
+  await act(async () => container.querySelector('.rx-menu-toggle').click());
+  await act(async () => request.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })));
+  expect(window.location.pathname).toBe('/login');
+  expect(sessionStorage.getItem('rushx.repair-destination')).toBe('/repairs/new');
+});

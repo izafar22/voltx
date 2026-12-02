@@ -129,8 +129,8 @@ export default function PublicPage() {
               </NavLink>
             ))}
             <a href="/blog" onClick={() => setOpen(false)}>Blog</a>
-            <Link to="/repairs" onClick={() => setOpen(false)}>
-              Track a repair
+            <Link to="/repairs/new" onClick={() => setOpen(false)}>
+              Request a repair
             </Link>
             {user ? (
               <Link className="rx-account" to={homeFor(user.role)} onClick={() => setOpen(false)}>

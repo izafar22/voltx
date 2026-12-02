@@ -400,3 +400,8 @@ Owner accepted: “RushX assesses and repairs chargers for electric scooters, e-
 ## 2026-12-03 — owner-approved Home navigation
 
 Owner approved a visible Home link first in the public navigation, shared by desktop/mobile. Existing NavLink styling supplies the active indicator; Home uses exact-root matching. Existing logo-to-home and menu-close behavior retained. Shared footer list also includes Home consistently. No route, booking/auth or metadata changes. Branch feature/public-home-navigation from latest fetched origin/repair-mvp at cbcabb2; merge and production promotion remain separately gated.
+
+
+### 2026-12-03 — navbar booking action
+
+Owner explicitly selected replacing only the navbar Track a repair link with Request a repair, pointing to existing /repairs/new. Sign In/My account and footer tracking link retained. Shared desktop/mobile menu closes on selection; existing login/booking destination handling reused. Included with Home navigation in PR103. No auth or repair API change.
