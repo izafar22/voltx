@@ -155,9 +155,9 @@ test("every approved runtime asset matches its review manifest, is local WebP, a
 });
 
 
-test("services distinguish all vehicle categories while retaining equipment anchors and booking", () => {
+test("services distinguish priority vehicle categories while retaining equipment anchors and booking", () => {
   render(ServicesStory);
-  for (const title of ["E-rickshaw charger repair", "Electric scooter charger repair", "EV car charger repair", "EV truck charger repair"]) {
+  for (const title of ["E-rickshaw charger repair", "Electric scooter charger repair", "EV car charger repair"]) {
     expect([...el.querySelectorAll("h3")].some((h) => h.textContent === title)).toBe(true);
   }
   for (const id of ["pcb", "ac", "dc", "power"]) expect(el.querySelector(`#${id}`)).not.toBeNull();

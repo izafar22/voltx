@@ -1294,3 +1294,8 @@ summary evidence in the existing harness.
 ## 2026-12-03 — approved transparent homepage metadata
 
 Owner approved restoring Transparent EV charger repair in Delhi NCR | RushX and the assessment/findings/quotation/approval/progress description recorded in design. Static fallback and shared React/pre-render metadata updated. Focused App.test.jsx: 38/38 passed; production build compiled; local public HTML candidate validation passed across the existing route contract; direct generated homepage title/description/og:title assertions passed; git diff --check passed. Initial test run exposed that the old test used replaceState without notifying BrowserRouter, leaving the homepage mounted; corrected it to click the real Services link and verify destination plus unchanged Services title. No new test suite or runtime navigation change. No merge, deployment, Google setting or ranking change claimed. Full CI remains separate.
+
+
+### 2026-12-03 — priority vehicle copy follow-up
+
+Owner-approved scooter/e-rickshaw/car wording applied to homepage and Services; removed public truck category/metadata references. Existing two frontend suites: 45/45 passed. Production build and public HTML candidate validation passed; generated home/services documents directly checked for all three categories and absence of truck marketing. Historical evidence retained, current acquisition focus superseded in design/tracker. No merge/deployment or ranking outcome claimed.
