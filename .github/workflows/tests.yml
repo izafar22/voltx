@@ -48,7 +48,7 @@ jobs:
       - run: pip install -r backend/requirements.txt -r backend/requirements-test.txt
       - name: Start disposable API
         env:
-          FRONTEND_INDEX_HTML: ${{ env.PRODUCTION_PAIR_CHECK == 'true' && format('{0}/frontend/build/public-html/app-shell.html', github.workspace) || '/var/www/rushx/frontend/index.html' }}
+          FRONTEND_INDEX_HTML: ${{ env.PRODUCTION_PAIR_CHECK == 'true' && format('{0}/frontend/build/index.html', github.workspace) || '/var/www/rushx/frontend/index.html' }}
         run: |
           cd backend
           uvicorn server:app --port 8001 > /tmp/voltx-api.log 2>&1 &
