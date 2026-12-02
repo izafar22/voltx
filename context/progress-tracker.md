@@ -418,3 +418,14 @@ Owner approved a visible Home link first in the public navigation, shared by des
 ### 2026-12-03 — navbar booking action
 
 Owner explicitly selected replacing only the navbar Track a repair link with Request a repair, pointing to existing /repairs/new. Sign In/My account and footer tracking link retained. Shared desktop/mobile menu closes on selection; existing login/booking destination handling reused. Included with Home navigation in PR103. No auth or repair API change.
+
+
+## 2026-12-03 — PR101 production release1.4.5 verified
+
+Owner authorised promoting PR101. Frontend now cbcabb2 (release_20261203_version1.4.5)
+from the exact staging run736 artifact, checked with unchanged production backend
+0d82d7a in compatibility CI46970021489. Backend active PID173834, unchanged.
+Seven public pages/17 assets/12 links and approved metadata/category wording verified.
+Previous rendered frontend c18469a retained; guarded rollback preflight passed.
+Full provenance, hashes, limits and recovery: SEO validation checkpoint2026-12-03.
+No Nginx/backend/data/provider changes or ranking outcome claimed.
