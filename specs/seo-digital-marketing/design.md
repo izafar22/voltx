@@ -1316,3 +1316,8 @@ Owner approved a visible Home link first in the public navigation, shared by des
 ### 2026-12-03 — navbar booking action
 
 Owner explicitly selected replacing only the navbar Track a repair link with Request a repair, pointing to existing /repairs/new. Sign In/My account and footer tracking link retained. Shared desktop/mobile menu closes on selection; existing login/booking destination handling reused. Included with Home navigation in PR103. No auth or repair API change.
+
+
+## 2026-12-04 — owner-approved matching Services title
+
+Owner explicitly requested /services use the same title as homepage: **Transparent EV charger repair in Delhi NCR | RushX**. Shared route metadata supplies React document/Open Graph and pre-rendered HTML titles. Services description/content remain unchanged. This supersedes prior unique-title preference for these two routes only; Google can select different search wording. Branch feature/services-transparent-title originates from fetched origin/repair-mvp at80e4301. Merge and deployment remain separately gated.

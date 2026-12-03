@@ -4,7 +4,7 @@ export const publicPageMeta = {
     "RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.",
   ],
   "/services": [
-    "EV Charger Repair in Delhi NCR",
+    "Transparent EV charger repair in Delhi NCR",
     "Charger repair for electric scooters, e-rickshaws and cars in Delhi NCR. Inspection, repair approval and free pickup arranged with RushX.",
   ],
   "/how-it-works": [
