@@ -142,3 +142,19 @@ Rollback retains previous rendered frontendcbcabb2/release1.4.5. Root-only backu
 Use `--apply` only for required/authorised recovery; no Nginx changes needed for this
 rendered-to-rendered pair. Backend/environment/DNS/TLS unchanged and automatic
 production deployment disabled. Earlier rollback paths describe older release pairs.
+
+
+## 2026-12-04 — current frontend release1.4.7
+
+Frontend2872011baf2601fe64315c0581e04e9f00b98de7,
+release_20261204_version1.4.7. Backend remains0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1,
+active PID173834. Nginx/rendered routing/environment unchanged. Exact staging artifact
+passed compatibility CI47202984090; matching Home/Services title verified on both
+sites and in fresh production browser.7 pages/17 assets/12 links passed.
+
+Previous rendered frontend80e4301/release1.4.6 retained. Root-only rollback backup:
+/var/backups/rushx/services-title-20261203T212112Z. Preflight passed:
+`sudo python3 /var/backups/rushx/services-title-20261203T212112Z/rollback.py --check`.
+Use --apply only for authorised/required recovery. No Nginx change needed for this
+rendered pair. Earlier rollback paths apply to older releases. Full artifact hashes,
+initial CI retry and interrupted-upload/direct-download provenance: SEO validation.

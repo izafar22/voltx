@@ -1472,3 +1472,55 @@ or deliberately induced. Next: owner production acceptance and acquisition monit
 ## 2026-12-04 — matching Services title verification
 
 Owner requested Services use homepage title Transparent EV charger repair in Delhi NCR | RushX. Shared metadata and existing navigation assertion updated. App.test.jsx40/40 passed; production build and public HTML candidate validation passed. Generated home/services title and og:title directly asserted equal to owner wording. git diff --check passed. Description/content/canonical and routes unchanged. Full CI pending; no merge/deployment claimed.
+
+
+## 2026-12-04 — PR105 matching Services title, production1.4.7
+
+Owner requested matching Services title on both environments and then said continue
+through implementation/release. PR105 base repair-mvp, head270e37e, mergeable with
+both PR CI runs passed; no review submissions/unresolved threads. CodeRabbit skipped,
+not an approval. PR105 merged at2872011baf2601fe64315c0581e04e9f00b98de7.
+
+Integration run47201679557/run754 attempt1 failed existing backend test
+`test_address_crud_concurrency_and_defaults_real_mongo`: actual concurrent responses
+[200,429], expected[200,409]. No backend change in this title PR. One unchanged-commit
+failed-job retry (attempt2) passed full CI and staging deployment; initial failure
+retained as evidence, not claimed fixed. Staging SSH verified frontend/backend2872011,
+active backend PID300395. Seven staging public pages match artifact; noindex retained.
+
+Exact production pair CI47202984090, temporary branch
+feature/production-services-title-compatibility ate937a9a, used downloaded artifact
+and preserved production backend0d82d7a without rebuilding frontend. Passed446 backend
+(3skipped),227 frontend,172 public browser and163 Storybook tests plus artifact/routing
+checks. Source run47201679557, archive SHA256
+2af6f0770d77e45c71f3222e36408789f9beb42d8d6b24385521c82153c95b3e.
+Temporary workflow branch is compatibility evidence, not integration code to merge.
+
+Mac-to-production large SSH/SFTP/rsync transfers reset before activation. Short SSH
+commands worked and disk/memory/services were healthy; no root cause established.
+VM downloaded the exact GitHub artifact via private temporary signed link; hash matched
+CI. No token or signed URL committed. VM only extracted/validated compiled frontend
+and packaged it with production release metadata, with no application compilation.
+Final production package hash:
+1d5316cf06467e6fe7598531c79ffad101638bc8dd923d00552143ab5bb2e6a6.
+Earlier partial uploads were not promoted; deployment validates final archive hash.
+
+Production promotion completed2026-12-03T21:21:13Z (04December02:51IST).
+Frontend:/var/www/rushx/releases/2872011baf2601fe64315c0581e04e9f00b98de7,
+release_20261204_version1.4.7. Backend remains0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1,
+active PID173834 unchanged. No Nginx/config/reload, backend/environment restart,
+DNS/TLS, data/provider changes. Automatic production deployment remains disabled.
+
+Verified raw Home/Services titles on staging and production equal
+**Transparent EV charger repair in Delhi NCR | RushX**. Fresh production browser at
+/services confirms rendered document title. Full production HTTP verification:
+7 pages/17 assets hash-match,12 internal links resolve; private/API/Studio/sitemap/
+llms/unknown404 checks passed. Services content/description unchanged; no ranking
+outcome or Google-displayed title update claimed.
+
+Previous rendered frontend80e4301/release1.4.6 retained. Root-only backup:
+/var/backups/rushx/services-title-20261203T212112Z. Guarded recovery preflight passed:
+`sudo python3 /var/backups/rushx/services-title-20261203T212112Z/rollback.py --check`.
+Use --apply only for required/authorised recovery; it restores1.4.6, verifies prior
+HTTP pages and returns to1.4.7 if verification fails. Promotion also had automatic
+post-switch rollback; no rollback was required or deliberately induced.

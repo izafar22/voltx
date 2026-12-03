@@ -184,3 +184,12 @@ routing. Navbar adds Home and replaces tracking with Request a repair at existin
 active PID173834, no restart/environment change. Exact staging artifact checked with
 that backend in CI47033788566. Previous rendered frontendcbcabb2 retained. Recovery
 and full evidence are in SEO validation2026-12-03; older dated checkpoints are history.
+
+
+## 2026-12-04 — production title1.4.7 checkpoint
+
+Frontend2872011/release_20261204_version1.4.7 changes only shared Services title to
+match homepage. Production backend0d82d7a remains active PID173834 without restart
+or environment change; existing rendered routing unchanged. Exact staging artifact
+passed compatibility CI47202984090. Prior rendered frontend80e4301 retained;
+full provenance/recovery in SEO validation2026-12-04.

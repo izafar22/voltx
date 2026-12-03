@@ -445,3 +445,14 @@ passed. Full evidence/recovery: SEO validation2026-12-03. No ranking outcome cla
 ## 2026-12-04 — owner-approved matching Services title
 
 Owner explicitly requested /services use the same title as homepage: **Transparent EV charger repair in Delhi NCR | RushX**. Shared route metadata supplies React document/Open Graph and pre-rendered HTML titles. Services description/content remain unchanged. This supersedes prior unique-title preference for these two routes only; Google can select different search wording. Branch feature/services-transparent-title originates from fetched origin/repair-mvp at80e4301. Merge and deployment remain separately gated.
+
+
+## 2026-12-04 — matching Services title live, production1.4.7
+
+PR105 merged2872011. Integration run754 passed on one unchanged-commit retry after
+an existing address concurrency test received429; failure remains recorded.
+Exact artifact passed production-backend compatibility CI47202984090, then promoted
+as release1.4.7. Frontend2872011; backend0d82d7a active PID173834 unchanged.
+Home/Services title matches owner wording on both environments, including fresh
+production browser.7 pages/17 assets/12 links passed. Previous1.4.6 retained;
+guarded rollback preflight passed. Full provenance/recovery: SEO validation2026-12-04.
