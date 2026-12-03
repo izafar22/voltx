@@ -132,7 +132,7 @@ test('homepage search preview leads with repair process while visit contacts rem
   await act(async () => container.querySelector('a[href="/services"]').dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })));
   expect(window.location.pathname).toBe('/services');
   expect(document.querySelectorAll('meta[property="og:site_name"]')).toHaveLength(1);
-  expect(document.title).toBe('EV Charger Repair in Delhi NCR | RushX');
+  expect(document.title).toBe('Transparent EV charger repair in Delhi NCR | RushX');
   await act(async () => root.unmount());
   root = createRoot(container);
   siteName.remove();

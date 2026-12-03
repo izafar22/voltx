@@ -440,3 +440,8 @@ compatibility CI47033788566. Production frontend now80e4301/release1.4.6; backen
 0d82d7a active PID173834 unchanged. Home/Request a repair/Sign In verified live;
 7 pages/17 assets/12 links passed. Previous1.4.5 retained, guarded rollback preflight
 passed. Full evidence/recovery: SEO validation2026-12-03. No ranking outcome claimed.
+
+
+## 2026-12-04 — owner-approved matching Services title
+
+Owner explicitly requested /services use the same title as homepage: **Transparent EV charger repair in Delhi NCR | RushX**. Shared route metadata supplies React document/Open Graph and pre-rendered HTML titles. Services description/content remain unchanged. This supersedes prior unique-title preference for these two routes only; Google can select different search wording. Branch feature/services-transparent-title originates from fetched origin/repair-mvp at80e4301. Merge and deployment remain separately gated.

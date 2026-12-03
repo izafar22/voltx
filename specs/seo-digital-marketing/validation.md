@@ -1467,3 +1467,8 @@ promotion record and rollback.py. Guarded preflight passed:
 `--apply` switches to retained1.4.5 and verifies HTTP documents; verification failure
 restores1.4.6. Promotion also had automatic post-switch rollback; no rollback needed
 or deliberately induced. Next: owner production acceptance and acquisition monitoring.
+
+
+## 2026-12-04 — matching Services title verification
+
+Owner requested Services use homepage title Transparent EV charger repair in Delhi NCR | RushX. Shared metadata and existing navigation assertion updated. App.test.jsx40/40 passed; production build and public HTML candidate validation passed. Generated home/services title and og:title directly asserted equal to owner wording. git diff --check passed. Description/content/canonical and routes unchanged. Full CI pending; no merge/deployment claimed.
