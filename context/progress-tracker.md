@@ -429,3 +429,8 @@ Seven public pages/17 assets/12 links and approved metadata/category wording ver
 Previous rendered frontend c18469a retained; guarded rollback preflight passed.
 Full provenance, hashes, limits and recovery: SEO validation checkpoint2026-12-03.
 No Nginx/backend/data/provider changes or ranking outcome claimed.
+
+
+## 2026-12-04 — owner-approved matching Services title
+
+Owner explicitly requested /services use the same title as homepage: **Transparent EV charger repair in Delhi NCR | RushX**. Shared route metadata supplies React document/Open Graph and pre-rendered HTML titles. Services description/content remain unchanged. This supersedes prior unique-title preference for these two routes only; Google can select different search wording. Branch feature/services-transparent-title originates from fetched origin/repair-mvp at80e4301. Merge and deployment remain separately gated.

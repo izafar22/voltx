@@ -1417,3 +1417,8 @@ passed. `--apply` switches to retained c18469a, verifies previous public documen
 and restores the new release if verification fails. No production rollback was induced.
 Promotion itself had automatic rollback on post-switch failure; it was not needed.
 Next: owner production acceptance and normal crawl/acquisition monitoring.
+
+
+## 2026-12-04 — matching Services title verification
+
+Owner requested Services use homepage title Transparent EV charger repair in Delhi NCR | RushX. Shared metadata and existing navigation assertion updated. App.test.jsx40/40 passed; production build and public HTML candidate validation passed. Generated home/services title and og:title directly asserted equal to owner wording. git diff --check passed. Description/content/canonical and routes unchanged. Full CI pending; no merge/deployment claimed.
