@@ -387,6 +387,19 @@ Next: owner staging acceptance; production selection/promotion requires separate
 approval. No production changes or ranking gains claimed.
 
 
+## 2026-12-02 — production rendering1.4.4 verified
+
+Owner authorised PR99 merge and production promotion with rollback. PR99 merged
+at9c3f923. Production frontend now c18469a (release_20261202_version1.4.4);
+backend remains0d82d7a, active PID173834 without restart/environment change.
+Exact existing frontend artifact passed production-backend compatibility CI46836113783.
+Seven public pages and17 assets verified; production hydration/navigation/login
+checks passed. Previous frontend8646215 plus matching Nginx config and root-only
+rollback script retained. Full evidence/recovery procedure: SEO validation and
+ORACLE_PRODUCTION_DEPLOYMENT checkpoint below. Next: owner production acceptance,
+then read-only crawl/acquisition monitoring; no ranking improvement claimed.
+
+
 ## 2026-12-03 — owner-approved homepage search wording
 
 Owner approved restoring the homepage title **Transparent EV charger repair in Delhi NCR | RushX** and description **RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.**. This supersedes the earlier homepage metadata selection only. Shared route metadata supplies both React and pre-rendered public HTML; the static fallback head matches. Existing process summary, visit/contact details and snippet eligibility remain intact. Google may rewrite search results; no ranking outcome is claimed. Implementation is on feature/seo-transparent-homepage-title from fetched origin/repair-mvp at 9c3f923. Merge and production promotion require separate approval.
@@ -395,3 +408,24 @@ Owner approved restoring the homepage title **Transparent EV charger repair in D
 ### 2026-12-03 — owner-approved vehicle focus
 
 Owner accepted: “RushX assesses and repairs chargers for electric scooters, e-rickshaws and cars, subject to technical feasibility.” Homepage/Services copy and Services metadata now focus on these categories; truck section removed from public marketing. This supersedes earlier commercial truck copy, not the historical owner-reported capability. Historical requirements/research evidence is retained; truck targeting is deferred, outside current acquisition priorities. No application booking eligibility or technical acceptance policy changed. Included in PR #101; merge/deployment approval remains separate.
+
+
+## 2026-12-03 — owner-approved Home navigation
+
+Owner approved a visible Home link first in the public navigation, shared by desktop/mobile. Existing NavLink styling supplies the active indicator; Home uses exact-root matching. Existing logo-to-home and menu-close behavior retained. Shared footer list also includes Home consistently. No route, booking/auth or metadata changes. Branch feature/public-home-navigation from latest fetched origin/repair-mvp at cbcabb2; merge and production promotion remain separately gated.
+
+
+### 2026-12-03 — navbar booking action
+
+Owner explicitly selected replacing only the navbar Track a repair link with Request a repair, pointing to existing /repairs/new. Sign In/My account and footer tracking link retained. Shared desktop/mobile menu closes on selection; existing login/booking destination handling reused. Included with Home navigation in PR103. No auth or repair API change.
+
+
+## 2026-12-03 — PR101 production release1.4.5 verified
+
+Owner authorised promoting PR101. Frontend now cbcabb2 (release_20261203_version1.4.5)
+from the exact staging run736 artifact, checked with unchanged production backend
+0d82d7a in compatibility CI46970021489. Backend active PID173834, unchanged.
+Seven public pages/17 assets/12 links and approved metadata/category wording verified.
+Previous rendered frontend c18469a retained; guarded rollback preflight passed.
+Full provenance, hashes, limits and recovery: SEO validation checkpoint2026-12-03.
+No Nginx/backend/data/provider changes or ranking outcome claimed.

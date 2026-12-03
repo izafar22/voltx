@@ -19,6 +19,7 @@ import { DataDeletion, PrivacyPolicy } from "./PolicyPages";
 import "./PublicPage.css";
 import { publicPageMeta as meta } from "./metadata";
 const nav = [
+  ["/", "Home"],
   ["/services", "Services"],
   ["/how-it-works", "How it works"],
   ["/about", "About"],
@@ -123,13 +124,13 @@ export default function PublicPage() {
             className={open ? "is-open" : ""}
           >
             {nav.map(([to, label]) => (
-              <NavLink key={to} to={to} onClick={() => setOpen(false)}>
+              <NavLink key={to} to={to} end={to === "/"} onClick={() => setOpen(false)}>
                 {label}
               </NavLink>
             ))}
             <a href="/blog" onClick={() => setOpen(false)}>Blog</a>
-            <Link to="/repairs" onClick={() => setOpen(false)}>
-              Track a repair
+            <Link to="/repairs/new" onClick={() => setOpen(false)}>
+              Request a repair
             </Link>
             {user ? (
               <Link className="rx-account" to={homeFor(user.role)} onClick={() => setOpen(false)}>

@@ -1291,6 +1291,70 @@ changes made. Temporary JSON output stayed outside Git; this checkpoint persists
 summary evidence in the existing harness.
 
 
+## 2026-12-02 — owner-authorised production rendering1.4.4
+
+PR99 merged at9c3f923410e8a06e4fd49f8f9e0621feea7c9c25. Live baseline verified
+through operator-key SSH after restricted production-check key authentication failed:
+frontend8646215, backend0d82d7a, active PID173834. All22 tracked backend runtime
+Python sources matched Git0d82d7a. Production environment fallback is unset, using
+its existing /var/www/rushx/frontend/index.html default. Compatible package keeps
+that root as generic shell; no backend environment change/restart is needed.
+
+Exact frontend/backend pair CI:
+https://github.com/izafar22/voltx/actions/runs/46836113783
+One-off branch-scoped mode reused existing Tests, restored0d82d7a only inside
+disposable CI, confirmed frontend source matchesc18469a, downloaded original
+staging artifact from run46696464973/run719 and did not rebuild it. Actual old
+FastAPI private-shell/auth checks,446 backend tests (3 skipped),225 frontend tests,
+19 artifact/config/package checks,172 public browser and163 Storybook checks passed.
+CI orchestration commit75fcd4e is not the deployed artifact SHA and its branch-only
+workflow change was not merged into repair-mvp. Evidence report pins frontendc18469a,
+backend0d82d7a and original archive SHA256
+640ef4e2775f5d3234953be178414ef9834f427ea8ba720a6f517fd2338fcee9.
+
+Production compiled frontend remains exactlyc18469a3189f14103208c3a42354105845326744,
+with release_20261202_version1.4.4 pointing at that source. Only production release
+provenance JSON was added outside the rendered component. Frontend-only package
+SHA25616ccc2aee3499c73f7e8e87fb3e03e8cac4343defb5814a76b9d8c91bf38ee4a.
+No staging backend source was promoted. Backend remains
+0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1 at
+/opt/rushx/releases/0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1/backend,
+ActiveState=active, MainPID173834 before/after. Environment fingerprint unchanged.
+
+Existing release-switch secure snapshot/asset validation and production locks reused.
+New frontend snapshot /var/www/rushx/releases/c18469a... is root-owned; frontend
+symlink switched only after validation. Nginx selects frontend/public-html, exact
+/release.json reads parent provenance, public exact routes serve rendered HTML and
+private routes serve generic shell. Existing API prefix/headers/timeouts, Studio,
+TLS/DNS and backend service/config preserved. No production helper permissions,
+auth credentials, migrations, provider actions or automatic-deploy settings changed.
+Automatic production variable remained false; automatic deploy job skipped.
+
+Promotion completed2026-12-02T08:01:21.442565Z (13:31 IST). Nginx before fingerprint
+ a5a368721cdabde4c6c88add2ef291e2494240f5575ac04b14bfb9b5f71d565b;
+active fingerprint908edf9ff2feb9ff66dd074fd21923506e182a844c958315835a3c38f3dce5ed.
+Root-only backup: /var/backups/rushx/rendering-20261202T080117Z.
+Previous frontend86462158127987fd7b58155bdbaef7b25d9bb119 retained. Snapshot-specific
+rollback.py supports read-only --check and guarded --apply of frontend/config pair.
+--check passed (backup/config fingerprints, prior release, backend/environment).
+Production failure path automatically restores pair on verification failure; no
+failure occurred and no deliberate production rollback was performed. Staging
+configuration restoration rehearsal and existing CI rollback regressions provide
+prior recovery evidence. Do not claim a new production failure rehearsal.
+
+External verification:7/7 raw public documents passed exact component hash, route
+marker, one H1, title/description/canonical, nonempty text and absence of noindex;
+17/17 referenced assets matched bytes,12/12 internal destinations returned200
+(HTTP status check only). Private generic shells, anonymous auth401, API200,
+blog/sitemap/llms statuses, unknown/static/docs404 and slash/encoded308 checked.
+Nginx syntax passed. Live production browser confirmed homepage theme toggle and
+restoration, Services navigation/direct reload, loaded logos and expected marker;
+signed-out Book a Repair and direct login reload worked with no captured warnings/
+errors. No credentials, OTP, repair submission, payment or provider test performed.
+No new full mobile/JS-disabled visual/performance/GSC/AI-citation evaluation claimed.
+Owner production acceptance and later crawl/organic measurements remain next.
+
+
 ## 2026-12-03 — approved transparent homepage metadata
 
 Owner approved restoring Transparent EV charger repair in Delhi NCR | RushX and the assessment/findings/quotation/approval/progress description recorded in design. Static fallback and shared React/pre-render metadata updated. Focused App.test.jsx: 38/38 passed; production build compiled; local public HTML candidate validation passed across the existing route contract; direct generated homepage title/description/og:title assertions passed; git diff --check passed. Initial test run exposed that the old test used replaceState without notifying BrowserRouter, leaving the homepage mounted; corrected it to click the real Services link and verify destination plus unchanged Services title. No new test suite or runtime navigation change. No merge, deployment, Google setting or ranking change claimed. Full CI remains separate.
@@ -1299,3 +1363,57 @@ Owner approved restoring Transparent EV charger repair in Delhi NCR | RushX and 
 ### 2026-12-03 — priority vehicle copy follow-up
 
 Owner-approved scooter/e-rickshaw/car wording applied to homepage and Services; removed public truck category/metadata references. Existing two frontend suites: 45/45 passed. Production build and public HTML candidate validation passed; generated home/services documents directly checked for all three categories and absence of truck marketing. Historical evidence retained, current acquisition focus superseded in design/tracker. No merge/deployment or ranking outcome claimed.
+
+
+## 2026-12-03 — Home navigation verification
+
+Owner-approved first Home link uses existing shared desktop/mobile navigation, exact root active styling and existing close-on-click behavior; shared footer also gains Home. App.test.jsx39/39 passed, including actual Services-to-Home click, active state, mobile menu close and homepage content. Production build and existing public HTML candidate validation passed. Generated home/services first link/href and exact aria-current state verified directly. git diff --check passed. Full CI and viewport/browser visual review remain separate; no merge or deployment performed.
+
+
+### 2026-12-03 — navbar request action follow-up
+
+Replaced only navbar tracking link with Request a repair at /repairs/new; Sign In and footer tracking remain. App.test.jsx40/40 passed, including a real navbar click through the signed-out login boundary retaining /repairs/new. Production build and refreshed public HTML candidate validation passed; git diff --check passed. Full CI pending; no merge or deployment.
+
+
+## 2026-12-03 — PR101 production promotion, release1.4.5
+
+Owner explicitly authorised promoting merged PR101 from staging. PR101 merged into
+repair-mvp at cbcabb2fe8413a76517c49fdf29c9d85034c50e8. Staging run46965971772/run736
+passed; operator SSH confirmed both staging components at that SHA and active backend.
+Seven raw staging public pages matched the source artifact byte-for-byte with noindex.
+
+Production frontend before this promotion was c18469a3189f14103208c3a42354105845326744
+(release1.4.4). Backend was and remains 0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1,
+active PID173834. Dedicated restricted release-check keys returned publickey denial;
+operator SSH supplied the verified live paths/service state instead.
+
+Exact production combination CI46970021489 on feature/production-pr101-compatibility
+at0f5b831 reused existing test workflow with preserved production backend and downloaded
+staging artifact, without rebuilding frontend. Passed:446 backend tests (3 skipped),
+225 frontend tests,172 public browser checks and163 Storybook checks, plus existing
+artifact/routing/deployment checks. This evidence-only CI branch is not integration
+code to merge. Its artifact evidence confirms rebuilt=false and source archive hash
+8249d1ddb63262dbd3dd0d5dd957dc02c8cc3b89c8b4c2149a4cf8206efbe6ff.
+
+Frontend files were promoted unchanged; only parent release.json identifies the
+production selection. Production package SHA256:
+a224a97e52051d1200e0afa683a4ed6b1d5b0086de77ab853ea68fcc4bf79b3f.
+Active frontend: /var/www/rushx/releases/cbcabb2fe8413a76517c49fdf29c9d85034c50e8,
+release_20261203_version1.4.5. Completed2026-12-02T21:10:07Z (03December02:40IST).
+Existing snapshot-copy validation/locks reused; atomic frontend symlink switch only.
+No Nginx configuration/reload, backend restart/environment, database, DNS, TLS or
+provider changes. Automatic production deployment remains disabled.
+
+Post-promotion HTTP checks:7 public documents/17 assets hash-match;12 internal links
+resolve; private shells/API authentication/Studio/sitemap/llms and unknown404 preserved.
+Live homepage title and description match owner approval, home/services contain
+scooter/e-rickshaw/car wording and no truck marketing. No ranking outcome claimed.
+
+Rollback retained previous rendered release c18469a with unchanged rendered Nginx.
+Root-only backup: /var/backups/rushx/pr101-20261202T211006Z, containing baseline,
+Nginx snapshot, promotion record and guarded rollback.py. Command:
+`sudo python3 /var/backups/rushx/pr101-20261202T211006Z/rollback.py --check`
+passed. `--apply` switches to retained c18469a, verifies previous public documents,
+and restores the new release if verification fails. No production rollback was induced.
+Promotion itself had automatic rollback on post-switch failure; it was not needed.
+Next: owner production acceptance and normal crawl/acquisition monitoring.
