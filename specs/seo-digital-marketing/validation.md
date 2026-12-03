@@ -1417,3 +1417,53 @@ passed. `--apply` switches to retained c18469a, verifies previous public documen
 and restores the new release if verification fails. No production rollback was induced.
 Promotion itself had automatic rollback on post-switch failure; it was not needed.
 Next: owner production acceptance and normal crawl/acquisition monitoring.
+
+
+## 2026-12-03 — PR100/102/103 merged, navigation production1.4.6
+
+Owner authorised reviewing/merging recent PRs and production promotion. Reviewed
+PR100/102/103 metadata, diffs, CI and review threads: no submitted reviews or unresolved
+review threads; CodeRabbit skipped (draft/repository policy), not a review PASS.
+PR100 had append-only documentation conflicts. Its head58a20eb and PR102 headad797ed
+were merged into PR103, retaining historical production records and newer navigation
+checkpoints. Fresh combined headbbe85d0 passed both CI46977712040/46977700715.
+PR103 merged via merge commit80e4301a394a9d51630d7554548c7e90fcc42478; GitHub also
+recorded PR100 and102 MERGED because original heads were retained. Other older
+unrelated open PRs were outside this release scope.
+
+Integration CI/CD47033704020/run747 passed. Operator SSH verified staging frontend
+and backend at80e4301, active PID272317. Seven raw public pages matched the downloaded
+artifact and retained noindex. Live browser confirmed Services-to-Home and navbar
+Request a repair-to-login. No OTP/login/provider or repair submission performed.
+
+Production pair CI47033788566 on temporary feature/production-navigation-compatibility
+atc77510e used the exact staging artifact with preserved production backend0d82d7a,
+without rebuilding frontend. Passed447 backend tests (2skipped),227 frontend tests,
+172 public browser checks and163 Storybook checks, plus existing artifact/routing
+checks. The temporary CI workflow branch is not integration/release source to merge.
+Source archive SHA256c8b1643a4027950c10279a1490b39ab82ea1b5df60bc3068725517c5f9ce0f9e.
+Production package SHA256ff6d7907e0bcfd716d05e3691509aaddd68bf6919aaa88dcebbd4338aa0f54bc.
+Only parent release.json identifies production selection; compiled files unchanged.
+
+Owner-approved promotion completed2026-12-03T04:28:09Z (09:58IST). Frontend now
+/var/www/rushx/releases/80e4301a394a9d51630d7554548c7e90fcc42478,
+release_20261203_version1.4.6. Backend remains
+/opt/rushx/releases/0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1/backend,
+active PID173834 unchanged. Atomic frontend switch reused existing snapshot-copy
+validation/locks. No Nginx/configuration/reload, backend restart/environment, DNS,
+TLS, data or provider changes. Automatic production deployment remains disabled.
+Dedicated check keys previously rejected; operator SSH verified live state.
+
+Production verification:7 public pages/17 assets hash-match,12 internal links resolve,
+private shells/API authentication/Studio/sitemap/llms/unknown404 preserved; no snippet
+exclusions introduced. Live browser confirmed Home returns from Services to homepage
+and Request a repair opens existing sign-in screen. Sign In remains unchanged.
+No new OTP/session creation/customer transaction or ranking improvement claimed.
+
+Retained previous rendered frontendcbcabb2 (release1.4.5). Root-only backup:
+/var/backups/rushx/navigation-20261203T042808Z contains baseline, Nginx snapshot,
+promotion record and rollback.py. Guarded preflight passed:
+`sudo python3 /var/backups/rushx/navigation-20261203T042808Z/rollback.py --check`.
+`--apply` switches to retained1.4.5 and verifies HTTP documents; verification failure
+restores1.4.6. Promotion also had automatic post-switch rollback; no rollback needed
+or deliberately induced. Next: owner production acceptance and acquisition monitoring.
