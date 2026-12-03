@@ -126,3 +126,35 @@ Use `--apply` only for authorised/required recovery. No Nginx changes are needed
 this rendered-to-rendered rollback. Earlier CSR rollback instructions describe older
 release pairs and must not be used for this selection. Backend/env/DNS/TLS unchanged;
 automatic production deploy remains disabled. Verify live state before later releases.
+
+
+## 2026-12-03 — current frontend release1.4.6
+
+Current frontend:80e4301a394a9d51630d7554548c7e90fcc42478,
+release_20261203_version1.4.6. Backend remains0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1,
+active PID173834. Nginx root /var/www/rushx/frontend/public-html unchanged.
+Exact staging run747 artifact passed compatibility CI47033788566; seven documents,
+17 assets,12 links and live navbar booking/home transitions verified.
+
+Rollback retains previous rendered frontendcbcabb2/release1.4.5. Root-only backup:
+/var/backups/rushx/navigation-20261203T042808Z. Guarded rollback preflight passed:
+`sudo python3 /var/backups/rushx/navigation-20261203T042808Z/rollback.py --check`.
+Use `--apply` only for required/authorised recovery; no Nginx changes needed for this
+rendered-to-rendered pair. Backend/environment/DNS/TLS unchanged and automatic
+production deployment disabled. Earlier rollback paths describe older release pairs.
+
+
+## 2026-12-04 — current frontend release1.4.7
+
+Frontend2872011baf2601fe64315c0581e04e9f00b98de7,
+release_20261204_version1.4.7. Backend remains0d82d7a53c07b2fb3dcde4b2943dd2fcc205e9c1,
+active PID173834. Nginx/rendered routing/environment unchanged. Exact staging artifact
+passed compatibility CI47202984090; matching Home/Services title verified on both
+sites and in fresh production browser.7 pages/17 assets/12 links passed.
+
+Previous rendered frontend80e4301/release1.4.6 retained. Root-only rollback backup:
+/var/backups/rushx/services-title-20261203T212112Z. Preflight passed:
+`sudo python3 /var/backups/rushx/services-title-20261203T212112Z/rollback.py --check`.
+Use --apply only for authorised/required recovery. No Nginx change needed for this
+rendered pair. Earlier rollback paths apply to older releases. Full artifact hashes,
+initial CI retry and interrupted-upload/direct-download provenance: SEO validation.

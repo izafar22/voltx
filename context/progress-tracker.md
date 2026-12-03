@@ -431,6 +431,28 @@ Full provenance, hashes, limits and recovery: SEO validation checkpoint2026-12-0
 No Nginx/backend/data/provider changes or ranking outcome claimed.
 
 
+## 2026-12-03 — latest navigation merged and production1.4.6 verified
+
+Owner authorised recent PR merges and production promotion. PR100/102 histories
+reconciled into103; fresh combined CI passed and all three are MERGED at integration
+80e4301. Staging run747 verified; exact artifact with production backend passed
+compatibility CI47033788566. Production frontend now80e4301/release1.4.6; backend
+0d82d7a active PID173834 unchanged. Home/Request a repair/Sign In verified live;
+7 pages/17 assets/12 links passed. Previous1.4.5 retained, guarded rollback preflight
+passed. Full evidence/recovery: SEO validation2026-12-03. No ranking outcome claimed.
+
+
 ## 2026-12-04 — owner-approved matching Services title
 
 Owner explicitly requested /services use the same title as homepage: **Transparent EV charger repair in Delhi NCR | RushX**. Shared route metadata supplies React document/Open Graph and pre-rendered HTML titles. Services description/content remain unchanged. This supersedes prior unique-title preference for these two routes only; Google can select different search wording. Branch feature/services-transparent-title originates from fetched origin/repair-mvp at80e4301. Merge and deployment remain separately gated.
+
+
+## 2026-12-04 — matching Services title live, production1.4.7
+
+PR105 merged2872011. Integration run754 passed on one unchanged-commit retry after
+an existing address concurrency test received429; failure remains recorded.
+Exact artifact passed production-backend compatibility CI47202984090, then promoted
+as release1.4.7. Frontend2872011; backend0d82d7a active PID173834 unchanged.
+Home/Services title matches owner wording on both environments, including fresh
+production browser.7 pages/17 assets/12 links passed. Previous1.4.6 retained;
+guarded rollback preflight passed. Full provenance/recovery: SEO validation2026-12-04.

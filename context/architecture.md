@@ -174,3 +174,22 @@ checks passed. Previous frontend8646215 plus matching Nginx config and root-only
 rollback script retained. Full evidence/recovery procedure: SEO validation and
 ORACLE_PRODUCTION_DEPLOYMENT checkpoint below. Next: owner production acceptance,
 then read-only crawl/acquisition monitoring; no ranking improvement claimed.
+
+
+## 2026-12-03 — production navigation1.4.6 checkpoint
+
+Frontend80e4301 (release_20261203_version1.4.6) uses existing rendered public HTML
+routing. Navbar adds Home and replaces tracking with Request a repair at existing
+/repairs/new; Sign In and footer tracking remain. Production backend stays0d82d7a,
+active PID173834, no restart/environment change. Exact staging artifact checked with
+that backend in CI47033788566. Previous rendered frontendcbcabb2 retained. Recovery
+and full evidence are in SEO validation2026-12-03; older dated checkpoints are history.
+
+
+## 2026-12-04 — production title1.4.7 checkpoint
+
+Frontend2872011/release_20261204_version1.4.7 changes only shared Services title to
+match homepage. Production backend0d82d7a remains active PID173834 without restart
+or environment change; existing rendered routing unchanged. Exact staging artifact
+passed compatibility CI47202984090. Prior rendered frontend80e4301 retained;
+full provenance/recovery in SEO validation2026-12-04.
