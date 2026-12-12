@@ -339,7 +339,7 @@ function RepairsTab({ repairs, customers, chargers }) {
     if (statusFilter !== "all" && r.status !== statusFilter) return false;
     const needle = q.trim().toLowerCase();
     if (!needle) return true;
-    const cust = custById[r.user_id];
+    const cust = custById[r.user_id] || r.guest_contact;
     return [
       r.repair_request_number, r.status, r.charger_id,
       r.charger_info?.brand, r.charger_info?.model, r.charger_info?.serial_number,
@@ -381,7 +381,7 @@ function RepairsTab({ repairs, customers, chargers }) {
                   <TableCell className="font-mono font-medium">{r.repair_request_number}</TableCell>
                   <TableCell><Badge className={`rounded-full ${REPAIR_STATUS_BADGE[r.status] || "bg-secondary text-foreground"}`}>{REPAIR_STATUS_LABEL[r.status] || r.status}</Badge></TableCell>
                   <TableCell className="text-sm">{r.charger_id || [r.charger_info?.brand, r.charger_info?.model].filter(Boolean).join(" ") || "—"}</TableCell>
-                  <TableCell className="text-sm">{custById[r.user_id]?.name || <span className="font-mono text-xs">{r.user_id}</span>}</TableCell>
+                  <TableCell className="text-sm">{custById[r.user_id]?.name || r.guest_contact?.name || <span className="font-mono text-xs">{r.user_id}</span>}</TableCell>
                   <TableCell className="text-sm">{new Date(r.created_at).toLocaleDateString("en-IN")}</TableCell>
                   <TableCell className="text-right font-mono">{r.estimate ? inr0(r.estimate.total) : "—"}</TableCell>
                 </TableRow>
@@ -440,7 +440,7 @@ function RepairDetailPanel({ id, onBack, custById, chargerById }) {
   if (isLoading) return <div className="py-16 text-center"><Loader2 className="h-6 w-6 animate-spin text-charging mx-auto" /></div>;
   if (isError || !r) return <div className="py-16 text-center text-sm text-muted-foreground">Could not load this repair request.</div>;
 
-  const cust = custById[r.user_id];
+  const cust = custById[r.user_id] || r.guest_contact;
   const charger = r.charger_id ? chargerById[r.charger_id] : null;
   const nextStatuses = (REPAIR_NEXT[r.status] || []).filter((s) => !CUSTOMER_DECISIONS.includes(s));
 
@@ -461,6 +461,7 @@ function RepairDetailPanel({ id, onBack, custById, chargerById }) {
             <p className="text-xs uppercase tracking-widest text-muted-foreground mb-1">Customer</p>
             <p className="text-sm font-medium">{cust?.name || "Unknown"}</p>
             <p className="text-sm text-muted-foreground font-mono">{cust?.phone || r.user_id}</p>
+            <p className="text-xs text-muted-foreground mt-1">{r.guest_contact && !r.guest_claimed_by ? `Guest contact (unverified) · ${r.guest_contact.city}. Confirm contact before acceptance.` : null}</p>
             <p className="text-xs text-muted-foreground mt-1">{r.customer_type === "STATION_OWNER" ? "Station owner request" : "Retail customer"}</p>
           </div>
           <div>

@@ -149,7 +149,7 @@ for (const pathname of ["/privacy-policy", "/data-deletion"])
       fullPage: true,
     });
   });
-test("service cards link to matching details and primary CTA retains destination", async ({
+test("service cards lead to guest intake without login", async ({
   page,
 }) => {
   await page.goto("/");
@@ -160,16 +160,9 @@ test("service cards link to matching details and primary CTA retains destination
     .getByRole("link", { name: "Request an assessment" })
     .first()
     .click();
-  await expect(page).toHaveURL(/\/login$/);
-  expect(
-    await page.evaluate(() =>
-      sessionStorage.getItem("rushx.repair-destination"),
-    ),
-  ).toBe("/repairs/new");
-  await expect(
-    page.getByRole("button", { name: "Continue with Google" }),
-  ).toBeVisible();
-  await expect(page.getByLabel("Phone number")).toBeVisible();
+  await expect(page).toHaveURL(/\/repairs\/new$/);
+  await expect(page.getByRole("form", { name: "Guest repair enquiry" })).toBeVisible();
+  await expect(page.getByLabel("Mobile number")).toBeVisible();
 });
 test("SMS sign-in resumes existing repair form", async ({ page }) => {
   await page.route("**/api/auth/request-otp", (r) =>
@@ -192,6 +185,7 @@ test("SMS sign-in resumes existing repair form", async ({ page }) => {
     .getByRole("link", { name: "Book a Repair", exact: true })
     .first()
     .click();
+  await page.getByRole("link", { name: "Sign in", exact: true }).click();
   await page.getByLabel("Phone number").fill("9876543210");
   await page.getByRole("button", { name: "Send OTP", exact: true }).click();
   await page.getByLabel("Six-digit code").fill("123456");
@@ -203,6 +197,7 @@ test("Google callback session resumes intended repair and public home stays acce
   page,
 }) => {
   await page.goto("/repairs/new");
+  await page.getByRole("link", { name: "Sign in", exact: true }).click();
   await expect(page).toHaveURL(/\/login$/);
   await page.unroute("**/*");
   await page.route("**/*", (r) => {
@@ -265,6 +260,8 @@ test("public theme persists through existing login and an authenticated screen",
     .getByRole("link", { name: "Book a Repair", exact: true })
     .first()
     .click();
+  await expect(page).toHaveURL(/\/repairs\/new$/);
+  await page.getByRole("link", { name: "Sign in", exact: true }).click();
   await expect(page).toHaveURL(/\/login$/);
   await expect(page.locator("html")).toHaveCSS("color-scheme", "dark");
   await page.route("**/api/auth/me", (r) =>
@@ -396,6 +393,7 @@ test("Google entry remains same-origin and resumes the pending repair after call
     return r.fulfill({ status: 302, headers: { location: "/login" } });
   });
   await page.goto("/repairs/new");
+  await page.getByRole("link", { name: "Sign in", exact: true }).click();
   await expect(page).toHaveURL(/\/login$/);
   await page
     .getByRole("button", { name: "Continue with Google", exact: true })

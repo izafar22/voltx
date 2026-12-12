@@ -30,7 +30,7 @@ jest.mock('@/pages/customer/ChargerPage', () => () => { mockChargingMount(); ret
 jest.mock('@/pages/customer/LivePage', () => () => { mockChargingMount(); return <p>Live page</p>; }, { virtual: true });
 jest.mock('@/pages/customer/WalletPage', () => () => { mockChargingMount(); return <p>Wallet page</p>; }, { virtual: true });
 jest.mock('@/pages/customer/HistoryPage', () => () => { mockChargingMount(); return <p>History page</p>; }, { virtual: true });
-jest.mock('@/pages/customer/RepairNew', () => () => <p>Existing repair form</p>, { virtual: true });
+jest.mock('./pages/customer/RepairNew', () => () => <p>Existing repair form</p>, { virtual: true });
 jest.mock('@/pages/customer/RepairDetail', () => () => <p>Existing repair detail</p>, { virtual: true });
 jest.mock('@/pages/customer/RepairsList', () => () => <p>Existing repair list</p>, { virtual: true });
 jest.mock('@/pages/owner/OwnerDashboard', () => () => <p>Owner console</p>, { virtual: true });
@@ -50,7 +50,7 @@ test.each(['/app/wallet', '/app/history', '/app/charger/IND000001', '/app/live/s
 test.each([['/repairs', 'list'], ['/repairs/new', 'form'], ['/repairs/r1', 'detail']])('authenticated repair route %s stays available', async (path, page) => {
   await mount(path); expect(window.location.pathname).toBe(path); expect(container.textContent).toContain(`Existing repair ${page}`);
 });
-test.each(['/app', '/repairs/new', '/repairs/r1', '/app/charger/IND000001'])('unauthenticated %s still requires login', async path => {
+test.each(['/app', '/repairs/r1', '/app/charger/IND000001'])('unauthenticated %s still requires login', async path => {
   mockUser = null; await mount(path); expect(window.location.pathname).toBe('/login'); expect(mockChargingMount).not.toHaveBeenCalled();
 });
 test('session loading does not prematurely redirect', async () => {
@@ -99,8 +99,10 @@ test.each([
   expect(container.querySelector('h1').textContent).toBe(heading);
   expect(document.querySelector('link[rel="canonical"]').href).toBe(canonical);
 });
-test('repair destination is retained at the existing login boundary', async () => {
+test('optional sign-in retains the repair destination after guest intake is offered', async () => {
   mockUser = null; await mount('/repairs/new');
+  expect(container.querySelector('form[aria-label="Guest repair enquiry"]')).not.toBeNull();
+  await act(async () => container.querySelector('a[href="/login"]').click());
   expect(sessionStorage.getItem('rushx.repair-destination')).toBe('/repairs/new');
 });
 
@@ -158,7 +160,7 @@ test('Home navigation returns from Services, marks the root active and closes th
 });
 
 
-test('navbar repair request retains booking destination at sign-in and closes the menu', async () => {
+test('navbar repair request opens guest intake and closes the menu', async () => {
   mockUser = null;
   await mount('/');
   const nav = container.querySelector('[aria-label="Main navigation"]');
@@ -168,6 +170,8 @@ test('navbar repair request retains booking destination at sign-in and closes th
   expect(nav.querySelector('a[href="/login"]').textContent).toBe('Sign In');
   await act(async () => container.querySelector('.rx-menu-toggle').click());
   await act(async () => request.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })));
-  expect(window.location.pathname).toBe('/login');
-  expect(sessionStorage.getItem('rushx.repair-destination')).toBe('/repairs/new');
+  expect(window.location.pathname).toBe('/repairs/new');
+  expect(container.querySelector('form[aria-label="Guest repair enquiry"]')).not.toBeNull();
 });
+
+jest.mock('@/lib/utils', () => require('./lib/utils'), { virtual: true });

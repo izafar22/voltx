@@ -7,6 +7,7 @@ if __package__:
     from .services.whatsapp_service import payment_received_notification
     from .services.payment_service import PaymentService, ManualPaymentProcessor
     from .demo_chargers import seed_demo_chargers
+    from .guest_repairs import guest_router
     from .customer_profile import ProfileService, profile_router
     from .auth_service import AuthService, AuthSettings, auth_router, normalize_phone
     from .services.studio_cms import studio_router, REVALIDATE_PATH
@@ -19,6 +20,7 @@ else:
     from services.whatsapp_service import payment_received_notification
     from services.payment_service import PaymentService, ManualPaymentProcessor
     from demo_chargers import seed_demo_chargers
+    from guest_repairs import guest_router
     from customer_profile import ProfileService, profile_router
     from auth_service import AuthService, AuthSettings, auth_router, normalize_phone
     from services.studio_cms import studio_router, REVALIDATE_PATH
@@ -46,6 +48,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.exception_handlers import request_validation_exception_handler
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
+import sys
 import logging
 import uuid
 import math
@@ -756,6 +759,7 @@ def sanitize_repair(r, user):
     if user["role"] != "admin" and r.get("diagnosis"):
         r["diagnosis"] = {k: v for k, v in r["diagnosis"].items() if k not in INTERNAL_DIAGNOSIS_FIELDS}
     if user["role"] != "admin":
+        r.pop("guest_contact", None)
         for field in ("incoming_shipment", "return_shipment", "estimate"):
             if r.get(field):
                 r[field] = {k: v for k, v in r[field].items() if k != "notes"}
@@ -1258,6 +1262,7 @@ async def trusted_origin(request: Request, call_next):
     return response
 
 
+api_router.include_router(guest_router(lambda: sys.modules[__name__]))
 api_router.include_router(webhook_router(lambda: db, lambda: WhatsAppSettings.from_env()))
 app.include_router(api_router)
 # Growth Studio blog, sitemap and pages at any address. Last: it ends with a catch-all GET route.
