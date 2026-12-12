@@ -58,3 +58,9 @@ must not leak newly introduced secret fields on rollback: claim hashes are store
 outside repair documents in the existing auth_limits store with TTL, not in normal
 repair API serialization. Capability expires server-side after 24 hours. Existing
 records remain admin-visible; account claim requires this version.
+
+
+Post-merge concurrency correction: AuthService.limit retries the same bounded
+non-upsert increment after DuplicateKeyError. This distinguishes a first-bucket
+insert collision from actual quota exhaustion without allowing an increment past
+maximum. No counters are reset, no test-only quota bypass and no quota increases.

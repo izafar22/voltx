@@ -445,3 +445,10 @@ feature/guest-repair-enquiries starts at fetched origin/repair-mvp 2872011.
 Existing queue/auth/limits reused; guest contact remains unverified and automated
 WhatsApp disabled. See specs/guest-repair-enquiries/tasks.md for actual tests and
 merge/deployment state. No conversion improvement or live customer submission claimed.
+
+
+Guest enquiry release gate: PR106 merged dacea85 only after both exact-head CI
+runs passed. Post-merge49014343191 caught intermittent concurrent first-bucket
+quota rejection in the new real-Mongo test; staging deployment skipped, previous
+2872011/run754 remains active (SSH verified). Follow-up fixes bounded quota retry
+without weakening limits; see guest-repair-enquiries/tasks.md. No production change.

@@ -172,7 +172,13 @@ class AuthService:
             await self.db.auth_limits.update_one({"_id": identity, "count": {"$lt": maximum}},
                 {"$inc": {"count": 1}, "$setOnInsert": {"expires_at": now + timedelta(seconds=seconds * 2)}}, upsert=True)
         except DuplicateKeyError:
-            raise HTTPException(429, "Too many requests. Try again later.", headers={"Retry-After": str(seconds)}) from None
+            # Concurrent first use can race the upsert of this unique bucket.
+            # Retry only the bounded increment, never another insert or an
+            # unconditional increment: an exhausted quota must remain exhausted.
+            result = await self.db.auth_limits.update_one(
+                {"_id": identity, "count": {"$lt": maximum}}, {"$inc": {"count": 1}})
+            if not result.modified_count:
+                raise HTTPException(429, "Too many requests. Try again later.", headers={"Retry-After": str(seconds)}) from None
 
     async def request_otp(self, phone: str, ip: str | None, binding=None):
         ip = ip or "unknown"

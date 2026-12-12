@@ -1,6 +1,10 @@
 """Guest intake and ownership boundaries on disposable isolated databases."""
 import asyncio
 import pytest
+from unittest.mock import patch
+from types import SimpleNamespace
+from fastapi import HTTPException
+from pymongo.errors import DuplicateKeyError
 from datetime import timedelta
 from uuid import uuid4
 
@@ -72,18 +76,19 @@ def test_guest_validation_origin_expiry_and_throttling():
 
 
 @pytest.mark.parametrize("real", [False, True], ids=["mock", "real_mongo"])
-def test_guest_concurrent_retries_and_single_owner(real):
+@pytest.mark.parametrize("attempt", range(5))
+def test_guest_concurrent_retries_and_single_owner(real, attempt):
     async def scenario(auth, db, browser, clock):
         body = payload()
         responses = await asyncio.gather(*[browser.post('/api/guest-repairs', json=body) for _ in range(3)])
-        assert all(r.status_code == 200 for r in responses)
+        assert all(r.status_code == 200 for r in responses), [(r.status_code, r.text) for r in responses]
         assert len({r.json()['id'] for r in responses}) == 1
         assert await db.repair_requests.count_documents({}) == 1
         receipt = responses[0].json()
         await sign_in(auth, db, browser)
         claim = {'id': receipt['id'], 'token': receipt['claim_token']}
         responses = await asyncio.gather(*[browser.post('/api/guest-repairs/claim', json=claim) for _ in range(3)])
-        assert all(r.status_code == 200 for r in responses)
+        assert all(r.status_code == 200 for r in responses), [(r.status_code, r.text) for r in responses]
         assert (await db.repair_requests.find_one({'id': receipt['id']}))['revision'] == 1
         # A later holder of the same number cannot steal a linked enquiry.
         await db.users.update_one({'user_id': 'customer'}, {'$unset': {'phone': '', 'phone_verified_at': ''}})
@@ -100,4 +105,30 @@ def test_guest_ip_quota_is_persistent_and_blocks_new_submissions():
             assert (await browser.post('/api/guest-repairs', json=body)).status_code == 200
         assert (await browser.post('/api/guest-repairs', json=payload())).status_code == 429
         assert await db.repair_requests.count_documents({}) == 1
+    run(scenario)
+
+
+def test_shared_quota_first_bucket_race_preserves_exhaustion():
+    async def scenario(auth, db, browser, clock):
+        original = db.auth_limits.update_one
+        collided = False
+
+        async def race(query, update, **options):
+            nonlocal collided
+            if options.get('upsert') and not collided:
+                collided = True
+                # Another caller wins creation before our upsert commits.
+                await original({'_id': query['_id']}, {'$set': {'count': 1, 'expires_at': clock[0] + timedelta(hours=2)}}, upsert=True)
+                raise DuplicateKeyError('Synthetic first-bucket insert race')
+            return await original(query, update, **options)
+
+        with patch.object(auth, 'db', SimpleNamespace(auth_limits=SimpleNamespace(update_one=race))):
+            await auth.limit('synthetic-guest-quota', 2, 3600)
+            for _ in range(3):
+                with pytest.raises(HTTPException) as failure:
+                    await auth.limit('synthetic-guest-quota', 2, 3600)
+                assert failure.value.status_code == 429
+        record = await db.auth_limits.find_one({'count': 2})
+        assert collided and record
+        assert await db.auth_limits.count_documents({}) == 1
     run(scenario)
