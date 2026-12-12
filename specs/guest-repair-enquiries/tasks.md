@@ -8,8 +8,8 @@ Use tasks.md (repository convention) for the requested task plan.
 - [x] G02 Finalize requirements, review design and sequence acceptance tasks.
 - [x] G03 Implement validated guest persistence, abuse controls and verified claim.
 - [x] G04 Implement public intake/confirmation/account offer and admin contact display.
-- [ ] G05 Add security, retry, frontend and browser regression coverage; test/build.
-- [ ] G06 Update canonical context, review diff and open PR targeting repair-mvp.
+- [x] G05 Add security, retry, frontend and browser regression coverage; test/build.
+- [x] G06 Update canonical context, review diff and open PR targeting repair-mvp.
 - [ ] G07 Resolve review/check failures, verify actual base/head and merge once green.
 - [ ] G08 Verify post-merge CI/staging CD and read-only active revisions; hand off UI test.
 
@@ -23,6 +23,11 @@ Evidence and remaining limits will be appended here. No production release autho
   Initial broader run: 18 passed, two existing real-Mongo tests failed because
   localhost:27017 refused connection. Not treated as successful integration tests.
   Real Mongo concurrency and the complete backend suite remain CI gates.
-- Full Playwright matrix is running (320/375/768/1280, both themes where configured).
+- Full Playwright matrix: 184 passed at 320/375/768/1280, both themes where
+  configured. Additional session-storage failure coverage: 4 passed (one per width).
 - No new indexes, migrations, environment settings, provider sends or live records.
 - Original branch docs/production-navigation-1.4.6 and its open PR104 are preserved.
+
+PR: https://github.com/izafar22/voltx/pull/106 (base repair-mvp verified).
+CI-gated merge/staging tasks remain pending as of this pre-merge checkpoint; use
+the PR merge record and its integration Tests run for subsequent live status.
