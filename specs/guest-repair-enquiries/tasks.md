@@ -10,7 +10,7 @@ Use tasks.md (repository convention) for the requested task plan.
 - [x] G04 Implement public intake/confirmation/account offer and admin contact display.
 - [x] G05 Add security, retry, frontend and browser regression coverage; test/build.
 - [x] G06 Update canonical context, review diff and open PR targeting repair-mvp.
-- [ ] G07 Resolve review/check failures, verify actual base/head and merge once green.
+- [x] G07 Resolve review/check failures, verify actual base/head and merge once green.
 - [ ] G08 Verify post-merge CI/staging CD and read-only active revisions; hand off UI test.
 
 Evidence and remaining limits will be appended here. No production release authorized.
@@ -31,3 +31,24 @@ Evidence and remaining limits will be appended here. No production release autho
 PR: https://github.com/izafar22/voltx/pull/106 (base repair-mvp verified).
 CI-gated merge/staging tasks remain pending as of this pre-merge checkpoint; use
 the PR merge record and its integration Tests run for subsequent live status.
+
+## Post-merge gate caught quota initialization race
+
+PR106 merged dacea85 after exact-head push/PR CI passed: 482 backend passed /3
+skipped,226 frontend,188 browser and163 Storybook checks. Integration run
+49014343191 then failed the new real-Mongo concurrent claim assertion (481 passed,
+3 skipped); deploy-staging was skipped and staging stayed2872011/run754.
+
+Source audit identifies the shared limiter's concurrent first-upsert DuplicateKey
+path: it returned429 even when the winning bucket was below quota. Follow-up
+feature/guest-repair-quota-concurrency starts from fetched dacea85. It retries only
+a conditional bounded increment after an insert collision; it cannot increment an
+exhausted bucket. Deterministic collision/exhaustion regression plus five isolated
+mock/real-Mongo repetitions cover this path, with response details on failures.
+This is a protected-auth shared utility correction; all auth tests remain required.
+G08 remains pending; do not deploy the failed candidate manually or bypass CI.
+
+Follow-up local evidence: deterministic quota-collision regression fails against
+unmodified dacea85 and passes with the bounded-increment correction. Nine mock
+cases passed (including exhausted quotas); full isolated local Mongo guest/auth/
+profile coverage is running. No frontend or deployment changes in the correction.
