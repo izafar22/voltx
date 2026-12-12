@@ -7,7 +7,7 @@ function PolicyShell({ eyebrow, title, intro, children }) {
         <p className="rx-eyebrow">RushX / {eyebrow}</p>
         <h1>{title}</h1>
         <p className="rx-lead">{intro}</p>
-        <p className="rx-policy-date">Last updated: 20 November 2026</p>
+        <p className="rx-policy-date">Last updated: 13 December 2026</p>
       </header>
       <div className="rx-policy-body">{children}</div>
     </article>
@@ -44,6 +44,15 @@ export function PrivacyPolicy() {
           your decisions, status history, payment amounts and references, and
           courier or tracking details.
         </p>
+      </section>
+      <section>
+        <h2>Guest repair enquiries</h2>
+        <p>You can submit an enquiry without an account. We store your name,
+          unverified mobile number, service city and charger/problem details so
+          our team can assess and contact you about your request. Optional account
+          linking requires the same verified phone and a private browser-session
+          claim capability, which expires after 24 hours. Guest submission does
+          not enable automated WhatsApp updates.</p>
       </section>
       <section>
         <h2>Why we use it</h2>

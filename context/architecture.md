@@ -174,3 +174,18 @@ checks passed. Previous frontend8646215 plus matching Nginx config and root-only
 rollback script retained. Full evidence/recovery procedure: SEO validation and
 ORACLE_PRODUCTION_DEPLOYMENT checkpoint below. Next: owner production acceptance,
 then read-only crawl/acquisition monitoring; no ranking improvement claimed.
+
+
+## Guest repair enquiries (2026-12-13, implementation branch)
+
+`/repairs/new` now offers anonymous intake while retaining RepairNew for signed-in
+customers. `backend/guest_repairs.py` inserts REQUESTED into existing repair_requests
+with unverified guest_contact and no user creation, lifecycle consent or outbox send.
+Admin queue/detail uses guest contact fallback. Existing auth_limits provides
+persistent quotas and separate 24-hour claim capabilities; existing Mongo primary
+key deduplicates guest submissions without a schema/index migration. Optional
+explicit claim requires capability plus matching currently verified customer phone
+and conditionally transfers the same repair to that account. Existing repair
+authorization applies afterwards. Guest contact is admin-only in API responses.
+Specs and verification: `specs/guest-repair-enquiries/`. This paragraph describes
+source implementation; merge/staging evidence must be checked in its tasks.md.

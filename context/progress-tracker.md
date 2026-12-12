@@ -434,3 +434,14 @@ No Nginx/backend/data/provider changes or ranking outcome claimed.
 ## 2026-12-04 — owner-approved matching Services title
 
 Owner explicitly requested /services use the same title as homepage: **Transparent EV charger repair in Delhi NCR | RushX**. Shared route metadata supplies React document/Open Graph and pre-rendered HTML titles. Services description/content remain unchanged. This supersedes prior unique-title preference for these two routes only; Google can select different search wording. Branch feature/services-transparent-title originates from fetched origin/repair-mvp at80e4301. Merge and deployment remain separately gated.
+
+
+## 2026-12-13 — guest repair enquiries
+
+Owner authorized guest submission without account creation, optional account access
+afterwards, requirements/design/tasks, CI-gated PR merge into repair-mvp and automatic
+staging CD. Production promotion is not part of this scope. Branch
+feature/guest-repair-enquiries starts at fetched origin/repair-mvp 2872011.
+Existing queue/auth/limits reused; guest contact remains unverified and automated
+WhatsApp disabled. See specs/guest-repair-enquiries/tasks.md for actual tests and
+merge/deployment state. No conversion improvement or live customer submission claimed.

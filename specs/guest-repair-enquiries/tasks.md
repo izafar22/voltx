@@ -1,0 +1,28 @@
+# Guest enquiry tasks
+
+Owner authorized end-to-end implementation and CI-gated merge/staging on 2026-12-13.
+Requirements → source/security design review → task review completed in that order.
+Use tasks.md (repository convention) for the requested task plan.
+
+- [x] G01 Recover harness, fetch repair-mvp, inspect overlapping PRs/auth/booking/CD.
+- [x] G02 Finalize requirements, review design and sequence acceptance tasks.
+- [x] G03 Implement validated guest persistence, abuse controls and verified claim.
+- [x] G04 Implement public intake/confirmation/account offer and admin contact display.
+- [ ] G05 Add security, retry, frontend and browser regression coverage; test/build.
+- [ ] G06 Update canonical context, review diff and open PR targeting repair-mvp.
+- [ ] G07 Resolve review/check failures, verify actual base/head and merge once green.
+- [ ] G08 Verify post-merge CI/staging CD and read-only active revisions; hand off UI test.
+
+Evidence and remaining limits will be appended here. No production release authorized.
+
+## Local verification (2026-12-13)
+
+- `CI=true yarn test --watchAll=false --runInBand`: 21 suites, 226 tests passed.
+- `yarn build`: production bundle compiled successfully.
+- Backend guest/profile tests excluding real_mongo: 19 passed, 3 deselected.
+  Initial broader run: 18 passed, two existing real-Mongo tests failed because
+  localhost:27017 refused connection. Not treated as successful integration tests.
+  Real Mongo concurrency and the complete backend suite remain CI gates.
+- Full Playwright matrix is running (320/375/768/1280, both themes where configured).
+- No new indexes, migrations, environment settings, provider sends or live records.
+- Original branch docs/production-navigation-1.4.6 and its open PR104 are preserved.

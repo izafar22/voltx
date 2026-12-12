@@ -10,7 +10,7 @@ import ChargerPage from "@/pages/customer/ChargerPage";
 import LivePage from "@/pages/customer/LivePage";
 import WalletPage from "@/pages/customer/WalletPage";
 import HistoryPage from "@/pages/customer/HistoryPage";
-import RepairNew from "@/pages/customer/RepairNew";
+import RepairEntry from "./pages/customer/GuestRepairEnquiry";
 import RepairDetail from "@/pages/customer/RepairDetail";
 import RepairsList from "@/pages/customer/RepairsList";
 import OwnerDashboard from "@/pages/owner/OwnerDashboard";
@@ -33,7 +33,7 @@ function App({ initialTheme } = {}) {
         <Route path="/app/live/:id" element={<ProtectedRoute roles={["customer", "admin", "owner"]}>{FEATURES.charging ? <LivePage /> : <Navigate to="/app" replace />}</ProtectedRoute>} />
 
         <Route path="/repairs" element={<ProtectedRoute roles={["customer", "admin", "owner"]}>{FEATURES.repair ? <RepairsList /> : <Navigate to="/app" replace />}</ProtectedRoute>} />
-        <Route path="/repairs/new" element={<ProtectedRoute roles={["customer", "admin", "owner"]}>{FEATURES.repair ? <RepairNew /> : <Navigate to="/app" replace />}</ProtectedRoute>} />
+        <Route path="/repairs/new" element={FEATURES.repair ? <RepairEntry /> : <Navigate to="/app" replace />} />
         <Route path="/repairs/:id" element={<ProtectedRoute roles={["customer", "admin", "owner"]}>{FEATURES.repair ? <RepairDetail /> : <Navigate to="/app" replace />}</ProtectedRoute>} />
 
         <Route path="/owner" element={<ProtectedRoute roles={["owner", "admin"]}><OwnerDashboard /></ProtectedRoute>} />
