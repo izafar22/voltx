@@ -48,7 +48,7 @@ export function PrivacyPolicy() {
       <section>
         <h2>Guest repair enquiries</h2>
         <p>You can submit an enquiry without an account. We store your name,
-          unverified mobile number, service city and charger/problem details so
+          unverified mobile number and charger/problem details so
           our team can assess and contact you about your request. Optional account
           linking requires the same verified phone and a private browser-session
           claim capability, which expires after 24 hours. Guest submission does

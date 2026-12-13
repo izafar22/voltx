@@ -64,3 +64,9 @@ Post-merge concurrency correction: AuthService.limit retries the same bounded
 non-upsert increment after DuplicateKeyError. This distinguishes a first-bucket
 insert collision from actual quota exhaustion without allowing an increment past
 maximum. No counters are reset, no test-only quota bypass and no quota increases.
+
+
+Owner amendment2026-12-13: guest intake removes city/vehicle controls and payload
+keys. API accepts them only as optional legacy fields so already-open forms and
+retries keep working. New minimal enquiries have no stored city and no reported
+vehicle category; admin guest label handles absent city. Existing records unchanged.

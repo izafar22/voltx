@@ -21,8 +21,8 @@ class GuestEnquiry(BaseModel):
     submission_key: str = Field(min_length=36, max_length=36)
     name: str = Field(min_length=2, max_length=100)
     phone: str = Field(min_length=10, max_length=16)
-    city: Literal['Delhi', 'Noida', 'Greater Noida', 'Faridabad', 'Gurugram', 'Ghaziabad']
-    vehicle: Literal['Electric scooter', 'E-rickshaw', 'Electric car', 'Other EV']
+    city: Literal['Delhi', 'Noida', 'Greater Noida', 'Faridabad', 'Gurugram', 'Ghaziabad'] | None = None
+    vehicle: Literal['Electric scooter', 'E-rickshaw', 'Electric car', 'Other EV'] | None = None
     brand_model: str = Field(default='', max_length=150)
     problem_description: str = Field(min_length=10, max_length=2000)
     contact_permission: StrictBool
@@ -91,7 +91,8 @@ def guest_router(runtime):
                 'status_history': [{'event_id': s.nid('evt'), 'status': 'REQUESTED', 'by': 'guest', 'at': now, 'note': None}],
                 'diagnosis': None, 'estimate': None, 'incoming_shipment': None, 'return_shipment': None,
                 'created_at': now, 'updated_at': now, 'whatsapp_outbox': [],
-                'guest_contact': {'name': body.name, 'phone': body.phone, 'city': body.city,
+                'guest_contact': {'name': body.name, 'phone': body.phone,
+                                  **({'city': body.city} if body.city else {}),
                                   'verified': False, 'contact_permission_at': now},
                 'guest_claimed_by': None, 'creation_key': identity, 'creation_fingerprint': fingerprint,
             }

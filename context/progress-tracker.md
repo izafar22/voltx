@@ -452,3 +452,12 @@ runs passed. Post-merge49014343191 caught intermittent concurrent first-bucket
 quota rejection in the new real-Mongo test; staging deployment skipped, previous
 2872011/run754 remains active (SSH verified). Follow-up fixes bounded quota retry
 without weakening limits; see guest-repair-enquiries/tasks.md. No production change.
+
+
+2026-12-13 guest enquiry staging verified: PR107 merged017411c; integration
+49015892913/run766 passed CI/CD, SSH confirms both components and active backend.
+Live guest form verified at375/1280; validation-only checks wrote no enquiries.
+Owner subsequently requested removing vehicle/city fields. Shorter guest form
+omits both; API makes legacy fields optional, preserving existing rows/retries.
+Admin label handles missing city. See guest-repair-enquiries specs/tasks.
+Production remains unchanged; amended release verification pending.

@@ -4,8 +4,6 @@ const receipt = { id: 'rep_guest_test', repair_request_number: 'REP-SYNTHETIC', 
 async function fill(page) {
   await page.getByLabel('Your name').fill('Synthetic Browser Customer');
   await page.getByLabel('Mobile number').fill('9876543210');
-  await page.getByLabel('Pickup / service city').selectOption('Noida');
-  await page.getByLabel('Vehicle category').selectOption('Electric scooter');
   await page.getByLabel('What is wrong with the charger?').fill('Synthetic charger does not power on');
   await page.getByRole('checkbox').check();
 }
@@ -23,6 +21,8 @@ for (const theme of ['light', 'dark']) test(`guest enquiry submits without login
   await page.route('**/api/guest-repairs', (route) => { requests.push(route.request().postDataJSON()); return route.fulfill({ json: receipt }); });
   await page.goto('/repairs/new');
   await expect(page.getByRole('form', { name: 'Guest repair enquiry' })).toBeVisible();
+  await expect(page.getByLabel('Pickup / service city')).toHaveCount(0);
+  await expect(page.getByLabel('Vehicle category')).toHaveCount(0);
   expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()).violations).toEqual([]);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await fill(page);
@@ -30,6 +30,8 @@ for (const theme of ['light', 'dark']) test(`guest enquiry submits without login
   await expect(page.getByRole('heading', { name: 'Repair enquiry received' })).toBeVisible();
   expect(requests).toHaveLength(1);
   expect(requests[0].contact_permission).toBe(true);
+  expect(requests[0].city).toBeUndefined();
+  expect(requests[0].vehicle).toBeUndefined();
   expect(requests[0].whatsapp_opt_in).toBeUndefined();
   const stored = await page.evaluate(() => sessionStorage.getItem('rushx.guest-enquiry-claim'));
   expect(stored).not.toContain('9876543210');
