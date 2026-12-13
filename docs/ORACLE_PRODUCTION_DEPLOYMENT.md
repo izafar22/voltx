@@ -126,3 +126,14 @@ Use `--apply` only for authorised/required recovery. No Nginx changes are needed
 this rendered-to-rendered rollback. Earlier CSR rollback instructions describe older
 release pairs and must not be used for this selection. Backend/env/DNS/TLS unchanged;
 automatic production deploy remains disabled. Verify live state before later releases.
+
+
+## 2026-12-14 — guest enquiry release1.5.0
+
+Verified production frontendacdce93 and selected backend4fb6cbb, active PID275775.
+Exact artifact/selected-backend CI49148712879 passed. New zz-release-1.5.0.conf
+uses new source with retained0d82d7a virtual environment; retain that runtime.
+Nginx/environment/database/provider/DNS/TLS unchanged; automatic deployment false.
+Current paired recovery/provenance/verification:
+[guest enquiry production release](../specs/guest-repair-enquiries/production-release.md).
+Earlier frontend-only rollback snapshots are historical pairs, not current recovery.

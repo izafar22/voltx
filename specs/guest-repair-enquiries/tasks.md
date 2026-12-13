@@ -64,10 +64,25 @@ descriptions hold that post-merge evidence.
 - [x] Remove guest city/vehicle controls and payload keys.
 - [x] Accept omissions in API; preserve valid legacy submissions/retries/records.
 - [x] Make admin contact display tolerate absent city; update privacy/spec copy.
-- [ ] Verify backend/frontend/browser checks, PR and automatic staging deployment.
+- [x] Verify backend/frontend/browser checks, PR and automatic staging deployment.
 
 Shorter-form local validation:10 backend mock cases passed (5 real-Mongo cases
 left for CI);226 frontend unit tests passed; production build passed;16 guest
 browser checks passed across320/375/768/1280 and both configured themes. These
 assert no city/vehicle controls or payload fields and successful minimal submission.
 Legacy payload/retry regression passed. No live records changed.
+
+
+## Production promotion2026-12-14
+
+- [x] Owner accepted staging and explicitly authorized production promotion.
+- [x] Preserve old production backend and select only guest changes; verify exact
+  immutable staging frontend with selected backend in CI49148712879.
+- [x] Prepare/test paired rollback, promote release1.5.0 and independently verify
+  component SHAs, active backend, public/browser and non-mutating API boundaries.
+- [x] Record production provenance/recovery in production-release.md and context.
+
+PR108 staging CI49139687030/run769 succeeded; live fields absent at375/1280.
+Production source/recovery details are canonical in [production release](production-release.md).
+No qualified-enquiry improvement, valid production booking or real OTP delivery
+is claimed by these deployment checks.

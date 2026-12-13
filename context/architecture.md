@@ -189,3 +189,15 @@ and conditionally transfers the same repair to that account. Existing repair
 authorization applies afterwards. Guest contact is admin-only in API responses.
 Specs and verification: `specs/guest-repair-enquiries/`. This paragraph describes
 source implementation; merge/staging evidence must be checked in its tasks.md.
+
+
+## Guest enquiry production1.5.0 — verified2026-12-14
+
+Production frontend artifactacdce93 runs with selected backend4fb6cbb, which applies
+only guest enquiry/claim wiring, redaction and bounded quota collision handling to
+previous backend0d82d7a. Staging-only backend changes excluded. Backend source is
+selected through zz-release-1.5.0.conf while the retained0d82d7a virtual environment
+is reused (must not be removed). Existing environment/index contracts unchanged.
+Exact pair CI49148712879 and live read-only checks passed. Recovery and provenance:
+specs/guest-repair-enquiries/production-release.md. Integration staysrepair-mvp;
+compatibility selection/workflow must not be merged into it.
