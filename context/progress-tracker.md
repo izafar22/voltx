@@ -461,3 +461,17 @@ Owner subsequently requested removing vehicle/city fields. Shorter guest form
 omits both; API makes legacy fields optional, preserving existing rows/retries.
 Admin label handles missing city. See guest-repair-enquiries specs/tasks.
 Production remains unchanged; amended release verification pending.
+
+
+## 2026-12-14 — guest enquiries production1.5.0 verified
+
+Owner explicitly authorized production promotion after accepting staging. PR108
+stagingacdce93/run769 retained. Production now frontendacdce93, selected backend
+4fb6cbb (only guest changes atop existing0d82d7a), release_20261214_version1.5.0.
+Exact immutable frontend/selected backend pair CI49148712879 passed. Independent
+SSH confirms both paths, backend PID275775;375/1280 live browser, HTTP/artifact and
+non-mutating API gates passed. No City/Vehicle controls; account access optional.
+Paired rollback preflight passed; previous2872011/0d82d7a retained. Existing0d82d7a
+venv is still active runtime and must be retained. No environment/DB/Nginx/DNS/TLS/
+provider changes or live test writes/sends. Automatic production deployment false.
+Complete source selection/recovery/limits: guest-repair-enquiries/production-release.md.
