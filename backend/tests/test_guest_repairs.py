@@ -13,7 +13,7 @@ from tests.test_customer_profile import run, sign_in
 
 def payload(**changes):
     return dict(submission_key=str(uuid4()), name='Synthetic Customer', phone='+919876543210',
-                city='Delhi', vehicle='Electric scooter', brand_model='',
+                brand_model='',
                 problem_description='Synthetic charger not powering on', contact_permission=True, **changes)
 
 
@@ -30,6 +30,7 @@ def test_guest_create_retry_admin_and_claim_boundaries():
         assert await db.users.count_documents({}) == 0
         record = await db.repair_requests.find_one({'id': receipt['id']})
         assert record['status'] == 'REQUESTED' and record['whatsapp_outbox'] == []
+        assert 'city' not in record['guest_contact'] and record['reported_category'] is None
         assert not record.get('whatsapp_consent') and not record.get('claim_token')
         assert (await browser.post('/api/guest-repairs', json={**body, 'name': 'Changed'})).status_code == 409
         claim = {'id': receipt['id'], 'token': receipt['claim_token']}
@@ -131,4 +132,17 @@ def test_shared_quota_first_bucket_race_preserves_exhaustion():
         record = await db.auth_limits.find_one({'count': 2})
         assert collided and record
         assert await db.auth_limits.count_documents({}) == 1
+    run(scenario)
+
+
+def test_legacy_guest_fields_remain_accepted_without_being_required():
+    async def scenario(auth, db, browser, clock):
+        body = {**payload(), 'city': 'Noida', 'vehicle': 'Electric scooter'}
+        receipt = await browser.post('/api/guest-repairs', json=body)
+        assert receipt.status_code == 200
+        repeated = await browser.post('/api/guest-repairs', json=body)
+        assert repeated.json() == receipt.json()
+        record = await db.repair_requests.find_one({'id': receipt.json()['id']})
+        assert record['guest_contact']['city'] == 'Noida'
+        assert record['reported_category'] == 'Electric scooter'
     run(scenario)

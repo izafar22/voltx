@@ -461,7 +461,7 @@ function RepairDetailPanel({ id, onBack, custById, chargerById }) {
             <p className="text-xs uppercase tracking-widest text-muted-foreground mb-1">Customer</p>
             <p className="text-sm font-medium">{cust?.name || "Unknown"}</p>
             <p className="text-sm text-muted-foreground font-mono">{cust?.phone || r.user_id}</p>
-            <p className="text-xs text-muted-foreground mt-1">{r.guest_contact && !r.guest_claimed_by ? `Guest contact (unverified) · ${r.guest_contact.city}. Confirm contact before acceptance.` : null}</p>
+            <p className="text-xs text-muted-foreground mt-1">{r.guest_contact && !r.guest_claimed_by ? `Guest contact (unverified)${r.guest_contact.city ? ` · ${r.guest_contact.city}` : ""}. Confirm contact before acceptance.` : null}</p>
             <p className="text-xs text-muted-foreground mt-1">{r.customer_type === "STATION_OWNER" ? "Station owner request" : "Retail customer"}</p>
           </div>
           <div>

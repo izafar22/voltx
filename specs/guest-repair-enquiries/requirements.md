@@ -8,8 +8,8 @@ staging deployment. Production promotion is outside this authorization.
 
 - R1: Anonymous visitors reaching /repairs/new can submit without registration,
   OTP or login. Existing authenticated booking remains available unchanged.
-- R2: Collect name, Indian mobile number, Delhi NCR city, vehicle category and
-  problem description; charger brand/model optional. Explain assessment precedes
+- R2: Collect name, Indian mobile number and problem description; charger
+  brand/model optional. Explain assessment precedes
   acceptance/quotation and no dispatch before team instructions. Require permission
   to contact about this enquiry; this is not WhatsApp lifecycle/marketing consent.
 - R3: Persist REQUESTED in the existing repair_requests collection and admin queue,
@@ -31,3 +31,8 @@ staging deployment. Production promotion is outside this authorization.
 Limitations: unverified phone entries can be mistyped or spam; team must confirm
 contact before accepting. Claim recovery after browser-session loss is manual
 support, not a phone-only automated attachment. No conversion improvement claimed.
+
+Owner amendment 2026-12-13: remove city and vehicle fields from the guest form.
+Neither is required by the API. Accept valid legacy optional values for older
+open browser tabs/retries, preserving existing records. Collect additional
+assessment/logistics information through subsequent team contact as needed.

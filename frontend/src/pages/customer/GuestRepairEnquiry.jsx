@@ -32,7 +32,7 @@ export default function RepairEntry() {
 
 export function GuestRepairEnquiry({ user, pending, onPending }) {
   const navigate = useNavigate();
-  const [values, setValues] = useState({ name: '', phone: '', city: '', vehicle: '', brand_model: '', problem_description: '', contact_permission: false, website: '' });
+  const [values, setValues] = useState({ name: '', phone: '', brand_model: '', problem_description: '', contact_permission: false, website: '' });
   const [result, setResult] = useState(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -87,14 +87,6 @@ export function GuestRepairEnquiry({ user, pending, onPending }) {
     <Label htmlFor={`guest-${name}`}>{label}</Label>
     <Input id={`guest-${name}`} name={name} value={values[name]} onChange={change} {...options} />
   </div>;
-  const select = (name, label, choices) => <div className="space-y-2">
-    <Label htmlFor={`guest-${name}`}>{label}</Label>
-    <select id={`guest-${name}`} name={name} required value={values[name]} onChange={change}
-      className="flex min-h-11 w-full rounded-md border border-input bg-background px-3 py-2 text-base focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-      <option value="">Please select</option>
-      {choices.map((choice) => <option key={choice}>{choice}</option>)}
-    </select>
-  </div>;
   return <div className="min-h-screen bg-background text-foreground">
     <header className="border-b border-border p-4 flex items-center justify-between">
       <Link to="/" aria-label="RushX home"><Logo /></Link><ThemeToggle />
@@ -123,8 +115,6 @@ export function GuestRepairEnquiry({ user, pending, onPending }) {
             <legend className="sr-only">Enquiry details</legend>
             {field('name', 'Your name', { required: true, minLength: 2, maxLength: 100, autoComplete: 'name' })}
             {field('phone', 'Mobile number', { required: true, type: 'tel', inputMode: 'tel', minLength: 10, maxLength: 16, autoComplete: 'tel', placeholder: '10-digit Indian mobile number' })}
-            {select('city', 'Pickup / service city', ['Delhi', 'Noida', 'Greater Noida', 'Faridabad', 'Gurugram', 'Ghaziabad'])}
-            {select('vehicle', 'Vehicle category', ['Electric scooter', 'E-rickshaw', 'Electric car', 'Other EV'])}
             {field('brand_model', 'Charger brand / model (optional)', { maxLength: 150 })}
             <div className="space-y-2"><Label htmlFor="guest-problem_description">What is wrong with the charger?</Label>
               <Textarea id="guest-problem_description" name="problem_description" value={values.problem_description} onChange={change} required minLength={10} maxLength={2000} /></div>

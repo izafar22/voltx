@@ -11,7 +11,7 @@ Use tasks.md (repository convention) for the requested task plan.
 - [x] G05 Add security, retry, frontend and browser regression coverage; test/build.
 - [x] G06 Update canonical context, review diff and open PR targeting repair-mvp.
 - [x] G07 Resolve review/check failures, verify actual base/head and merge once green.
-- [ ] G08 Verify post-merge CI/staging CD and read-only active revisions; hand off UI test.
+- [x] G08 Verify post-merge CI/staging CD and read-only active revisions; hand off UI test.
 
 Evidence and remaining limits will be appended here. No production release authorized.
 
@@ -52,3 +52,22 @@ Follow-up local evidence: deterministic quota-collision regression fails against
 unmodified dacea85 and passes with the bounded-increment correction. Nine mock
 cases passed (including exhausted quotas); full isolated local Mongo guest/auth/
 profile coverage is running. No frontend or deployment changes in the correction.
+
+
+## Owner amendment: shorter guest form (2026-12-13)
+
+PR107 deployed017411c/run766 after successful integration run49015892913. SSH
+verified both revisions, active backend; live signed-out375/1280 browser and
+non-mutating validation checks passed. Prior G08 deployment completed; PR106/107
+descriptions hold that post-merge evidence.
+
+- [x] Remove guest city/vehicle controls and payload keys.
+- [x] Accept omissions in API; preserve valid legacy submissions/retries/records.
+- [x] Make admin contact display tolerate absent city; update privacy/spec copy.
+- [ ] Verify backend/frontend/browser checks, PR and automatic staging deployment.
+
+Shorter-form local validation:10 backend mock cases passed (5 real-Mongo cases
+left for CI);226 frontend unit tests passed; production build passed;16 guest
+browser checks passed across320/375/768/1280 and both configured themes. These
+assert no city/vehicle controls or payload fields and successful minimal submission.
+Legacy payload/retry regression passed. No live records changed.
