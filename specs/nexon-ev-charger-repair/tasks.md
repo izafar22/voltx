@@ -21,3 +21,16 @@ remain publication gates. Merge/deployment are not authorised by this task.
 Draft [PR110](https://github.com/izafar22/voltx/pull/110), base verified repair-mvp.
 Local full browser regression204 passed; CI running. Final local Lighthouse78,
 LCP4.1s (target unmet), CLS0, INP unmeasured; see validation and lab summary.
+
+
+### Approved merge and staging completion — 2026-12-21
+
+- [x] Owner approved staging helper/Nginx prerequisite; apply/backup/rollback preflight verified.
+- [x] PR110 merged to repair-mvp at86e5ed4 with green CI/CodeRabbit and no open threads.
+- [x] Mainline50782419162/run780 passed CI and automatic staging deployment.
+- [x] Operator SSH verified both revisions and active backend; live HTML/discovery,
+  assets/redirect/private-route and four theme/viewport browser cases passed.
+- [ ] Owner staging acceptance and separately selected/approved production release.
+
+See final validation/rollout checkpoints. No production promotion, live enquiry
+submission or WhatsApp send. LCP/field INP and conversion attribution remain follow-ups.

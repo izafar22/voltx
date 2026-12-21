@@ -485,3 +485,25 @@ Nexon CI remediation: existing robots test required its explicit public-route
 fixture to include the landing. Private-route protections remain unchanged;
 37 focused backend tests now pass. Superseded documentation-head CI cancelled;
 full corrected-head CI must pass before publication.
+
+
+## 2026-12-21 — approved Nexon staging activation and PR110 merge
+
+Owner approved staging helper/Nginx changes after the live deployment blocker was
+reviewed, retaining existing merge authorization. Prerequisite applied under the
+existing CD lock with root-only backup, Nginx syntax/reload, existing-route/API
+smoke checks and rollback preflight. Exact hashes and recovery are in the feature
+rollout. PR110 merged to repair-mvp at86e5ed457e183bcb9288ca8455c3915e9ad7da94.
+Mainline run50782419162 now governs automatic staging rollout; final verification
+will be recorded in the feature validation. Production was not changed.
+Dedicated staging release-check SSH returned publickey denial; authorised operator
+SSH remains available for independent read-only component/service verification.
+
+Final Nexon staging checkpoint: mainline50782419162/run780 passed test+deploy.
+Frontend and backend both86e5ed4, active backend PID1038198 and actual process cwd
+verified through operator SSH. Live HTML/discovery/assets/redirects and375/1280
+light/dark guest-navigation/axe checks passed; staging noindex preserved. Installed
+helper validates retained acdce93/run769 rollback and new eight-route artifacts.
+Canonical evidence: specs/nexon-ev-charger-repair/validation.md final checkpoint.
+Next: owner staging acceptance, then separately approved selected production release;
+performance/INP and attribution follow-ups persist. No production changes performed.

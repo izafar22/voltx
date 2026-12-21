@@ -1,8 +1,10 @@
-# Rollout and rollback — approval required
+# Rollout and rollback — staging approval recorded
 
-No live settings have been changed by this feature. Do not merge the draft PR
-until the staging prerequisite below is approved and verified. A successful PR
-build does not establish live indexability, deployment or Ads conversion readiness.
+Owner approved the staging helper/Nginx prerequisite and conditional merge on
+2026-12-21. The prerequisite was applied and verified; PR110 merged at86e5ed4.
+Current application rollout evidence is in [validation.md](validation.md).
+Production is outside this approval. Historical preparation instructions follow;
+CI success alone does not establish publication or Ads conversion readiness.
 
 ## Staging prerequisite before integration merge
 
@@ -67,3 +69,32 @@ an old helper, restore a compatible seven-route artifact first. Reverting the ne
 route configuration with its artifact avoids an orphan exact location. Verify prior
 public/private/API/Studio routes, backend health, noindex and both component SHAs.
 Record each approved operation and actual smoke result in the existing tracker.
+
+
+## Approved staging prerequisite — 2026-12-21
+
+Fresh live hashes matched the reviewed packet before mutation. The operator held
+`/opt/rushx-staging/cd/deploy.lock`, retained root-only backups at
+`/var/backups/rushx-staging/nexon-20261221`, and atomically replaced only the helper
+and staging site config. No key/account/environment/service-user changes.
+
+- Helper before:82fc5604029f08116d08934f29f3d6ea713f9d71a1f7eff2cc8afa621f1542ac.
+- Helper after:b3535433a62eff713368490676c39ca224117698a5e63aef2b49f6dfb24356dc.
+- Nginx before:3441af8e387427ea716e070798dbb848b2e490b8232bbd49db9ecc49b8f2bf30.
+- Nginx after:ca364b6a54e4a5b3339d71bd0cea5ab12fb021a771011e5b3658e1e6bffc934d.
+
+Full `nginx -t` passed before and after, reload succeeded, all seven existing public
+pages/login/API root returned200, backend remained active and staging noindex stayed.
+Eight local helper regressions passed. Configuration rollback preflight passed
+before merge; rollback was not induced.
+
+Backup contains `helper.before.py`, `nginx.before.conf`, `nginx.full.before.txt`,
+`active.before.json`, `applied.json`, `review.json`, and guarded
+`configuration-rollback.py`. Its `--rollback-check`/`--rollback` are valid only while
+the baseline application metadata is unchanged: it intentionally refuses after a
+new application release. After integration deployment use the existing application
+rollback first with matching metadata, then restore matching configuration/helper;
+never restore the seven-route helper while an eight-route artifact is active.
+Keep the upgraded helper when rolling back only an application package; it supports
+both seven and eight routes. Configuration restore requires approval or necessary
+failure recovery and a fresh full Nginx test/health verification.

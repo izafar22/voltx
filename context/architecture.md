@@ -202,3 +202,12 @@ The staging
 helper source accepts exactly seven legacy or eight new public routes for rollback.
 Installed helper/Nginx upgrade is a pre-merge gate, not performed by this feature.
 Canonical scope, evidence and rollout: `specs/nexon-ev-charger-repair/`.
+
+
+2026-12-21 Nexon runtime checkpoint: owner approved and operator applied the
+compatible staging helper and exact Nginx route/slash pair. PR110 merged86e5ed4;
+mainline50782419162/run780 passed CI/CD. Both staging components use86e5ed4,
+with active backend/process cwd and live route/browser checks verified. Staging
+noindex remains. Retained seven-route rollback artifacts pass the installed helper.
+See the feature validation/rollout for fingerprints and recovery; production is
+unchanged. This supersedes the earlier pre-merge gate's unresolved status only.

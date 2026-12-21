@@ -81,8 +81,9 @@ readiness are not certified as passed.
 
 ## Deployment status
 
-Not merged or deployed. Current installed staging helper/config cannot publish the
-new route correctly without the separately approved prerequisite in [rollout.md](rollout.md).
+PR110 merged and staging deployed on2026-12-21 after the owner-approved
+helper/config prerequisite in [rollout.md](rollout.md). See the final checkpoint
+below for current verification; earlier CI-pending paragraphs are dated preparation.
 Staging noindex must stay; production header/robots must be verified after an approved
 release. Preserve the separately selected production backend and paired rollback.
 
@@ -135,3 +136,53 @@ Initial CI13e1b67 caught the existing robots test's seven-page PUBLIC fixture.
 Added the new public route explicitly; private-route assertions and robots rules
 remain unchanged. Focused backend coverage now includes that crawler regression.
 The original failed CI is not presented as passed.
+
+
+## Final approved staging checkpoint — 2026-12-21
+
+Owner approved the staging helper/Nginx update after the merge-readiness blocker
+was reported, retaining prior PR110 merge authorization. The exact reviewed update
+was applied with root-only backups, existing CD lock, atomic writes, full Nginx test,
+reload, existing-public/login/API checks and configuration rollback preflight.
+Hashes/recovery are in rollout.md. No environment, account/key, production or
+provider setting was changed.
+
+PR110 merged into repair-mvp at **86e5ed457e183bcb9288ca8455c3915e9ad7da94**.
+[Mainline CI/CD50782419162 / run780](https://github.com/izafar22/voltx/actions/runs/50782419162)
+passed **both test and deploy-staging jobs**. Actual checks: backend495 passed,
+2 skipped; frontend22 suites/228 tests; public browser204; Storybook163;
+build, artifact/config/package and disposable Nginx checks passed.
+CodeRabbit subsequently reviewed head9731cef, generated no actionable comments,
+and reported a successful check; no unresolved review threads existed at merge.
+The earlier draft-skip statement above describes only the initial checkpoint.
+
+Authorised operator SSH independently verified:
+
+- Frontend: `/var/www/rushx-staging/cd-releases/86e5ed457e183bcb9288ca8455c3915e9ad7da94-780`.
+- Backend: `/opt/rushx-staging/cd/releases/86e5ed457e183bcb9288ca8455c3915e9ad7da94-780/backend`.
+- ActiveState=active, MainPID=1038198; `/proc/<pid>/cwd` matched that backend directory.
+- Active metadata source86e5ed4, run780; previous frontend and backend acdce93/run769 retained.
+- Public HTML manifest SHA256:ef64d5e1c0172ed315d6c2a786af275a2f980cdda65ddb6ace13da3f2af9648b.
+- Installed helper validated the actual new eight-route and retained old seven-route
+  artifacts. Full live `nginx -t` passed after deployment.
+
+The dedicated staging release-check account returned publickey denial; it was not
+reconfigured. The component evidence above came from the already authorised operator
+SSH path, not an assumption from the failed restricted check.
+
+Live read-only HTTPS checks passed: new raw HTTP200/title/H1/canonical/meta/three-node
+schema/sevenFAQs; slash308 preserving synthetic query; all seven previous public
+routes; home/services inbound links; sitemap/llms and all three related article
+links; five referenced same-origin assets; private generic shells; anonymous auth401;
+unknown-path404. `X-Robots-Tag` retains staging noindex.
+
+Live browser checks at375/1280 in light/dark passed: no overflow, loaded hero image,
+keyboard FAQ, zero captured JS/hydration exceptions, zero axe A/AA violations and
+parameter-preserving navigation to the visible guest enquiry form. Non-GET/HEAD
+requests were blocked; no valid enquiry or WhatsApp send occurred. The first
+one-off axe invocation required an explicit browser context; the harness was corrected
+and all four live cases rerun successfully. Screenshots were visually inspected.
+
+Production remains outside this approval and was not changed. This checkpoint does
+not establish Google indexing, rankings, Ads conversion reporting or field Core Web
+Vitals; previously documented LCP/INP/measurement follow-ups remain open.

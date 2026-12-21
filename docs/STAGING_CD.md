@@ -219,3 +219,17 @@ was read-only verified; no configuration changed. Follow the feature's
 [rollout checklist](../specs/nexon-ev-charger-repair/rollout.md), including approvals,
 fingerprints, full Nginx test, staging noindex and independently selected production
 backend. Historical seven-route references above remain dated evidence.
+
+
+### Nexon gate resolved and staging verified — 2026-12-21
+
+Owner-approved compatible helper and the two Nexon exact/slash Nginx locations
+were applied under the existing deployment lock with backups and syntax/health/
+rollback-preflight verification. PR110 then merged86e5ed4; mainline50782419162/run780
+passed test+deploy. Operator SSH verified both component revisions, active backend
+and retained acdce93/run769 rollback artifacts; public and browser checks passed.
+Staging noindex remains; no production changes. Current fingerprints, backup path,
+recovery guards and actual evidence live in
+[feature rollout](../specs/nexon-ev-charger-repair/rollout.md) and
+[final validation](../specs/nexon-ev-charger-repair/validation.md).
+The prior pre-merge gate paragraph is historical preparation, now resolved.
