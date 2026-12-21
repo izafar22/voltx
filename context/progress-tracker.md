@@ -480,3 +480,8 @@ Nexon checkpoint: draft PR110 targets repair-mvp; full local browser204, fronten
 focused backend30, artifact21 and staging-helper8 checks passed. Final local
 Lighthouse LCP4.1s misses target, CLS0; INP and conversion attribution unverified.
 CI remains a separate gate; no draft auto-review approval or deployment claimed.
+
+Nexon CI remediation: existing robots test required its explicit public-route
+fixture to include the landing. Private-route protections remain unchanged;
+37 focused backend tests now pass. Superseded documentation-head CI cancelled;
+full corrected-head CI must pass before publication.

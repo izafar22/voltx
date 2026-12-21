@@ -41,7 +41,7 @@ No campaign edits, successful live enquiry tests, provider sends or live data wr
   title/H1/canonical/robots/schema and targeted Nginx delta generation.
 - Staging deployment regression suite: eight passed, including seven-route rollback
   and rejection of an injected unapproved route; checksums/inventory remain strict.
-- Backend focused suite: 30 passed (new landing plus existing Studio tests), mocked
+- Backend focused suite: 37 passed (new landing, Studio and crawler/robots tests), mocked
   public data; no connection to live customer storage.
 - Full existing browser regression: **204 passed** (including the 16 new checks).
 - New browser checks: 16 passed across 320/375/768/1280 widths, light/dark, native
@@ -90,6 +90,7 @@ release. Preserve the separately selected production backend and paired rollback
 
 - `backend/services/studio_cms.py`
 - `backend/tests/test_nexon_landing.py`
+- `backend/tests/test_seo_files.py`
 - `context/architecture.md`
 - `context/progress-tracker.md`
 - `docs/STAGING_CD.md`
@@ -129,3 +130,8 @@ and pull-request CI running. Full exact-head CI results must be checked before a
 merge; this document does not claim unfinished jobs passed. CodeRabbit explicitly
 skipped the draft; no independent approval is recorded.
 PR jobs do not deploy; integration merge automatically deploys staging and remains gated.
+
+Initial CI13e1b67 caught the existing robots test's seven-page PUBLIC fixture.
+Added the new public route explicitly; private-route assertions and robots rules
+remain unchanged. Focused backend coverage now includes that crawler regression.
+The original failed CI is not presented as passed.

@@ -6,7 +6,7 @@ from test_studio_cms import POST, SECRET, make, run
 
 ROOT = Path(__file__).parents[2]
 ROBOTS = (ROOT / "frontend/public/robots.txt").read_text()
-PUBLIC = ("/", "/services", "/how-it-works", "/about", "/faq", "/privacy-policy", "/data-deletion")
+PUBLIC = ("/", "/services", "/how-it-works", "/about", "/faq", "/privacy-policy", "/data-deletion", "/nexon-ev-charger-repair")
 
 
 def blocked(path: str) -> bool:
