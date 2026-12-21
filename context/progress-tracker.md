@@ -487,6 +487,28 @@ fixture to include the landing. Private-route protections remain unchanged;
 full corrected-head CI must pass before publication.
 
 
+## 2026-12-21 — approved Nexon staging activation and PR110 merge
+
+Owner approved staging helper/Nginx changes after the live deployment blocker was
+reviewed, retaining existing merge authorization. Prerequisite applied under the
+existing CD lock with root-only backup, Nginx syntax/reload, existing-route/API
+smoke checks and rollback preflight. Exact hashes and recovery are in the feature
+rollout. PR110 merged to repair-mvp at86e5ed457e183bcb9288ca8455c3915e9ad7da94.
+Mainline run50782419162 now governs automatic staging rollout; final verification
+will be recorded in the feature validation. Production was not changed.
+Dedicated staging release-check SSH returned publickey denial; authorised operator
+SSH remains available for independent read-only component/service verification.
+
+Final Nexon staging checkpoint: mainline50782419162/run780 passed test+deploy.
+Frontend and backend both86e5ed4, active backend PID1038198 and actual process cwd
+verified through operator SSH. Live HTML/discovery/assets/redirects and375/1280
+light/dark guest-navigation/axe checks passed; staging noindex preserved. Installed
+helper validates retained acdce93/run769 rollback and new eight-route artifacts.
+Canonical evidence: specs/nexon-ev-charger-repair/validation.md final checkpoint.
+Next: owner staging acceptance, then separately approved selected production release;
+performance/INP and attribution follow-ups persist. No production changes performed.
+
+
 ## 2026-12-21 — approved Nexon original image / RushX logo
 
 Owner approved the original Tata charging image with canonical RushX logo overlay,
@@ -515,3 +537,38 @@ PR112 footer image notice corrected: AI-generated scenes are identified without
 mislabeling the separately credited original Tata image. Source/master, image-area
 visibility and in-site entry paths remain covered by the combined checks. No live
 change; latest-source CI must be verified before merge.
+
+
+## 2026-12-21 — owner-authorised PR112 merge
+
+Owner explicitly approved merging PR112 after its final-head CI passed and both
+review findings were fixed/resolved. PR112 merged to repair-mvp at
+d84b294e0a80362e0938cde62f501c556c971626. Mainline50803470236 is running and
+automatic staging rollout must be verified before claiming this update live.
+Existing PR111 staging handoff is reconciled against that integration revision,
+preserving both PR110 activation history and PR112 image/navigation records.
+Production is not included in this merge approval and remains unchanged by this task.
+
+PR112 final staging checkpoint: mainline50803470236/run793 passed test+deploy.
+Both frontend and backend d84b294, active backend PID1042023 and process cwd verified
+through operator SSH; dedicated checker still denied publickey and was not modified.
+Live raw metadata/assets/discovery/redirect/private routes and375/1280 light/dark
+photo/logo/motion + Home/Services/footer link clicks passed. Noindex retained;
+previous86e5ed4/run780 pair retained and helper-validated. Canonical evidence and
+recovery: Nexon validation/rollout latest checkpoints. No production change, enquiry
+submission or WhatsApp send. Next: owner staging acceptance, then separately approved
+production selection; existing performance/INP and attribution tasks remain open.
+
+
+## 2026-12-21 — Nexon production1.6.0 verified
+
+Owner explicitly authorised production promotion. Exact staging frontend d84b294/
+run793 plus production-selected backend1b0a657 passed CI50810067471 and are live.
+Backend selection adds only Nexon Studio discovery/routing on prior4fb6cbb; unrelated
+staging lifecycle changes excluded. Operator SSH verified frontend/backend paths,
+active backend PID324755 and actual process cwd; raw HTML/assets/discovery, protected
+routes and 375/1280 light/dark browser checks passed. Production indexability and prior pair preserved;
+guarded paired rollback preflight passed. No migrations/test enquiries/provider
+sends or Ads edits. Automatic production deploy remains false. Canonical evidence/
+recovery: specs/nexon-ev-charger-repair/validation.md and rollout.md. Next: owner UI
+acceptance, existing performance/field-INP/attribution and crawl/acquisition follow-up.

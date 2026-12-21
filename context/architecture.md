@@ -204,6 +204,15 @@ Installed helper/Nginx upgrade is a pre-merge gate, not performed by this featur
 Canonical scope, evidence and rollout: `specs/nexon-ev-charger-repair/`.
 
 
+2026-12-21 Nexon runtime checkpoint: owner approved and operator applied the
+compatible staging helper and exact Nginx route/slash pair. PR110 merged86e5ed4;
+mainline50782419162/run780 passed CI/CD. Both staging components use86e5ed4,
+with active backend/process cwd and live route/browser checks verified. Staging
+noindex remains. Retained seven-route rollback artifacts pass the installed helper.
+See the feature validation/rollout for fingerprints and recovery; production is
+unchanged. This supersedes the earlier pre-merge gate's unresolved status only.
+
+
 ## Approved Nexon charging-image amendment (2026-12-21, feature branch)
 
 NexonChargingVisual composes StoryImage and canonical Logo with an owner-selected
@@ -216,3 +225,21 @@ original/derivative hashes and attribution are in the existing visual-storytelli
 manifest. Requirements/design/tasks/validation stay in the existing Nexon spec.
 No backend, route, request/tracking, CMS or deployment-configuration change. Existing
 eight-route staging prerequisite was already activated for PR110 (PR111 handoff).
+
+
+2026-12-21 PR112 runtime: original local Nexon image, canonical-logo overlay,
+pausable image-area animation and Home/Services/public-footer entry paths are now
+verified on staging atd84b294/run793 for both components. Mainline50803470236 passed
+CI/CD; backend active and actual cwd verified. No further host configuration change;
+noindex and previous86e5ed4 pair preserved. Current evidence: Nexon validation final
+checkpoint. Production is unchanged; pending production-selection controls still apply.
+
+
+2026-12-21 Nexon production checkpoint: frontend d84b294 (exact staging artifact),
+backend1b0a657 (prior production4fb6cbb plus only Nexon Studio delta), selected release
+release_20261221_version1.6.0. Exact-pair CI50810067471 and live checks passed; backend
+active PID324755/process cwd verified. Production Nginx now serves eight pre-rendered
+public routes, adding only Nexon exact/slash locations. Existing generic app shell,
+private/API/Studio controls and production environment remain. Retained0d82d7a .venv
+still supplies the backend runtime. Canonical evidence and guarded paired rollback:
+Nexon validation.md/rollout.md; automatic production deployment remains disabled.

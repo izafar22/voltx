@@ -126,3 +126,34 @@ Use `--apply` only for authorised/required recovery. No Nginx changes are needed
 this rendered-to-rendered rollback. Earlier CSR rollback instructions describe older
 release pairs and must not be used for this selection. Backend/env/DNS/TLS unchanged;
 automatic production deploy remains disabled. Verify live state before later releases.
+
+
+## 2026-12-21 — Nexon production1.6.0
+
+Owner-authorised promotion is independently verified: frontend d84b294e0a80362e0938cde62f501c556c971626
+from exact staging artifact50803470236/run793; backend1b0a6575f42d78ecb065554b9f712770e610ca1f
+selects only Nexon Studio changes on prior production4fb6cbb. Release ref
+release_20261221_version1.6.0 identifies the backend selection and its matching
+frontend tree. Exact-pair CI50810067471 passed before deployment; live backend active
+PID324755 and actual process cwd verified. Restricted checker denied publickey;
+operator SSH independently verified both actual release paths without changing keys.
+
+The existing rendered Nginx root is unchanged; only the Nexon exact/slash pair was
+added. Eight public documents, assets, discovery/internal links, app/protected
+routes and 375/1280 light/dark browser checks passed; production stays indexable.
+Full fingerprints, source selection and limitations:
+[feature validation](../specs/nexon-ev-charger-repair/validation.md).
+
+Previous frontend acdce93/backend4fb6cbb and Nginx/service configuration retained.
+Current root-only paired recovery:
+
+```sh
+sudo python3 /var/backups/rushx/nexon-20261221/rollback.py --rollback-check
+# Only for required/authorised recovery of this release:
+sudo python3 /var/backups/rushx/nexon-20261221/rollback.py --rollback
+```
+
+Preflight passed. Keep matched config/frontend/backend restoration together;
+older scripts above refer to older pairs. Existing0d82d7a backend .venv remains
+the ExecStart runtime and must not be removed. No environment/provider/API-vhost/
+DNS/TLS/data change or migration. Automatic production deployment remains disabled.
