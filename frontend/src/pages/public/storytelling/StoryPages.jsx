@@ -89,9 +89,13 @@ export function HomeStory() {
               </span>
             </Link>
           ))}
+          <Link className="rx-story-preview rx-nexon-service-link" to="/nexon-ev-charger-repair">
+            <h3>Tata Nexon EV charger repair</h3>
+            <p>Explore assessment of compatible portable and home chargers in Delhi NCR.</p>
+            <span className="rx-text-link">Explore Nexon charger repair <ArrowUpRight size={16} aria-hidden="true" /></span>
+          </Link>
         </div>
       </section>
-      <p><Link className="rx-text-link" to="/nexon-ev-charger-repair">Tata Nexon EV charger repair in Delhi NCR <ArrowUpRight size={16} aria-hidden="true" /></Link></p>
       <section className="rx-story-next">
         <StoryImage
           asset="testing"
@@ -140,6 +144,15 @@ export function ServicesStory() {
         inspection and pickup arrangements. An assessment may recommend replacement
         when repair is unsuitable.
       </Intro>
+      <nav className="rx-service-jumps" aria-label="Service categories">
+        <Link to="/nexon-ev-charger-repair">Nexon EV charger repair <ArrowUpRight size={15} aria-hidden="true" /></Link>
+        {services.map((s) => (
+          <a key={s.id} href={`#${s.id}`}>
+            {s.name}
+            <ArrowUpRight size={15} aria-hidden="true" />
+          </a>
+        ))}
+      </nav>
       <section className="rx-story-intro" aria-labelledby="vehicle-repair-heading">
         <h2 id="vehicle-repair-heading">Charger repair by vehicle type</h2>
         <h3>E-rickshaw charger repair</h3>
@@ -156,14 +169,6 @@ export function ServicesStory() {
           exact charger model and type so we can confirm what can be inspected and
           safely tested. Acceptance is specific to the equipment and fault.</p>
       </section>
-      <nav className="rx-service-jumps" aria-label="Service categories">
-        {services.map((s) => (
-          <a key={s.id} href={`#${s.id}`}>
-            {s.name}
-            <ArrowUpRight size={15} aria-hidden="true" />
-          </a>
-        ))}
-      </nav>
       <p className="rx-story-disclosure">
         AI-generated equipment concepts, not RushX inventory or a list of
         supported models.
@@ -185,7 +190,6 @@ export function ServicesStory() {
           </div>
         </section>
       ))}
-      <p><Link className="rx-text-link" to="/nexon-ev-charger-repair">Nexon EV portable and home charger assessment <ArrowUpRight size={16} aria-hidden="true" /></Link></p>
       <section className="rx-story-intro" aria-labelledby="pickup-heading">
         <h2 id="pickup-heading">Pickup for charger repair across Delhi NCR</h2>
         <p>RushX offers free pickup for charger repair enquiries in Delhi, Noida,

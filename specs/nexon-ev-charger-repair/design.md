@@ -32,3 +32,40 @@ artifacts. Installed-helper/config changes require their own approved rollout;
 do not merge/deploy a package that the current helper rejects. No production or
 staging config is changed by this implementation. Local/CI disposable Nginx provides
 HTTP200, canonical slash redirects preserving query parameters and raw rendered HTML.
+
+
+## Approved hero amendment — 2026-12-21
+
+NexonChargingVisual composes existing StoryImage (new nexon asset) and canonical
+Logo; generic AC imagery elsewhere stays intact. Same-origin320/640/1020px WebP,
+1020×555 intrinsic ratio, priority loading and existing responsive sizes. Official
+Tata source, original checksum, derivative checksums and owner selection are recorded
+in the existing visual-storytelling asset manifest; no independent reuse licence
+is asserted. Brand overlay is separate, never baked into or AI-recreating the car.
+
+A decorative SVG in the photo's1020×555 coordinate system follows its visible cable.
+**Reviewed exception:** path/viewBox/dash geometry uses image-space numeric values,
+not UI design tokens, because it must align with the original photographed cable.
+UI position/spacing/colour/radius reuse canonical tokens; new motion/stroke roles
+are named tokens. CSS performs motion without JS frame timers. Default server and
+first client state is paused; an effect observes visibility and tab state. Explicit
+user pause persists across automatic pauses; reduced-motion CSS stops motion and
+hides its redundant control. No live charge status or successful repair is inferred.
+
+Requirements → design → task amendment reviewed before component implementation.
+
+
+Internal discovery: reuse the existing Home service-card component styles, with
+Nexon spanning its grid row. Promote Services category navigation to immediately
+after its introduction, with the new route first. Footer uses its existing Link
+pattern and NEXON_PATH. Remove the two replaced lower-page inline links. No new
+header dropdown or crowded model-specific main-nav item; existing mobile Services
+entry and permanent footer provide the route. Requirements/design reviewed before
+this small amendment; reuse current browser navigation checks for all paths.
+
+
+Review refinement: observe the SVG image-area overlay itself for visibility,
+not the wrapper containing caption/control. Keep the original JPEG as the reviewed
+local `master` and encode through the existing quality84/no-upscale pipeline;
+manifest original and master checksums agree. This preserves the documented offline
+rebuild contract without a parallel encoder or changes to legacy delivery assets.

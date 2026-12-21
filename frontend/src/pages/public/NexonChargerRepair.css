@@ -14,3 +14,15 @@
 .rx-nexon-decision { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--space-8); align-items: start; }
 @media (min-width: 1000px) { .rx-nexon-benefits { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .rx-nexon-grid, .rx-nexon-benefits, .rx-nexon-decision { grid-template-columns: minmax(0, 1fr); } .rx-nexon-section { padding-block: var(--space-8); } }
+
+.rx-nexon-charging-visual { position: relative; min-width: 0; }
+.rx-nexon-charging-overlay { position: absolute; inset-block-start: 0; inset-inline-start: 0; width: 100%; height: auto; pointer-events: none; }
+.rx-nexon-charge-path { fill: none; stroke: hsl(var(--brand-foreground)); stroke-width: var(--charging-flow-stroke); stroke-linecap: round; stroke-dasharray: 65 935; animation: rx-nexon-charge-flow var(--motion-charging-cycle) linear infinite; animation-play-state: paused; }
+.rx-nexon-charging-visual[data-flow-active="true"] .rx-nexon-charge-path { animation-play-state: running; }
+.rx-nexon-photo-brand { position: absolute; inset-block-start: var(--space-4); inset-inline-start: var(--space-4); color: hsl(var(--on-brand)); }
+.rx-nexon-charge-control { margin-block-start: var(--space-2); min-height: var(--control-min-height); }
+@keyframes rx-nexon-charge-flow { to { stroke-dashoffset: -1000; } }
+@media (prefers-reduced-motion: reduce) {
+  .rx-nexon-charge-path { animation: none; }
+  .rx-nexon-charge-control { display: none; }
+}

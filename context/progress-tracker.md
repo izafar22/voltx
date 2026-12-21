@@ -507,3 +507,44 @@ helper validates retained acdce93/run769 rollback and new eight-route artifacts.
 Canonical evidence: specs/nexon-ev-charger-repair/validation.md final checkpoint.
 Next: owner staging acceptance, then separately approved selected production release;
 performance/INP and attribution follow-ups persist. No production changes performed.
+
+
+## 2026-12-21 — approved Nexon original image / RushX logo
+
+Owner approved the original Tata charging image with canonical RushX logo overlay,
+matching existing blog treatment, and subtle charging pulse after local preview.
+Implementation branch feature/nexon-branded-charging-image starts at latest fetched
+origin/repair-mvp86e5ed4; unrelated PR111 staging checkpoint branch preserved.
+Local same-origin responsive images, explicit image credit, existing Logo/StoryImage,
+pausable CSS/SVG motion, visibility/reduced-motion support and static SSR reused.
+Canonical approval/design/tasks/evidence: specs/nexon-ev-charger-repair/.
+This tranche is not deployed; prior PR110 merge approval does not authorise a new
+merge or production release. No provider sends, live-data changes or Ads edits.
+
+PR112 scope amended at owner request: make Nexon reachable through a Home service
+card, early Services category navigation and permanent public footer link. Existing
+low-page text links are replaced; main-nav labels, other service anchors and repair
+intake remain unchanged. Existing navigation/browser coverage extended; updated CI
+required for this source. No live change or merge approval inferred.
+
+PR112 review fixes: preserve the official original JPEG as a reviewed local master
+for the existing offline encoder (quality84, no upscaling), and observe actual
+photo/SVG visibility rather than caption/control wrapper. Encoder13-asset rehearsal,
+master-hash228-unit, Nexon20-browser and artifact21 checks/build passed. Updated
+full head CI remains the gate; no live configuration or deployment change.
+
+PR112 footer image notice corrected: AI-generated scenes are identified without
+mislabeling the separately credited original Tata image. Source/master, image-area
+visibility and in-site entry paths remain covered by the combined checks. No live
+change; latest-source CI must be verified before merge.
+
+
+## 2026-12-21 — owner-authorised PR112 merge
+
+Owner explicitly approved merging PR112 after its final-head CI passed and both
+review findings were fixed/resolved. PR112 merged to repair-mvp at
+d84b294e0a80362e0938cde62f501c556c971626. Mainline50803470236 is running and
+automatic staging rollout must be verified before claiming this update live.
+Existing PR111 staging handoff is reconciled against that integration revision,
+preserving both PR110 activation history and PR112 image/navigation records.
+Production is not included in this merge approval and remains unchanged by this task.

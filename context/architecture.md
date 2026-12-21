@@ -211,3 +211,17 @@ with active backend/process cwd and live route/browser checks verified. Staging
 noindex remains. Retained seven-route rollback artifacts pass the installed helper.
 See the feature validation/rollout for fingerprints and recovery; production is
 unchanged. This supersedes the earlier pre-merge gate's unresolved status only.
+
+
+## Approved Nexon charging-image amendment (2026-12-21, feature branch)
+
+NexonChargingVisual composes StoryImage and canonical Logo with an owner-selected
+Tata-supplied image, responsive local WebP derivatives and a decorative cable SVG.
+Its image-space geometry is recorded as a reviewed exception; layout/palette/motion
+roles use canonical tokens. CSS animation is initially paused in server/first-client
+markup, then follows explicit pause, viewport and tab visibility; reduced motion
+keeps the original image static. No JS frame timer or live telemetry. Asset source,
+original/derivative hashes and attribution are in the existing visual-storytelling
+manifest. Requirements/design/tasks/validation stay in the existing Nexon spec.
+No backend, route, request/tracking, CMS or deployment-configuration change. Existing
+eight-route staging prerequisite was already activated for PR110 (PR111 handoff).

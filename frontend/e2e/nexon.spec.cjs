@@ -25,7 +25,7 @@ for(const theme of ['light','dark'])test(`Nexon content, accessible layout and m
  expect(graph.map(x=>x['@type'])).toEqual(['LocalBusiness','Service','BreadcrumbList']);
  expect(schema).not.toMatch(/aggregateRating|reviewRating|priceRange/);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- const image=page.locator('[data-story-asset=ac] img');await expect(image).toBeVisible();
+ const image=page.locator('[data-story-asset=nexon] img');await expect(image).toBeVisible();
  expect(await image.evaluate(e=>e.complete&&e.naturalWidth>0)).toBe(true);
  await page.locator('.rx-nexon summary').first().focus();
  await page.keyboard.press('Enter');await expect(page.locator('details').first()).toHaveAttribute('open','');
@@ -46,9 +46,45 @@ test('campaign identifiers survive internal request CTA without being sent to Wh
 });
 test('home and services link to Nexon and schema is removed when leaving',async({page})=>{
  for(const path of ['/','/services']){
-  await page.goto(path);await page.locator(`a[href="${route}"]`).first().click();
+  await page.goto(path);
+  const discovery=path==='/'?page.locator('.rx-nexon-service-link'):page.getByRole('navigation',{name:'Service categories'}).getByRole('link',{name:'Nexon EV charger repair',exact:true});
+  await expect(discovery).toBeVisible();await discovery.click();
   await expect(page.locator('#nexon-title')).toBeVisible();
  }
  await page.getByRole('navigation',{name:'Breadcrumb'}).getByRole('link',{name:'Services',exact:true}).click();
  await expect(page.locator('[data-nexon-schema]')).toHaveCount(0);
+ await page.goto('/about');
+ await page.getByRole('navigation',{name:'Footer navigation'}).getByRole('link',{name:'Nexon EV charger repair',exact:true}).click();
+ await expect(page.locator('#nexon-title')).toBeVisible();
+});
+
+test('charging motion can pause, survives viewport pauses and respects reduced motion',async({page})=>{
+ await page.goto(route);
+ const visual=page.locator('.rx-nexon-charging-visual'),path=page.locator('.rx-nexon-charge-path');
+ await visual.scrollIntoViewIfNeeded();await expect(visual).toHaveAttribute('data-flow-active','true');
+ // Caption/control can remain in view after the photograph has left the viewport.
+ await page.evaluate(()=>{const svg=document.querySelector('.rx-nexon-charging-overlay');window.scrollTo(0,window.scrollY+svg.getBoundingClientRect().bottom+2);});
+ await expect(visual).toHaveAttribute('data-flow-active','false');
+ await expect(page.getByRole('button',{name:'Pause charging animation',exact:true})).toBeVisible();
+ await visual.scrollIntoViewIfNeeded();await expect(visual).toHaveAttribute('data-flow-active','true');
+ const brand=visual.locator('[data-testid=logo] img');
+ await expect(brand).toBeVisible();
+ await expect(visual.getByText('RushX',{exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Pause charging animation',exact:true}).click();
+ await expect(visual).toHaveAttribute('data-flow-active','false');
+ expect(await path.evaluate(e=>getComputedStyle(e).animationPlayState)).toBe('paused');
+ await page.locator('#nexon-faq').scrollIntoViewIfNeeded();await visual.scrollIntoViewIfNeeded();
+ await expect(visual).toHaveAttribute('data-flow-active','false');
+ await page.getByRole('button',{name:'Play charging animation',exact:true}).click();
+ await expect(visual).toHaveAttribute('data-flow-active','true');
+ await page.locator('#nexon-faq').scrollIntoViewIfNeeded();await expect(visual).toHaveAttribute('data-flow-active','false');
+ await visual.scrollIntoViewIfNeeded();await expect(visual).toHaveAttribute('data-flow-active','true');
+ await page.evaluate(()=>{Object.defineProperty(document,'hidden',{value:true,configurable:true});document.dispatchEvent(new Event('visibilitychange'));});
+ await expect(visual).toHaveAttribute('data-flow-active','false');
+ await page.evaluate(()=>{delete document.hidden;document.dispatchEvent(new Event('visibilitychange'));});
+ await expect(visual).toHaveAttribute('data-flow-active','true');
+ await page.emulateMedia({reducedMotion:'reduce'});
+ expect(await path.evaluate(e=>getComputedStyle(e).animationName)).toBe('none');
+ await expect(page.getByRole('button',{name:'Pause charging animation',exact:true})).toBeHidden();
+ expect(await page.locator('[data-story-asset=nexon] img').evaluate(e=>e.complete&&e.naturalWidth>0)).toBe(true);
 });

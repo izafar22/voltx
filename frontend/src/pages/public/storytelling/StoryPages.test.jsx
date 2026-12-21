@@ -135,8 +135,11 @@ test("every approved runtime asset matches its review manifest, is local WebP, a
       "utf8",
     ),
   );
-  expect(manifest.assets).toHaveLength(12);
+  expect(manifest.assets).toHaveLength(13);
   for (const asset of manifest.assets) {
+    expect(typeof asset.master).toBe("string");
+    const master = fs.readFileSync(path.join(process.cwd(), "..", asset.master));
+    expect(crypto.createHash("sha256").update(master).digest("hex")).toBe(asset.masterSha256);
     expect(storyAssets[asset.id].outputs).toEqual(asset.outputs);
     for (const output of asset.outputs) {
       expect(output.width).toBeLessThanOrEqual(asset.width);
