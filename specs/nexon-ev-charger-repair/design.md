@@ -53,3 +53,12 @@ user pause persists across automatic pauses; reduced-motion CSS stops motion and
 hides its redundant control. No live charge status or successful repair is inferred.
 
 Requirements → design → task amendment reviewed before component implementation.
+
+
+Internal discovery: reuse the existing Home service-card component styles, with
+Nexon spanning its grid row. Promote Services category navigation to immediately
+after its introduction, with the new route first. Footer uses its existing Link
+pattern and NEXON_PATH. Remove the two replaced lower-page inline links. No new
+header dropdown or crowded model-specific main-nav item; existing mobile Services
+entry and permanent footer provide the route. Requirements/design reviewed before
+this small amendment; reuse current browser navigation checks for all paths.

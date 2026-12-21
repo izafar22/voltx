@@ -498,3 +498,9 @@ pausable CSS/SVG motion, visibility/reduced-motion support and static SSR reused
 Canonical approval/design/tasks/evidence: specs/nexon-ev-charger-repair/.
 This tranche is not deployed; prior PR110 merge approval does not authorise a new
 merge or production release. No provider sends, live-data changes or Ads edits.
+
+PR112 scope amended at owner request: make Nexon reachable through a Home service
+card, early Services category navigation and permanent public footer link. Existing
+low-page text links are replaced; main-nav labels, other service anchors and repair
+intake remain unchanged. Existing navigation/browser coverage extended; updated CI
+required for this source. No live change or merge approval inferred.

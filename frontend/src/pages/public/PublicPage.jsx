@@ -217,6 +217,7 @@ export default function PublicPage() {
                   {label}
                 </Link>
               ))}
+              <Link to={NEXON_PATH}>Nexon EV charger repair</Link>
               <Link to={repairTo}>Book a Repair</Link>
               <a href="/compare">Compare</a>
               <Link to="/repairs">Track a repair</Link>

@@ -43,3 +43,12 @@ runtime dependency or third-party image request. User pause, reduced-motion stat
 fallback, offscreen/hidden-tab pause and deterministic pre-render/hydration required.
 This amends the initial conceptual-image choice only. Merge and production deployment
 remain separately authorised; this implementation request does not promote a release.
+
+
+### Internal discovery amendment — 2026-12-21
+
+Owner requested that visitors can reach the landing from inside the website.
+Promote existing lower-page text links to a Home service card and early Services
+category navigation; add a permanent footer link on public pages. Keep the main
+navigation labels, existing service anchors, page metadata and repair flow intact.
+Include in the pending image PR112; implementation approval, not merge/deploy approval.

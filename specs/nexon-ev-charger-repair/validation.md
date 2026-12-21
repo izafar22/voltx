@@ -177,3 +177,17 @@ limitations remain open; no fresh performance or ranking result is claimed.
 Amendment review: [PR112](https://github.com/izafar22/voltx/pull/112), draft,
 base repair-mvp verified86e5ed4; code139869d. Full CI is running at this checkpoint;
 check current PR results before treating it as merge-ready. No production deployment.
+
+
+### Internal discovery extension — 2026-12-21
+
+Owner requested easier in-site access. Home now has a full-row Nexon service card;
+Services category navigation is immediately after the intro with the new route
+first; all public-page footers link to it. Two superseded lower-page text links
+removed. Main navigation labels and existing service anchors are unchanged.
+Local production build,22 frontend suites/228 tests,21 artifact/config/package
+checks and20 Nexon browser cases passed. The navigation case clicks the Home card,
+Services-category link and About footer at all four widths. Direct raw-HTML
+inspection confirms footer links on all eight public routes, plus Home/Services
+entry points. Updated full CI must pass for the combined head; earlier image-only
+CI is historical evidence. No new route/CD setting, merge or deployment.

@@ -38,3 +38,16 @@ replace that branch or claim this hero amendment is deployed. Production exclude
 Draft [PR112](https://github.com/izafar22/voltx/pull/112) targets repair-mvp.
 Code139869d: local unit228, artifact21, Nexon browser20 and new Storybook4 checks
 passed. Full head CI is running; no merge or deployment claimed.
+
+
+### Internal discovery amendment — 2026-12-21
+
+Owner requested in-site access. Existing lower-page links are promoted to a Home
+service card and early Services category navigation; permanent footer link added.
+- [x] Implement requested paths using existing card/navigation patterns.
+- [x] Unit228, production build, artifact21 and Nexon browser20 checks passed;
+  raw HTML confirms all eight public footer links plus Home card/Services link.
+- [ ] Updated combined PR112 head CI (prior image-only head is historical evidence).
+
+No merge/deployment performed. Main navigation labels, service anchors, metadata,
+and repair/tracking/auth flows retained.

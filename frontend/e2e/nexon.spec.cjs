@@ -46,11 +46,16 @@ test('campaign identifiers survive internal request CTA without being sent to Wh
 });
 test('home and services link to Nexon and schema is removed when leaving',async({page})=>{
  for(const path of ['/','/services']){
-  await page.goto(path);await page.locator(`a[href="${route}"]`).first().click();
+  await page.goto(path);
+  const discovery=path==='/'?page.locator('.rx-nexon-service-link'):page.getByRole('navigation',{name:'Service categories'}).getByRole('link',{name:'Nexon EV charger repair',exact:true});
+  await expect(discovery).toBeVisible();await discovery.click();
   await expect(page.locator('#nexon-title')).toBeVisible();
  }
  await page.getByRole('navigation',{name:'Breadcrumb'}).getByRole('link',{name:'Services',exact:true}).click();
  await expect(page.locator('[data-nexon-schema]')).toHaveCount(0);
+ await page.goto('/about');
+ await page.getByRole('navigation',{name:'Footer navigation'}).getByRole('link',{name:'Nexon EV charger repair',exact:true}).click();
+ await expect(page.locator('#nexon-title')).toBeVisible();
 });
 
 test('charging motion can pause, survives viewport pauses and respects reduced motion',async({page})=>{
