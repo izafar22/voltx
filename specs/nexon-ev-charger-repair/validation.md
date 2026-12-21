@@ -209,3 +209,9 @@ All20 Nexon cases passed, including the three new in-site entry points and motio
 states, plus production build and21 artifact/config/package checks. This is a new
 head requiring fresh full CI; previous combined-source CI is historical evidence.
 No new route, live operation or deployment occurred.
+
+Footer provenance notice now scopes the AI-generated statement to equipment scenes
+and preserves separately credited image sources, avoiding a blanket AI claim about
+the original Tata image. Raw HTML checks require the credit and scoped notice.
+This copy-only refinement is part of the same source-image amendment, not a change
+to repair claims, service metadata or independent-provider disclosure.

@@ -42,4 +42,6 @@ test('Nexon crawler HTML contains exact metadata, indexability and service graph
  assert.ok(doc.querySelector('[data-story-asset=nexon] img').getAttribute('src').includes('nexon-ev-charging-1020.webp'));
  assert.ok(doc.querySelector('.rx-nexon-photo-brand [data-testid=logo]'));
  assert.ok(doc.body.textContent.includes('Image: Tata Motors.'));
+ assert.ok(doc.body.textContent.includes('Separately credited'));
+ assert.ok(!doc.body.textContent.includes('Public-page imagery is AI-generated and fictional'));
 });

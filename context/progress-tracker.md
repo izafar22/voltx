@@ -510,3 +510,8 @@ for the existing offline encoder (quality84, no upscaling), and observe actual
 photo/SVG visibility rather than caption/control wrapper. Encoder13-asset rehearsal,
 master-hash228-unit, Nexon20-browser and artifact21 checks/build passed. Updated
 full head CI remains the gate; no live configuration or deployment change.
+
+PR112 footer image notice corrected: AI-generated scenes are identified without
+mislabeling the separately credited original Tata image. Source/master, image-area
+visibility and in-site entry paths remain covered by the combined checks. No live
+change; latest-source CI must be verified before merge.
