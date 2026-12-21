@@ -135,7 +135,7 @@ test("every approved runtime asset matches its review manifest, is local WebP, a
       "utf8",
     ),
   );
-  expect(manifest.assets).toHaveLength(12);
+  expect(manifest.assets).toHaveLength(13);
   for (const asset of manifest.assets) {
     expect(storyAssets[asset.id].outputs).toEqual(asset.outputs);
     for (const output of asset.outputs) {

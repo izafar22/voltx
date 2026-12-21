@@ -37,4 +37,9 @@ test('Nexon crawler HTML contains exact metadata, indexability and service graph
  assert.equal(graph[1].provider['@id'],graph[0]['@id']);
  assert.equal(doc.querySelector('link[rel="canonical"]').href,'https://evchargerrepair.in/nexon-ev-charger-repair');
  assert.ok(doc.body.textContent.includes('not an authorised Tata Motors service centre'));
+ assert.equal(doc.querySelector('.rx-nexon-charging-visual').getAttribute('data-flow-active'),'false');
+ assert.equal(doc.querySelector('[data-story-asset=nexon] img').getAttribute('width'),'1020');
+ assert.ok(doc.querySelector('[data-story-asset=nexon] img').getAttribute('src').includes('nexon-ev-charging-1020.webp'));
+ assert.ok(doc.querySelector('.rx-nexon-photo-brand [data-testid=logo]'));
+ assert.ok(doc.body.textContent.includes('Image: Tata Motors.'));
 });

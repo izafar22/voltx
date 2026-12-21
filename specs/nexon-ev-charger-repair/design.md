@@ -32,3 +32,24 @@ artifacts. Installed-helper/config changes require their own approved rollout;
 do not merge/deploy a package that the current helper rejects. No production or
 staging config is changed by this implementation. Local/CI disposable Nginx provides
 HTTP200, canonical slash redirects preserving query parameters and raw rendered HTML.
+
+
+## Approved hero amendment — 2026-12-21
+
+NexonChargingVisual composes existing StoryImage (new nexon asset) and canonical
+Logo; generic AC imagery elsewhere stays intact. Same-origin320/640/1020px WebP,
+1020×555 intrinsic ratio, priority loading and existing responsive sizes. Official
+Tata source, original checksum, derivative checksums and owner selection are recorded
+in the existing visual-storytelling asset manifest; no independent reuse licence
+is asserted. Brand overlay is separate, never baked into or AI-recreating the car.
+
+A decorative SVG in the photo's1020×555 coordinate system follows its visible cable.
+**Reviewed exception:** path/viewBox/dash geometry uses image-space numeric values,
+not UI design tokens, because it must align with the original photographed cable.
+UI position/spacing/colour/radius reuse canonical tokens; new motion/stroke roles
+are named tokens. CSS performs motion without JS frame timers. Default server and
+first client state is paused; an effect observes visibility and tab state. Explicit
+user pause persists across automatic pauses; reduced-motion CSS stops motion and
+hides its redundant control. No live charge status or successful repair is inferred.
+
+Requirements → design → task amendment reviewed before component implementation.

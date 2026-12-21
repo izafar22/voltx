@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowUpRight, Check, PlugZap, ShieldCheck, Truck, MessageCircle } from 'lucide-react';
 import { FAQ } from '../../components/patterns/RepairPatterns';
 import { WHATSAPP_CHAT_URL } from '../../components/WhatsAppChatLink';
-import { StoryImage } from './storytelling/StoryImage';
+import { NexonChargingVisual } from './NexonChargingVisual';
 import { LifecycleRing } from './storytelling/LifecycleRing';
 import { RepairLink } from './storytelling/StoryPages';
 import { useRepairCampaignDestination } from '../../lib/repairCampaign';
@@ -55,7 +55,7 @@ export default function NexonChargerRepair() {
         <p>Don’t replace your faulty Nexon EV charger before getting it diagnosed. RushX assesses compatible portable and wall-mounted chargers and provides transparent repair estimates before work begins.</p>
         {actions}<p className="text-sm">No account needed to send an enquiry. RushX is an independent repair service, not an authorised Tata Motors service centre.</p>
       </div>
-      <StoryImage asset="ac" priority caption="Illustrative AI-generated charger concept; not a Tata product photo or a completed RushX repair." />
+      <NexonChargingVisual />
     </section>
     <section className="rx-nexon-benefits" aria-label="RushX repair approach">
       {[[Truck, 'Free Delhi NCR pickup', 'Timing and equipment arrangements confirmed before collection.'], [ShieldCheck, 'Transparent estimates', 'Understand the findings and proposed repair scope.'], [Check, 'Your approval first', 'Paid repair starts only after you approve the quotation.'], [MessageCircle, 'WhatsApp progress updates', 'Available for eligible repairs with your consent. You can also contact our team directly.']].map(([Icon, title, text]) => <div key={title}><Icon aria-hidden="true" /><h2 className="text-lg">{title}</h2><p>{text}</p></div>)}

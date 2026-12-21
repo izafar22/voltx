@@ -1,6 +1,6 @@
 # Implementation and validation — 2026-12-21
 
-## Scope and evidence
+## Original PR110 scope and evidence (historical)
 
 New public route `/nexon-ev-charger-repair`, exact requested title/description/H1,
 eight symptom cards, compatible equipment, qualified repair/replacement guidance,
@@ -135,3 +135,41 @@ Initial CI13e1b67 caught the existing robots test's seven-page PUBLIC fixture.
 Added the new public route explicitly; private-route assertions and robots rules
 remain unchanged. Focused backend coverage now includes that crawler regression.
 The original failed CI is not presented as passed.
+
+
+## Owner-approved original-image amendment — 2026-12-21
+
+Owner selected the official Tata image and approved the local logo/motion preview.
+Source component is NexonChargingVisual: existing StoryImage, existing Logo,
+responsive same-origin WebP images, decorative cable pulse and an accessible
+pause/play action. No car/charger AI recreation, new dependencies, API/CMS/tracking,
+metadata/copy or live-host configuration changes. Image caption credits Tata Motors
+and makes the overlay/animation distinct from an actual RushX repair photograph.
+No new manufacturer authorisation claim. Asset provenance/owner selection are
+recorded in the existing manifest; independent reuse licence was not verified.
+
+Source image1020×555; output320px9,442bytes,640px39,602bytes,1020px110,160bytes.
+Original checksum and all derivative hashes are recorded; all images remain within
+the existing180KB per-asset budget. Logo stays DOM-rendered from the canonical
+component, so it is not distorted or cropped with the photographed car.
+The pulse follows the original cable, is initially paused for deterministic SSR,
+stops offscreen/in hidden tabs or by user control, and is static with reduced motion.
+Geometry exception is documented in design; colour/layout/motion roles use tokens.
+A Storybook example exercises the same image/logo and motion tokens.
+
+Executed: frontend22 suites/228 tests passed (including13-asset integrity); production
+build passed; public HTML/config/package21 passed with new raw image/logo/paused
+state assertions; all20 Nexon Playwright checks passed across320/375/768/1280,
+light/dark accessibility, image loading, request IDs, pause/resume, offscreen and
+synthetic tab-visibility events, and reduced motion. The first local browser server
+start overlapped build cleanup; it was restarted after the build and all20 passed.
+Rendered production-candidate hydration at375/1280/light/dark: no captured JS or
+hydration errors, no overflow, image loaded locally; screenshots inspected.
+Storybook build and all four new Storybook theme/viewport cases passed. Full CI
+completion must be checked in the PR checkpoint. `git diff --check` passed. No standalone lint script exists;
+production build runs the existing CRA compile/lint checks.
+
+Prior PR110 staging activation evidence is preserved in PR111. This amendment adds
+no route or helper/Nginx prerequisite. No merge/deployment is performed by this
+implementation tranche. The original performance/field-INP and conversion-measurement
+limitations remain open; no fresh performance or ranking result is claimed.

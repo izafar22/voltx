@@ -21,3 +21,16 @@ remain publication gates. Merge/deployment are not authorised by this task.
 Draft [PR110](https://github.com/izafar22/voltx/pull/110), base verified repair-mvp.
 Local full browser regression204 passed; CI running. Final local Lighthouse78,
 LCP4.1s (target unmet), CLS0, INP unmeasured; see validation and lab summary.
+
+
+### Owner-approved original image / logo / motion tranche — 2026-12-21
+
+- [x] Inspect original Tata source, blog logo treatment and approved local preview.
+- [x] Record scope/design and derivative provenance in existing manifests/specs.
+- [x] Compose StoryImage/canonical Logo with accessible, pausable decorative motion.
+- [x] Verify responsive/theme layout, image integrity, pause/resume, reduced motion,
+  offscreen/hidden state and raw HTML/hydration; run relevant build/tests.
+- [ ] Open draft PR against latest repair-mvp with actual evidence and risks.
+
+PR111 preserves the preceding staging-activation checkpoint separately; do not
+replace that branch or claim this hero amendment is deployed. Production excluded.

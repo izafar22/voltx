@@ -50,6 +50,8 @@
   --shadow-card: 0 2px 6px hsl(0 0% 0% / 0.04);
   --shadow-overlay: 0 15px 20px hsl(0 0% 0% / 0.1);
   --control-min-height: 2.75rem;
+  --motion-charging-cycle: 4s;
+  --charging-flow-stroke: 3;
   --chart-1: 147 100% 39%;
   --chart-2: 219 100% 50%;
   --chart-3: 38 92% 50%;

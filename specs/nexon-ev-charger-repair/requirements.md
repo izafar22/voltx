@@ -28,3 +28,18 @@ not a promise of rankings, Google Ads approval or conversion improvement.
 - Mobile/desktop keyboard/theme/accessibility checks, relevant tests/build, rendering
   artifact/Nginx/backend route/sitemap coverage and measured local performance.
   LCP≤2.5s, INP≤200ms, CLS≤0.1 are targets; distinguish lab observations from field data.
+
+
+## Owner-approved hero amendment — 2026-12-21
+
+Owner selected the original Tata Nexon EV charging image, approved the local
+animated preview and clarified that branding means the RushX logo as on existing
+blog covers, not a banner. Implementation authorised by “yeah looks gud go ahead”.
+Reuse canonical Logo, top-left over the original photo, and a restrained cable pulse.
+Credit Tata Motors and identify motion as illustrative, not a real RushX repair or
+manufacturer endorsement. Existing independent-service disclosure stays.
+Self-host responsive image derivatives; preserve car/charger geometry. No new
+runtime dependency or third-party image request. User pause, reduced-motion static
+fallback, offscreen/hidden-tab pause and deterministic pre-render/hydration required.
+This amends the initial conceptual-image choice only. Merge and production deployment
+remain separately authorised; this implementation request does not promote a release.
