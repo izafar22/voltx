@@ -30,7 +30,11 @@ LCP4.1s (target unmet), CLS0, INP unmeasured; see validation and lab summary.
 - [x] Compose StoryImage/canonical Logo with accessible, pausable decorative motion.
 - [x] Verify responsive/theme layout, image integrity, pause/resume, reduced motion,
   offscreen/hidden state and raw HTML/hydration; run relevant build/tests.
-- [ ] Open draft PR against latest repair-mvp with actual evidence and risks.
+- [x] Open draft PR against latest repair-mvp with actual evidence and risks.
 
 PR111 preserves the preceding staging-activation checkpoint separately; do not
 replace that branch or claim this hero amendment is deployed. Production excluded.
+
+Draft [PR112](https://github.com/izafar22/voltx/pull/112) targets repair-mvp.
+Code139869d: local unit228, artifact21, Nexon browser20 and new Storybook4 checks
+passed. Full head CI is running; no merge or deployment claimed.

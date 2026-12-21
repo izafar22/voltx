@@ -173,3 +173,7 @@ Prior PR110 staging activation evidence is preserved in PR111. This amendment ad
 no route or helper/Nginx prerequisite. No merge/deployment is performed by this
 implementation tranche. The original performance/field-INP and conversion-measurement
 limitations remain open; no fresh performance or ranking result is claimed.
+
+Amendment review: [PR112](https://github.com/izafar22/voltx/pull/112), draft,
+base repair-mvp verified86e5ed4; code139869d. Full CI is running at this checkpoint;
+check current PR results before treating it as merge-ready. No production deployment.
