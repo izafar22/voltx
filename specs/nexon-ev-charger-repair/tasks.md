@@ -8,7 +8,7 @@ owner's implementation request. Use the existing harness and specs convention.
 - [x] Implement landing content, metadata/schema, safe CTA parameters and internal links.
 - [x] Extend existing rendering/backend/sitemap/deployment contracts and legacy support.
 - [x] Run frontend/backend/artifact/browser/build checks and performance observations.
-- [ ] Open draft PR against latest repair-mvp with actual evidence and deployment gates.
+- [x] Open draft PR against latest repair-mvp with actual evidence and deployment gates.
 
 No campaign edits, live CMS changes, provider sends, valid live enquiry tests or
 production deployment. Technical content/compatibility should receive owner review
@@ -17,3 +17,7 @@ before publication. Google rich results/rankings/Ads conversions are not guarant
 Actual evidence and performance limits: [validation.md](validation.md).
 Rollout and rollback: [rollout.md](rollout.md). Full CI and owner technical review
 remain publication gates. Merge/deployment are not authorised by this task.
+
+Draft [PR110](https://github.com/izafar22/voltx/pull/110), base verified repair-mvp.
+Local full browser regression204 passed; CI running. Final local Lighthouse78,
+LCP4.1s (target unmet), CLS0, INP unmeasured; see validation and lab summary.

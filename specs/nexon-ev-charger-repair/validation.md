@@ -43,12 +43,17 @@ No campaign edits, successful live enquiry tests, provider sends or live data wr
   and rejection of an injected unapproved route; checksums/inventory remain strict.
 - Backend focused suite: 30 passed (new landing plus existing Studio tests), mocked
   public data; no connection to live customer storage.
+- Full existing browser regression: **204 passed** (including the 16 new checks).
 - New browser checks: 16 passed across 320/375/768/1280 widths, light/dark, native
   keyboard FAQ, axe WCAG A/AA checks, metadata/schema, internal links, guest navigation,
   ad parameters and WhatsApp destination. Full regression/CI results recorded below.
 - Production-bundle rendered-candidate hydration: HTTP200 at375/1280, exact H1,
   parameter-preserving CTA, no overflow, captured JS/hydration errors empty. Screenshots
   visually inspected. External fonts blocked in that isolated screenshot check.
+- Oracle deployment shell regression was attempted on macOS and stopped with
+  `Live target outside managed releases` in its Linux-specific temporary-path fixture.
+  No live target was involved. The unchanged Linux-only check is delegated to CI;
+  do not count the local attempt as passed.
 - `git diff --check`: passed. No valid form submission or external message was sent.
 
 ## Performance observations and unresolved targets
@@ -68,7 +73,11 @@ bundle contribute to delay. A scoped self-hosting experiment retained LCP4.1s an
 was removed because improvement was not established. No unrelated font/bundle
 architecture was changed. Verify compression/caching and repeat measurements on
 approved staging/production release, then prioritise shared critical-path work.
-Performance targets and Google Ads conversion readiness are not certified as passed.
+Final implementation rerun: performance78, accessibility100, best-practices96,
+SEO100; LCP4.1s, FCP1.8s, CLS0, TBT320ms. The earlier81 score is a separate run,
+not the final score. [Machine-readable lab summary](performance-lab-2026-12-21.json)
+records final tool/settings/metrics. Performance targets and Google Ads conversion
+readiness are not certified as passed.
 
 ## Deployment status
 
@@ -105,6 +114,7 @@ release. Preserve the separately selected production backend and paired rollback
 - `scripts/test-staging-deploy.py`
 - `specs/README.md`
 - `specs/nexon-ev-charger-repair/design.md`
+- `specs/nexon-ev-charger-repair/performance-lab-2026-12-21.json`
 - `specs/nexon-ev-charger-repair/requirements.md`
 - `specs/nexon-ev-charger-repair/rollout.md`
 - `specs/nexon-ev-charger-repair/tasks.md`
@@ -113,5 +123,9 @@ release. Preserve the separately selected production backend and paired rollback
 
 ## PR / CI checkpoint
 
-Draft PR against `repair-mvp` and full CI evidence will be recorded after submission.
+Draft [PR110](https://github.com/izafar22/voltx/pull/110) targets `repair-mvp`,
+base re-fetched and verified unchanged at acdce93. Code commit13e1b67 has both push
+and pull-request CI running. Full exact-head CI results must be checked before any
+merge; this document does not claim unfinished jobs passed. CodeRabbit explicitly
+skipped the draft; no independent approval is recorded.
 PR jobs do not deploy; integration merge automatically deploys staging and remains gated.

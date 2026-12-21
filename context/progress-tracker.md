@@ -475,3 +475,8 @@ and Nginx lacks the new exact route. Do not merge before an approved compatible
 helper/config rollout. No campaign edits, live data writes, provider sends, merge
 or production deployment performed. Production retains its independently selected
 backend; this feature does not authorize promoting unrelated backend changes.
+
+Nexon checkpoint: draft PR110 targets repair-mvp; full local browser204, frontend228,
+focused backend30, artifact21 and staging-helper8 checks passed. Final local
+Lighthouse LCP4.1s misses target, CLS0; INP and conversion attribution unverified.
+CI remains a separate gate; no draft auto-review approval or deployment claimed.
