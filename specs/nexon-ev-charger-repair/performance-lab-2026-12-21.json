@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-21",
+  "sourceCodeCommit": "13e1b6774ce49df08cba7f9b4768459af60a2d0f",
+  "scope": "Local pre-render candidate; not a deployment or field measurement",
+  "tool": "Lighthouse 12.8.2",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+  "setup": "Loopback GET-only production-bundle proof, local gzip proxy, default Lighthouse simulated mobile settings. No customer submissions.",
+  "settings": {
+    "formFactor": "mobile",
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    }
+  },
+  "scores": {
+    "performance": 78,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 4080.3580500000007,
+      "unit": "millisecond",
+      "display": "4.1\u00a0s"
+    },
+    "first-contentful-paint": {
+      "value": 1798.8879500000003,
+      "unit": "millisecond",
+      "display": "1.8\u00a0s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0,
+      "unit": "unitless",
+      "display": "0"
+    },
+    "total-blocking-time": {
+      "value": 319,
+      "unit": "millisecond",
+      "display": "320\u00a0ms"
+    }
+  },
+  "limitations": [
+    "LCP target 2.5s unmet",
+    "Field INP unmeasured; TBT is not INP",
+    "Expected anonymous auth/me401 appears as console warning",
+    "No ranking, indexing, Ads approval or conversion improvement is established"
+  ]
+}

@@ -1,0 +1,16 @@
+.rx-nexon-breadcrumb { padding-block-start: var(--space-6); }
+.rx-nexon-breadcrumb ol { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.rx-nexon-breadcrumb li:not(:last-child)::after { content: " /"; margin-inline-start: var(--space-2); }
+.rx-nexon-breadcrumb a { text-decoration: underline; }
+.rx-nexon .rx-nexon-question { color: hsl(var(--brand-foreground)); }
+.rx-nexon .rx-actions { flex-wrap: wrap; }
+.rx-nexon-section { padding-block: var(--space-12); border-block-start: 1px solid hsl(var(--border)); }
+.rx-nexon-grid, .rx-nexon-benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-block: var(--space-6); }
+.rx-nexon-benefits { padding-block: var(--space-6); }
+.rx-nexon-card, .rx-nexon-benefits > div { padding: var(--space-6); border: 1px solid hsl(var(--border)); border-radius: var(--radius-card); background: hsl(var(--card)); min-width: 0; }
+.rx-nexon-card > svg, .rx-nexon-benefits svg { color: hsl(var(--brand-foreground)); }
+.rx-nexon .rx-nexon-benefits h2 { font-size: inherit; }
+.rx-nexon .rx-nexon-benefits p { margin-block-end: 0; }
+.rx-nexon-decision { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--space-8); align-items: start; }
+@media (min-width: 1000px) { .rx-nexon-benefits { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .rx-nexon-grid, .rx-nexon-benefits, .rx-nexon-decision { grid-template-columns: minmax(0, 1fr); } .rx-nexon-section { padding-block: var(--space-8); } }

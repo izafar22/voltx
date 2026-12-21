@@ -208,3 +208,14 @@ fallback before reporting success. Never restore only an old helper or legacy
 frontend while leaving rendered routing active. Keep backups and rollback release
 paths until the next reviewed retention decision. Detailed hashes/check scope are
 in canonical SEO validation; source application/assets were not changed.
+
+
+## Nexon route expansion — pre-merge gate (2026-12-21)
+
+The proposed eighth public route requires upgrading the installed helper and
+adding an exact Nginx route/slash redirect before its integration merge can trigger
+CD. Source supports seven-route rollback packages. Current live seven-route state
+was read-only verified; no configuration changed. Follow the feature's
+[rollout checklist](../specs/nexon-ev-charger-repair/rollout.md), including approvals,
+fingerprints, full Nginx test, staging noindex and independently selected production
+backend. Historical seven-route references above remain dated evidence.

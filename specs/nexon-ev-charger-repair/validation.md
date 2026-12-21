@@ -1,0 +1,137 @@
+# Implementation and validation — 2026-12-21
+
+## Scope and evidence
+
+New public route `/nexon-ev-charger-repair`, exact requested title/description/H1,
+eight symptom cards, compatible equipment, qualified repair/replacement guidance,
+existing lifecycle, six-city coverage, seven FAQs and request/WhatsApp conversion
+actions. Existing brand/public shell, responsive concept imagery, auth/guest form,
+footer/contact facts and persistent harness reused. No dependency or schema changes.
+No manufacturer authorisation, model-wide support, rates, savings or repair results
+are invented. Image is visibly disclosed as a concept. Warranty users are directed
+to Tata/dealer/installer first. Owner technical-content acceptance remains required.
+
+Metadata and full content are present in the eight-route pre-rendered artifact,
+including canonical, Open Graph, indexable meta, BreadcrumbList, Service and visible
+LocalBusiness facts. Existing WebSite markup remains. Backend adds sitemap/llms
+entry and relevant links after original published article HTML for three reviewed
+slugs. No live CMS content changed. Local parse validation is not a Google rich
+results test; no ranking, indexing or Ads approval claim is made.
+
+## Ads readiness and limits
+
+The hero matches Nexon charger-fault intent. Mobile CTAs lead to existing guest
+intake without registration, or the existing WhatsApp number. Only bounded supported
+ad identifiers/UTMs survive the direct landing-to-request URL transition. Unknown
+parameters are excluded; nothing is sent to WhatsApp, stored or emitted as an event.
+
+Source inspection found no existing conversion-tag adapter. No new tag, click-as-lead
+event or duplicate listener is added. Existing successful submission confirmation
+remains separate from a click, but attribution through later login/backend intake
+and Ads success reporting are **not implemented or verified**. A separately reviewed
+consent/measurement task is needed before claiming measured Ads conversions.
+No campaign edits, successful live enquiry tests, provider sends or live data writes.
+
+## Executed checks
+
+- Production frontend build: passed (CRA compile/lint path; no standalone lint script
+  is configured). No lockfile or dependency changes.
+- Frontend unit suite: 22 suites / 228 tests passed.
+- Public HTML artifact/config/packaging checks: 21 passed, including eight-route raw
+  title/H1/canonical/robots/schema and targeted Nginx delta generation.
+- Staging deployment regression suite: eight passed, including seven-route rollback
+  and rejection of an injected unapproved route; checksums/inventory remain strict.
+- Backend focused suite: 37 passed (new landing, Studio and crawler/robots tests), mocked
+  public data; no connection to live customer storage.
+- Full existing browser regression: **204 passed** (including the 16 new checks).
+- New browser checks: 16 passed across 320/375/768/1280 widths, light/dark, native
+  keyboard FAQ, axe WCAG A/AA checks, metadata/schema, internal links, guest navigation,
+  ad parameters and WhatsApp destination. Full regression/CI results recorded below.
+- Production-bundle rendered-candidate hydration: HTTP200 at375/1280, exact H1,
+  parameter-preserving CTA, no overflow, captured JS/hydration errors empty. Screenshots
+  visually inspected. External fonts blocked in that isolated screenshot check.
+- Oracle deployment shell regression was attempted on macOS and stopped with
+  `Live target outside managed releases` in its Linux-specific temporary-path fixture.
+  No live target was involved. The unchanged Linux-only check is delegated to CI;
+  do not count the local attempt as passed.
+- `git diff --check`: passed. No valid form submission or external message was sent.
+
+## Performance observations and unresolved targets
+
+Local Lighthouse12.8.2, Playwright Chromium, default simulated mobile throttling,
+GET-only pre-render proof behind a local gzip proxy; results are lab diagnostics,
+not deployed/field Core Web Vitals. Initial compressed landing run: performance81,
+accessibility100, best-practices96, SEO100; LCP4.1s, FCP1.9s, CLS0, TBT210ms.
+Same setup homepage: performance81, LCP4.8s, CLS0, TBT90ms. Uncompressed diagnostic
+LCP10.4s is not used as deployment evidence. Anonymous auth/me401 accounts for the
+best-practices console warning; browser tests captured no page exceptions.
+
+**LCP target≤2.5s remains unmet in the local simulated run.** CLS target≤0.1 passed
+in that run. INP≤200ms is unverified: navigation TBT is not INP; real-user observation
+is needed. Shared render-blocking Google font requests and the existing eager app
+bundle contribute to delay. A scoped self-hosting experiment retained LCP4.1s and
+was removed because improvement was not established. No unrelated font/bundle
+architecture was changed. Verify compression/caching and repeat measurements on
+approved staging/production release, then prioritise shared critical-path work.
+Final implementation rerun: performance78, accessibility100, best-practices96,
+SEO100; LCP4.1s, FCP1.8s, CLS0, TBT320ms. The earlier81 score is a separate run,
+not the final score. [Machine-readable lab summary](performance-lab-2026-12-21.json)
+records final tool/settings/metrics. Performance targets and Google Ads conversion
+readiness are not certified as passed.
+
+## Deployment status
+
+Not merged or deployed. Current installed staging helper/config cannot publish the
+new route correctly without the separately approved prerequisite in [rollout.md](rollout.md).
+Staging noindex must stay; production header/robots must be verified after an approved
+release. Preserve the separately selected production backend and paired rollback.
+
+## Modified files
+
+- `backend/services/studio_cms.py`
+- `backend/tests/test_nexon_landing.py`
+- `backend/tests/test_seo_files.py`
+- `context/architecture.md`
+- `context/progress-tracker.md`
+- `docs/STAGING_CD.md`
+- `frontend/e2e/nexon.spec.cjs`
+- `frontend/e2e/playwright.config.cjs`
+- `frontend/scripts/build-public-html-candidate.cjs`
+- `frontend/scripts/prepare-public-html-staging.cjs`
+- `frontend/scripts/prepare-public-html-staging.test.cjs`
+- `frontend/scripts/public-html-artifact.cjs`
+- `frontend/scripts/public-html-artifact.test.cjs`
+- `frontend/scripts/public-html-proof/render.jsx`
+- `frontend/src/App.js`
+- `frontend/src/lib/repairCampaign.js`
+- `frontend/src/lib/repairCampaign.test.js`
+- `frontend/src/pages/public/NexonChargerRepair.css`
+- `frontend/src/pages/public/NexonChargerRepair.jsx`
+- `frontend/src/pages/public/PublicPage.jsx`
+- `frontend/src/pages/public/metadata.js`
+- `frontend/src/pages/public/storytelling/LifecycleRing.jsx`
+- `frontend/src/pages/public/storytelling/StoryPages.jsx`
+- `scripts/deploy-staging.py`
+- `scripts/test-staging-deploy.py`
+- `specs/README.md`
+- `specs/nexon-ev-charger-repair/design.md`
+- `specs/nexon-ev-charger-repair/performance-lab-2026-12-21.json`
+- `specs/nexon-ev-charger-repair/requirements.md`
+- `specs/nexon-ev-charger-repair/rollout.md`
+- `specs/nexon-ev-charger-repair/tasks.md`
+- `specs/nexon-ev-charger-repair/validation.md`
+- `specs/seo-digital-marketing/tasks.md`
+
+## PR / CI checkpoint
+
+Draft [PR110](https://github.com/izafar22/voltx/pull/110) targets `repair-mvp`,
+base re-fetched and verified unchanged at acdce93. Code commit13e1b67 has both push
+and pull-request CI running. Full exact-head CI results must be checked before any
+merge; this document does not claim unfinished jobs passed. CodeRabbit explicitly
+skipped the draft; no independent approval is recorded.
+PR jobs do not deploy; integration merge automatically deploys staging and remains gated.
+
+Initial CI13e1b67 caught the existing robots test's seven-page PUBLIC fixture.
+Added the new public route explicitly; private-route assertions and robots rules
+remain unchanged. Focused backend coverage now includes that crawler regression.
+The original failed CI is not presented as passed.

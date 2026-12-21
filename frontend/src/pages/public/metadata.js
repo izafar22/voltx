@@ -1,4 +1,8 @@
 export const publicPageMeta = {
+  "/nexon-ev-charger-repair": [
+    "Nexon EV Charger Repair in Delhi NCR",
+    "Nexon EV charger not working? RushX assesses and repairs compatible Tata Nexon portable and home chargers in Delhi NCR. Request a repair with free pickup.",
+  ],
   "/": [
     "Transparent EV charger repair in Delhi NCR",
     "RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.",
@@ -28,3 +32,5 @@ export const publicPageMeta = {
     "Learn how to ask RushX to review or delete information associated with your account or charger repair.",
   ],
 };
+
+export const publicPageRobots = { "/nexon-ev-charger-repair": "index,follow" };

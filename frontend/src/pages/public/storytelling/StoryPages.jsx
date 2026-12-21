@@ -8,11 +8,12 @@ import "./StoryPages.css";
 export function RepairLink({
   children = "Book a Repair",
   secondary = false,
+  to = "/repairs/new",
 }) {
   return (
     <Link
       className={`rx-button ${secondary ? "rx-secondary" : "rx-repair-cta"}`}
-      to="/repairs/new"
+      to={to}
     >
       {!secondary && <Zap size={17} aria-hidden="true" />}
       {children}
@@ -90,6 +91,7 @@ export function HomeStory() {
           ))}
         </div>
       </section>
+      <p><Link className="rx-text-link" to="/nexon-ev-charger-repair">Tata Nexon EV charger repair in Delhi NCR <ArrowUpRight size={16} aria-hidden="true" /></Link></p>
       <section className="rx-story-next">
         <StoryImage
           asset="testing"
@@ -183,6 +185,7 @@ export function ServicesStory() {
           </div>
         </section>
       ))}
+      <p><Link className="rx-text-link" to="/nexon-ev-charger-repair">Nexon EV portable and home charger assessment <ArrowUpRight size={16} aria-hidden="true" /></Link></p>
       <section className="rx-story-intro" aria-labelledby="pickup-heading">
         <h2 id="pickup-heading">Pickup for charger repair across Delhi NCR</h2>
         <p>RushX offers free pickup for charger repair enquiries in Delhi, Noida,

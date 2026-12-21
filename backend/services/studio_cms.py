@@ -54,12 +54,12 @@ LLMS_BUDGET = 10.0        # llms.txt waits this long for Studio in total, then a
 # The React app's own routes (frontend/src/App.js). They keep answering 200 with index.html.
 # tests/test_studio_cms.py fails when App.js gains a route that is not covered here.
 SPA_EXACT = frozenset({"/", "/login", "/services", "/about", "/how-it-works", "/faq",
-                       "/privacy-policy", "/data-deletion",
+                       "/privacy-policy", "/data-deletion", "/nexon-ev-charger-repair",
                        "/app", "/repairs", "/owner", "/admin"})
 SPA_PREFIXES = ("/app/", "/repairs/")
 # Public pages of the React app listed in the sitemap.
 SITEMAP_STATIC = ("/", "/services", "/how-it-works", "/about", "/faq",
-                  "/privacy-policy", "/data-deletion")
+                  "/privacy-policy", "/data-deletion", "/nexon-ev-charger-repair")
 
 
 @dataclass
@@ -369,6 +369,20 @@ def render_list(data: dict, page: int) -> str:
                   canonical=canonical, body=body, current=BLOG_PATH)
 
 
+NEXON_RELATED_POSTS = frozenset({"3-3-kw-ev-charger-vs-7-2-kw", "ev-charger-types-india",
+                                 "ev-charger-repair-noida-greater-noida"})
+
+
+def nexon_service_link(post: dict) -> str:
+    if post.get("slug") not in NEXON_RELATED_POSTS:
+        return ""
+    return ('<aside class="sx-wrap sx-narrow" aria-label="Related repair service">'
+            '<h2>Need help with a Nexon EV charger?</h2>'
+            '<p>RushX independently assesses compatible portable and home chargers in Delhi NCR. '
+            'Repair depends on diagnosis, parts and safe testing.</p>'
+            '<a href="/nexon-ev-charger-repair">Tata Nexon EV charger repair assessment</a></aside>')
+
+
 def render_post(post: dict) -> str:
     url = f"{SITE_ORIGIN}{BLOG_PATH}/{post['slug']}"
     crumbs_nav, crumbs_ld = breadcrumbs([("Home", "/"), ("Blog", BLOG_PATH),
@@ -376,7 +390,7 @@ def render_post(post: dict) -> str:
     _, faq_ld = faq_block(post)
     return layout(title=post.get("title") or SITE_NAME, description=post.get("description") or "", canonical=url,
                   image=post.get("ogImageUrl") or post.get("imageUrl"), og_type="article", current=BLOG_PATH,
-                  body=article_html(post, crumbs_nav), head_extra=article_ld(post, url) + crumbs_ld + faq_ld)
+                  body=article_html(post, crumbs_nav) + nexon_service_link(post), head_extra=article_ld(post, url) + crumbs_ld + faq_ld)
 
 
 def render_studio_page(page: dict, list_page: int) -> str:
@@ -431,6 +445,7 @@ LLMS_MAX_POSTS = 500
 LLMS_MAX_PAGES = 50
 # The public React pages (frontend/src/pages/public), described from their own copy.
 LLMS_SITE_PAGES = (
+    ("/nexon-ev-charger-repair", "Nexon EV charger repair", "Independent assessment of compatible portable and home chargers in Delhi NCR"),
     ("/", "Home", "What RushX repairs and how to start a repair enquiry"),
     ("/services", "Services", "PCB and control boards, AC chargers, DC fast chargers, power supplies and electronics"),
     ("/how-it-works", "How it works", "Enquiry, technical assessment, inspection and quotation, approved repair and testing, return"),

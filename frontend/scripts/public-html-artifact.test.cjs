@@ -11,7 +11,7 @@ function mutate(file,change,run,{rehash=false}={}) {
   try {fs.writeFileSync(filename,change(original.toString()));if(rehash){const m=JSON.parse(savedManifest);m.files[file]=sha256(fs.readFileSync(filename));fs.writeFileSync(manifestPath,JSON.stringify(m));}run();}
   finally {fs.writeFileSync(filename,original);fs.writeFileSync(manifestPath,savedManifest);}
 }
-test('complete local candidate validates',()=>assert.equal(validate(root).routes.length,7));
+test('complete local candidate validates',()=>assert.equal(validate(root).routes.length,8));
 test('local candidate cannot pass release approval',()=>assert.throws(()=>validate(root,{release:true}),/not an approved CI release/));
 test('rejects a different expected source SHA',()=>assert.throws(()=>validate(root,{expectedSha:'f'.repeat(40)}),/SHA mismatch/));
 test('rejects changed bundle bytes',()=>{
@@ -25,3 +25,16 @@ test('rejects missing generic shell',()=>{
 test('rejects route-mismatched HTML even with refreshed checksum',()=>mutate('services/index.html',s=>s.replace('data-public-rendered="/services"','data-public-rendered="/admin"'),()=>assert.throws(()=>validate(root),/Invalid public marker/),{rehash:true}));
 test('rejects public snapshot in generic app shell even with refreshed checksum',()=>mutate('app-shell.html',s=>s.replace('<div id="root"></div>','<div id="root"><h1>Public snapshot</h1></div>'),()=>assert.throws(()=>validate(root),/App shell contains/),{rehash:true}));
 test('rejects artifact symlinks',()=>{const link=path.join(root,'linked.html');try{fs.symlinkSync('index.html',link);assert.throws(()=>validate(root),/symlink/);}finally{fs.unlinkSync(link);}});
+
+test('Nexon crawler HTML contains exact metadata, indexability and service graph',()=>{
+ const {JSDOM}=require('jsdom');
+ const doc=new JSDOM(fs.readFileSync(path.join(root,'nexon-ev-charger-repair/index.html'),'utf8')).window.document;
+ assert.equal(doc.title,'Nexon EV Charger Repair in Delhi NCR | RushX');
+ assert.equal(doc.querySelector('h1').textContent,'Tata Nexon EV Charger Repair in Delhi NCR');
+ assert.equal(doc.querySelector('meta[name="robots"]').content,'index,follow');
+ const graph=JSON.parse(doc.querySelector('[data-nexon-schema]').textContent)['@graph'];
+ assert.deepEqual(graph.map(row=>row['@type']),['LocalBusiness','Service','BreadcrumbList']);
+ assert.equal(graph[1].provider['@id'],graph[0]['@id']);
+ assert.equal(doc.querySelector('link[rel="canonical"]').href,'https://evchargerrepair.in/nexon-ev-charger-repair');
+ assert.ok(doc.body.textContent.includes('not an authorised Tata Motors service centre'));
+});

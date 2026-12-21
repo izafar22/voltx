@@ -17,7 +17,9 @@ import { FAQ } from "../../components/patterns/RepairPatterns";
 import { faqs } from "./content";
 import { DataDeletion, PrivacyPolicy } from "./PolicyPages";
 import "./PublicPage.css";
-import { publicPageMeta as meta } from "./metadata";
+import NexonChargerRepair, { NEXON_PATH } from "./NexonChargerRepair";
+import { useRepairCampaignDestination } from "../../lib/repairCampaign";
+import { publicPageMeta as meta, publicPageRobots } from "./metadata";
 const nav = [
   ["/", "Home"],
   ["/services", "Services"],
@@ -39,6 +41,7 @@ export default function PublicPage() {
   const { pathname: locationPathname, hash } = useLocation();
   const pathname = normalizePublicPath(locationPathname);
   const { user } = useAuth();
+  const repairTo = useRepairCampaignDestination(pathname === NEXON_PATH);
   const [open, setOpen] = useState(false);
   const main = useRef(null);
   const previous = useRef(pathname);
@@ -64,6 +67,7 @@ export default function PublicPage() {
     };
     const canonical = `https://evchargerrepair.in${pathname === "/" ? "/" : pathname}`;
     set("meta", "name", "description", description);
+    if (publicPageRobots[pathname]) set("meta", "name", "robots", publicPageRobots[pathname]);
     set("link", "rel", "canonical", canonical);
     Object.entries({
       "og:title": title.startsWith("RushX ") ? title : `${title} | RushX`,
@@ -129,7 +133,7 @@ export default function PublicPage() {
               </NavLink>
             ))}
             <a href="/blog" onClick={() => setOpen(false)}>Blog</a>
-            <Link to="/repairs/new" onClick={() => setOpen(false)}>
+            <Link to={repairTo} onClick={() => setOpen(false)}>
               Request a repair
             </Link>
             {user ? (
@@ -144,6 +148,7 @@ export default function PublicPage() {
       </header>
       <main id="public-main" tabIndex={-1} ref={main}>
         {pathname === "/" && <HomeStory />}
+        {pathname === NEXON_PATH && <NexonChargerRepair />}
         {pathname === "/services" && <ServicesStory />}
         {pathname === "/how-it-works" && <JourneyStory />}
         {pathname === "/about" && <AboutStory />}
@@ -212,7 +217,7 @@ export default function PublicPage() {
                   {label}
                 </Link>
               ))}
-              <Link to="/repairs/new">Book a Repair</Link>
+              <Link to={repairTo}>Book a Repair</Link>
               <a href="/compare">Compare</a>
               <Link to="/repairs">Track a repair</Link>
               <Link to="/privacy-policy">Privacy Policy</Link>

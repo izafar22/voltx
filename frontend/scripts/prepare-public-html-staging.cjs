@@ -1,8 +1,9 @@
 // Offline review packet only. No SSH, deployment, service or live-file operations.
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os');
 const {routes,routeFile,sha256,validate}=require('./public-html-artifact.cjs');
-function publicLocations() {
-  return routes.flatMap(route=>{
+function publicLocations(selected = routes) {
+  if (!Array.isArray(selected) || selected.some(route => !routes.includes(route))) throw new Error("Unknown public route");
+  return selected.flatMap(route=>{
     const raw=route.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
     const exact=`location = ${route} {\n    if ($request_uri !~ "^${raw}(?:[?]|$)") { return 308 ${route}$is_args$args; }\n    try_files /${routeFile(route)} =404;\n}`;
     return route==='/'?[exact]:[exact,`location = ${route}/ { return 308 ${route}$is_args$args; }`];

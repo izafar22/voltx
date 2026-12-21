@@ -56,8 +56,9 @@ def unpack(archive, destination):
 
 
 
-PUBLIC_HTML_ROUTES = ("/", "/services", "/about", "/how-it-works", "/faq",
+LEGACY_PUBLIC_HTML_ROUTES = ("/", "/services", "/about", "/how-it-works", "/faq",
                       "/privacy-policy", "/data-deletion")
+PUBLIC_HTML_ROUTES = LEGACY_PUBLIC_HTML_ROUTES + ("/nexon-ev-charger-repair",)
 
 
 def validate_public_html(frontend, metadata, sha, required=False):
@@ -79,7 +80,8 @@ def validate_public_html(frontend, metadata, sha, required=False):
     manifest = json.loads((component / "public-html-manifest.json").read_text())
     if (manifest.get("format") != 1 or manifest.get("kind") != "public-html-candidate"
             or manifest.get("sourceSha") != sha or manifest.get("dirty") is not False
-            or sorted(manifest.get("routes", [])) != sorted(PUBLIC_HTML_ROUTES)):
+            or sorted(manifest.get("routes", [])) not in
+                [sorted(PUBLIC_HTML_ROUTES), sorted(LEGACY_PUBLIC_HTML_ROUTES)]):
         raise RuntimeError("Public HTML source/route mismatch")
     expected = manifest.get("files")
     if not isinstance(expected, dict):
@@ -93,7 +95,7 @@ def validate_public_html(frontend, metadata, sha, required=False):
     if set(expected) != actual:
         raise RuntimeError("Public HTML inventory mismatch")
     required_files = {"index.html", "app-shell.html", "asset-manifest.json"}
-    required_files.update(route.lstrip("/") + "/index.html" for route in PUBLIC_HTML_ROUTES if route != "/")
+    required_files.update(route.lstrip("/") + "/index.html" for route in manifest["routes"] if route != "/")
     if not required_files.issubset(actual):
         raise RuntimeError("Incomplete public HTML documents")
     for name, digest in expected.items():

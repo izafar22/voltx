@@ -710,3 +710,12 @@ checks passed. Previous frontend8646215 plus matching Nginx config and root-only
 rollback script retained. Full evidence/recovery procedure: SEO validation and
 ORACLE_PRODUCTION_DEPLOYMENT checkpoint below. Next: owner production acceptance,
 then read-only crawl/acquisition monitoring; no ranking improvement claimed.
+
+
+### 2026-12-21 — Nexon equipment-intent landing subtask
+
+Owner requested the complete Nexon charger repair landing. Canonical requirements,
+design, tasks, measured validation and rollout gates live in
+[the feature spec](../nexon-ev-charger-repair/tasks.md); reuse this workstream's
+existing recovery/checkpoint rules. This is not a new strategy or memory system.
+No traffic, conversion, ranking, Ads approval or live publication result is claimed.

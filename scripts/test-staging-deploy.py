@@ -121,6 +121,25 @@ class StagingDeployTests(unittest.TestCase):
                 with self.assertRaises(RuntimeError):
                     deploy.validate_public_html(frontend, metadata, sha, required=True)
 
+    def test_existing_seven_route_component_remains_valid_for_rollback(self):
+        with tempfile.TemporaryDirectory() as directory:
+            frontend = Path(directory)
+            sha = "a" * 40
+            contract = public_html_fixture(frontend, sha)
+            component = frontend / "public-html"
+            file = component / "public-html-manifest.json"
+            manifest = json.loads(file.read_text())
+            manifest["routes"] = deploy.LEGACY_PUBLIC_HTML_ROUTES
+            name = "nexon-ev-charger-repair/index.html"
+            manifest["files"].pop(name)
+            (component / name).unlink()
+            file.write_text(json.dumps(manifest))
+            self.assertTrue(deploy.validate_public_html(frontend, {"public_html": contract}, sha, required=True))
+            manifest["routes"] = [*deploy.LEGACY_PUBLIC_HTML_ROUTES, "/admin"]
+            file.write_text(json.dumps(manifest))
+            with self.assertRaises(RuntimeError):
+                deploy.validate_public_html(frontend, {"public_html": contract}, sha, required=True)
+
     def test_legacy_archive_only_allowed_before_contract_required(self):
         with tempfile.TemporaryDirectory() as directory:
             self.assertFalse(deploy.validate_public_html(Path(directory), {}, "a" * 40))
