@@ -225,3 +225,11 @@ original/derivative hashes and attribution are in the existing visual-storytelli
 manifest. Requirements/design/tasks/validation stay in the existing Nexon spec.
 No backend, route, request/tracking, CMS or deployment-configuration change. Existing
 eight-route staging prerequisite was already activated for PR110 (PR111 handoff).
+
+
+2026-12-21 PR112 runtime: original local Nexon image, canonical-logo overlay,
+pausable image-area animation and Home/Services/public-footer entry paths are now
+verified on staging atd84b294/run793 for both components. Mainline50803470236 passed
+CI/CD; backend active and actual cwd verified. No further host configuration change;
+noindex and previous86e5ed4 pair preserved. Current evidence: Nexon validation final
+checkpoint. Production is unchanged; pending production-selection controls still apply.

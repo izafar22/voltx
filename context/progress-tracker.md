@@ -548,3 +548,13 @@ automatic staging rollout must be verified before claiming this update live.
 Existing PR111 staging handoff is reconciled against that integration revision,
 preserving both PR110 activation history and PR112 image/navigation records.
 Production is not included in this merge approval and remains unchanged by this task.
+
+PR112 final staging checkpoint: mainline50803470236/run793 passed test+deploy.
+Both frontend and backend d84b294, active backend PID1042023 and process cwd verified
+through operator SSH; dedicated checker still denied publickey and was not modified.
+Live raw metadata/assets/discovery/redirect/private routes and375/1280 light/dark
+photo/logo/motion + Home/Services/footer link clicks passed. Noindex retained;
+previous86e5ed4/run780 pair retained and helper-validated. Canonical evidence and
+recovery: Nexon validation/rollout latest checkpoints. No production change, enquiry
+submission or WhatsApp send. Next: owner staging acceptance, then separately approved
+production selection; existing performance/INP and attribution tasks remain open.

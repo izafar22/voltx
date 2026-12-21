@@ -266,3 +266,47 @@ and preserves separately credited image sources, avoiding a blanket AI claim abo
 the original Tata image. Raw HTML checks require the credit and scoped notice.
 This copy-only refinement is part of the same source-image amendment, not a change
 to repair claims, service metadata or independent-provider disclosure.
+
+
+## PR112 merged and staging verified — 2026-12-21
+
+Owner explicitly authorised merge after final-head checks passed and the two
+review findings were resolved. PR112 merged at **d84b294e0a80362e0938cde62f501c556c971626**.
+[Mainline50803470236/run793](https://github.com/izafar22/voltx/actions/runs/50803470236)
+passed both test and automatic staging-deployment jobs. Actual CI: backend494 passed,
+3 skipped; frontend22 suites/228 tests; browser208; Storybook167; production build,
+artifact/packaging and disposable Nginx checks passed. This supersedes the image/
+navigation/credit tranche's earlier not-merged/CI-pending preparation statements.
+
+Operator SSH independently verified:
+
+- Frontend: `/var/www/rushx-staging/cd-releases/d84b294e0a80362e0938cde62f501c556c971626-793`.
+- Backend: `/opt/rushx-staging/cd/releases/d84b294e0a80362e0938cde62f501c556c971626-793/backend`.
+- ActiveState=active, MainPID=1042023, actual process cwd matches backend directory.
+- Metadata source d84b294/run793; previous frontend/backend86e5ed4/run780 retained.
+- Render manifest SHA256:ab61930d47578317e19f2ee8cc1a9c7866f0458bc50d02218a5b8292791a1ed4.
+- Installed helper validated both actual current and retained previous frontend
+  artifacts; full `nginx -t` passed. Helper/Nginx hashes remain b3535433... and
+  ca364b6a... as recorded in rollout.md: no new host configuration was changed.
+
+Dedicated staging checker still returned publickey denial; existing authorised
+operator SSH supplied the verified release/service evidence instead. No key settings
+were changed. Production was not promoted or changed by this operation.
+
+Read-only live HTTPS checks passed: new raw title/H1/canonical/meta/schema/FAQs,
+original local Nexon image and canonical logo, static server motion state, scoped
+image-source notice, query-preserving slash308, all existing public routes, Home
+card, Services navigation, all public React footer links, sitemap/llms, three related
+article links, five referenced same-origin assets, private shells, expected auth401
+and unknown-page404. Staging noindex remains enabled.
+
+Live browser375/1280 × light/dark passed: loaded original image, visible logo, no
+overflow or captured JS/hydration exceptions, zero axe A/AA violations, keyboardFAQ,
+manual pause/play, image-only offscreen pause, reduced-motion static state, repair
+CTA parameter preservation and visible guest form. From Home, Services and About
+footer, real link clicks reached the Nexon page in every case. Screenshots inspected.
+Only GET/HEAD network requests allowed; no enquiry submission or WhatsApp send.
+
+Next: owner staging acceptance and separately approved selected production release.
+Existing LCP/field-INP/attribution follow-ups remain unverified; no ranking or traffic
+improvement is claimed by this deployment.

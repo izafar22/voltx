@@ -2,7 +2,8 @@
 
 Owner approved the staging helper/Nginx prerequisite and conditional merge on
 2026-12-21. The prerequisite was applied and verified; PR110 merged at86e5ed4.
-Current application rollout evidence is in [validation.md](validation.md).
+PR112 subsequently merged atd84b294 and deployed to staging; current application
+rollout evidence is in [validation.md](validation.md).
 Production is outside this approval. Historical preparation instructions follow;
 CI success alone does not establish publication or Ads conversion readiness.
 
@@ -98,3 +99,20 @@ never restore the seven-route helper while an eight-route artifact is active.
 Keep the upgraded helper when rolling back only an application package; it supports
 both seven and eight routes. Configuration restore requires approval or necessary
 failure recovery and a fresh full Nginx test/health verification.
+
+
+## PR112 staging follow-up — 2026-12-21
+
+Owner authorised merge; d84b294/run793 is active for both components, independently
+verified after mainline50803470236 succeeded. No helper, Nginx, environment or key
+change was needed/performed for this image/navigation update. Current installed
+hashes remain the approved values above; stage noindex and route protections stay.
+
+The previous working pair is86e5ed4/run780, retained in frontend and backend release
+roots. Installed helper validated both current and previous actual public HTML
+packages. For an application rollback, keep the compatible eight-route Nginx and
+helper and use the existing staging application recovery under its deployment lock.
+The old PR110 configuration rollback script is a different seven-route transition
+and intentionally refuses after application metadata changes; do not use it for an
+image-only rollback. Full current paths/checks are in the final validation checkpoint.
+No rollback was required or induced. Production promotion remains separately gated.

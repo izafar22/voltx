@@ -60,7 +60,7 @@ service card and early Services category navigation; permanent footer link added
 - [x] Implement requested paths using existing card/navigation patterns.
 - [x] Unit228, production build, artifact21 and Nexon browser20 checks passed;
   raw HTML confirms all eight public footer links plus Home card/Services link.
-- [ ] Updated combined PR112 head CI (prior image-only head is historical evidence).
+- [x] Updated combined PR112 head CI (prior image-only head is historical evidence).
 
 No merge/deployment performed. Main navigation labels, service anchors, metadata,
 and repair/tracking/auth flows retained.
@@ -70,3 +70,16 @@ Review remediation: both local-master/rebuild and caption-only viewport findings
 verified and fixed. Offline encoder succeeded for13 assets; master-hash228-unit,
 Nexon20-browser and artifact21 checks/build passed. New full CI required; no
 merge/deployment performed.
+
+
+### PR112 integration and staging completion — 2026-12-21
+
+- [x] Owner authorised PR112 merge; final head62d89ec checks passed, findings resolved.
+- [x] Merged d84b294 into repair-mvp; mainline50803470236/run793 passed CI/CD.
+- [x] Both live components independently verified atd84b294; backend active.
+- [x] Live original image/logo/motion and Home/Services/footer navigation verified
+  in375/1280/light/dark, plus HTML/asset/discovery/redirect/private-route checks.
+- [ ] Owner acceptance of updated staging and separately approved production selection.
+
+Prior CI-pending/not-merged lines are historical preparation. Actual evidence and
+retained previous86e5ed4 pair: validation.md final checkpoint. No production change.

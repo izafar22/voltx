@@ -233,3 +233,16 @@ recovery guards and actual evidence live in
 [feature rollout](../specs/nexon-ev-charger-repair/rollout.md) and
 [final validation](../specs/nexon-ev-charger-repair/validation.md).
 The prior pre-merge gate paragraph is historical preparation, now resolved.
+
+
+### PR112 image/navigation rollout — 2026-12-21
+
+After owner merge approval, PR112 mergedd84b294. Mainline50803470236/run793 passed
+CI and automatic staging deployment. Operator SSH verified both component paths,
+active backend/process cwd and validated retained86e5ed4/run780 rollback package.
+Live HTML and375/1280 light/dark browser checks confirmed photo/logo/pause/reduced
+motion and Home/Services/footer navigation. Stage noindex remains, with no additional
+helper/Nginx/environment/key changes. Production was not changed. Full paths,
+fingerprints, test evidence and recovery distinction: Nexon validation/rollout latest
+checkpoints. Dedicated checker publickey denial is recorded there; operator SSH was
+used for actual release evidence.
