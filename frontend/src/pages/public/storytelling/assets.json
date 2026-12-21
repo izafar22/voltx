@@ -318,5 +318,34 @@
         "sha256": "81609c3ea451b2149276946ebab62287e97d9591eb93816330b62cbc9f9e6e74"
       }
     ]
+  },
+  "nexon": {
+    "file": "nexon-ev-charging",
+    "alt": "White Tata Nexon EV connected at its rear charging port to a wall-mounted home charger.",
+    "width": 1020,
+    "height": 555,
+    "outputs": [
+      {
+        "src": "/assets/visual-storytelling/nexon-ev-charging-320.webp",
+        "width": 320,
+        "height": 174,
+        "bytes": 9848,
+        "sha256": "06350315a4488e792cb87c0f5bea7bcf7edd22e9adfc2ec912bf73ca61731599"
+      },
+      {
+        "src": "/assets/visual-storytelling/nexon-ev-charging-640.webp",
+        "width": 640,
+        "height": 348,
+        "bytes": 40632,
+        "sha256": "b6ea79bbfae3c5c52dfcae74ea9ccc062271a9780c6579aa0986c001d0dc9ef2"
+      },
+      {
+        "src": "/assets/visual-storytelling/nexon-ev-charging-1020.webp",
+        "width": 1020,
+        "height": 555,
+        "bytes": 115828,
+        "sha256": "4d9292989117779cca769d621b364f7de93f23f4070ce0f36ff37bd00e418b40"
+      }
+    ]
   }
 }

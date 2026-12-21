@@ -202,3 +202,17 @@ The staging
 helper source accepts exactly seven legacy or eight new public routes for rollback.
 Installed helper/Nginx upgrade is a pre-merge gate, not performed by this feature.
 Canonical scope, evidence and rollout: `specs/nexon-ev-charger-repair/`.
+
+
+## Approved Nexon charging-image amendment (2026-12-21, feature branch)
+
+NexonChargingVisual composes StoryImage and canonical Logo with an owner-selected
+Tata-supplied image, responsive local WebP derivatives and a decorative cable SVG.
+Its image-space geometry is recorded as a reviewed exception; layout/palette/motion
+roles use canonical tokens. CSS animation is initially paused in server/first-client
+markup, then follows explicit pause, viewport and tab visibility; reduced motion
+keeps the original image static. No JS frame timer or live telemetry. Asset source,
+original/derivative hashes and attribution are in the existing visual-storytelling
+manifest. Requirements/design/tasks/validation stay in the existing Nexon spec.
+No backend, route, request/tracking, CMS or deployment-configuration change. Existing
+eight-route staging prerequisite was already activated for PR110 (PR111 handoff).

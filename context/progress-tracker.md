@@ -485,3 +485,33 @@ Nexon CI remediation: existing robots test required its explicit public-route
 fixture to include the landing. Private-route protections remain unchanged;
 37 focused backend tests now pass. Superseded documentation-head CI cancelled;
 full corrected-head CI must pass before publication.
+
+
+## 2026-12-21 — approved Nexon original image / RushX logo
+
+Owner approved the original Tata charging image with canonical RushX logo overlay,
+matching existing blog treatment, and subtle charging pulse after local preview.
+Implementation branch feature/nexon-branded-charging-image starts at latest fetched
+origin/repair-mvp86e5ed4; unrelated PR111 staging checkpoint branch preserved.
+Local same-origin responsive images, explicit image credit, existing Logo/StoryImage,
+pausable CSS/SVG motion, visibility/reduced-motion support and static SSR reused.
+Canonical approval/design/tasks/evidence: specs/nexon-ev-charger-repair/.
+This tranche is not deployed; prior PR110 merge approval does not authorise a new
+merge or production release. No provider sends, live-data changes or Ads edits.
+
+PR112 scope amended at owner request: make Nexon reachable through a Home service
+card, early Services category navigation and permanent public footer link. Existing
+low-page text links are replaced; main-nav labels, other service anchors and repair
+intake remain unchanged. Existing navigation/browser coverage extended; updated CI
+required for this source. No live change or merge approval inferred.
+
+PR112 review fixes: preserve the official original JPEG as a reviewed local master
+for the existing offline encoder (quality84, no upscaling), and observe actual
+photo/SVG visibility rather than caption/control wrapper. Encoder13-asset rehearsal,
+master-hash228-unit, Nexon20-browser and artifact21 checks/build passed. Updated
+full head CI remains the gate; no live configuration or deployment change.
+
+PR112 footer image notice corrected: AI-generated scenes are identified without
+mislabeling the separately credited original Tata image. Source/master, image-area
+visibility and in-site entry paths remain covered by the combined checks. No live
+change; latest-source CI must be verified before merge.

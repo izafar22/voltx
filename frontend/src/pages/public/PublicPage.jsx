@@ -196,8 +196,9 @@ export default function PublicPage() {
             </p>
           </section>
           <p className="rx-story-global-note">
-            Public-page imagery is AI-generated and fictional, not photographs
-            of RushX people, facilities or completed repairs.
+            AI-generated equipment scenes are illustrative, not photographs of
+            RushX people, facilities or completed repairs. Separately credited
+            images retain their stated source.
           </p>
           <div className="rx-footer-top">
             <div>
@@ -217,6 +218,7 @@ export default function PublicPage() {
                   {label}
                 </Link>
               ))}
+              <Link to={NEXON_PATH}>Nexon EV charger repair</Link>
               <Link to={repairTo}>Book a Repair</Link>
               <a href="/compare">Compare</a>
               <Link to="/repairs">Track a repair</Link>
