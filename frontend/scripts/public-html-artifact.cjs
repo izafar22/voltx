@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const {JSDOM} = require('jsdom');
-const routes = ['/', '/services', '/about', '/how-it-works', '/faq', '/privacy-policy', '/data-deletion'];
+const routes = ['/', '/services', '/about', '/how-it-works', '/faq', '/privacy-policy', '/data-deletion', '/nexon-ev-charger-repair'];
 const sha256 = data => crypto.createHash('sha256').update(data).digest('hex');
 const routeFile = route => route === '/' ? 'index.html' : route.slice(1) + '/index.html';
 function filesIn(root, prefix = '') {

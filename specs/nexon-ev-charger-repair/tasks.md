@@ -1,0 +1,19 @@
+# Tasks and verification
+
+Requirements → source/design review → task sequence reviewed2026-12-21 under the
+owner's implementation request. Use the existing harness and specs convention.
+
+- [x] Recover instructions/source/state, review public pages/blogs/enquiry and tracking.
+- [x] Record requirements/design/rollout dependencies before implementation.
+- [x] Implement landing content, metadata/schema, safe CTA parameters and internal links.
+- [x] Extend existing rendering/backend/sitemap/deployment contracts and legacy support.
+- [x] Run frontend/backend/artifact/browser/build checks and performance observations.
+- [ ] Open draft PR against latest repair-mvp with actual evidence and deployment gates.
+
+No campaign edits, live CMS changes, provider sends, valid live enquiry tests or
+production deployment. Technical content/compatibility should receive owner review
+before publication. Google rich results/rankings/Ads conversions are not guaranteed.
+
+Actual evidence and performance limits: [validation.md](validation.md).
+Rollout and rollback: [rollout.md](rollout.md). Full CI and owner technical review
+remain publication gates. Merge/deployment are not authorised by this task.

@@ -15,12 +15,13 @@ const template=fs.readFileSync(path.join(output,'index.html'),'utf8');
 if (!template.includes('<div id="root"></div>')) throw new Error('Expected empty normal app shell');
 fs.writeFileSync(path.join(output,'app-shell.html'),template);
 for (const route of routes) {
-  const {markup,title,description}=renderer.render(route);
+  const {markup,title,description,robots}=renderer.render(route);
   const doc=new JSDOM(template).window.document;
   doc.title=title;
   const set=(tag,attr,key,value)=>{let el=doc.head.querySelector(`${tag}[${attr}="${key}"]`);if(!el){el=doc.createElement(tag);el.setAttribute(attr,key);doc.head.appendChild(el);}el.setAttribute(tag==='link'?'href':'content',value);};
   const canonical='https://evchargerrepair.in'+route;
   set('meta','name','description',description);
+  if(robots) set('meta','name','robots',robots);
   set('link','rel','canonical',canonical);
   for (const [key,value] of Object.entries({'og:title':title,'og:description':description,'og:url':canonical,'og:site_name':'RushX','og:type':'website'})) set('meta','property',key,value);
   const root=doc.getElementById('root'); root.innerHTML=markup;root.setAttribute('data-public-rendered',route);

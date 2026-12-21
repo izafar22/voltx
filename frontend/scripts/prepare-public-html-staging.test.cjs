@@ -27,3 +27,11 @@ for(const [name,input] of [['wrong host',original.replace('staging.evchargerrepa
  test('rejects '+name,()=>assert.throws(()=>patchConfig(input)));
 
 test('allows the existing separate HTTP redirect virtual host',()=>assert.ok(patchConfig(original+'\nserver { server_name staging.evchargerrepair.in; return 404; }').includes(publicLocations())));
+
+test('emits only the reviewed Nexon increment for an already-activated host',()=>{
+ const locations=publicLocations(['/nexon-ev-charger-repair']);
+ assert.ok(locations.includes('location = /nexon-ev-charger-repair {'));
+ assert.ok(locations.includes('location = /nexon-ev-charger-repair/ { return 308 /nexon-ev-charger-repair$is_args$args; }'));
+ assert.ok(!locations.includes('location = /services'));
+ assert.throws(()=>publicLocations(['/admin']),/Unknown public route/);
+});

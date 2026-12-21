@@ -189,3 +189,16 @@ and conditionally transfers the same repair to that account. Existing repair
 authorization applies afterwards. Guest contact is admin-only in API responses.
 Specs and verification: `specs/guest-repair-enquiries/`. This paragraph describes
 source implementation; merge/staging evidence must be checked in its tasks.md.
+
+
+## Nexon charger landing (2026-12-21, implementation branch)
+
+`/nexon-ev-charger-repair` composes PublicPage, StoryImage, LifecycleRing, FAQ and
+existing guest/auth request routes. Shared metadata/pre-render contract has eight
+public routes; backend Studio static routing/sitemap/llms and three related article
+links follow that contract. Bounded allowlisted campaign parameters survive only
+the landing-to-request URL transition; no conversion tags or persistence added.
+The staging
+helper source accepts exactly seven legacy or eight new public routes for rollback.
+Installed helper/Nginx upgrade is a pre-merge gate, not performed by this feature.
+Canonical scope, evidence and rollout: `specs/nexon-ev-charger-repair/`.

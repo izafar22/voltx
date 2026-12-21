@@ -461,3 +461,17 @@ Owner subsequently requested removing vehicle/city fields. Shorter guest form
 omits both; API makes legacy fields optional, preserving existing rows/retries.
 Admin label handles missing city. See guest-repair-enquiries specs/tasks.
 Production remains unchanged; amended release verification pending.
+
+
+## 2026-12-21 — Nexon EV charger repair landing
+
+Owner requested complete public landing implementation; source branch
+`feature/nexon-ev-charger-repair` starts at fetched `origin/repair-mvp`
+`acdce93f1ab582c6d427e43c1ae56443e59cc808`. Existing harness/specs, rendering,
+request flow and visual components reused. See `specs/nexon-ev-charger-repair/tasks.md`
+and `validation.md` for actual checks, performance limits and deployment gates.
+Read-only inspection found installed staging helper still validates seven routes
+and Nginx lacks the new exact route. Do not merge before an approved compatible
+helper/config rollout. No campaign edits, live data writes, provider sends, merge
+or production deployment performed. Production retains its independently selected
+backend; this feature does not authorize promoting unrelated backend changes.

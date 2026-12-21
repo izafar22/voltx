@@ -29,7 +29,7 @@ const useReducedMotion = () => {
   return reduced;
 };
 
-export function LifecycleRing({ compact = false, headingLevel = "h2" }) {
+export function LifecycleRing({ compact = false, headingLevel = "h2", repairTo = "/repairs/new" }) {
   const [index, setIndex] = useState(0);
   const [explicitPaused, setExplicitPaused] = useState(false);
   const [hovered, setHovered] = useState(false);
@@ -246,7 +246,7 @@ export function LifecycleRing({ compact = false, headingLevel = "h2" }) {
           <h2>Start with the problem. We’ll guide the next step.</h2>
         </div>
         <div>
-          <Link className="rx-button" to="/repairs/new">Book a repair <ArrowRight aria-hidden="true" /></Link>
+          <Link className="rx-button" to={repairTo}>Book a repair <ArrowRight aria-hidden="true" /></Link>
           <Link className="rx-lifecycle-track-link" to="/repairs">Track a repair</Link>
           {compact && <Link className="rx-lifecycle-track-link" to="/how-it-works">See the complete journey</Link>}
         </div>
