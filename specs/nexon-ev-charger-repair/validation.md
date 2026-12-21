@@ -148,7 +148,7 @@ and makes the overlay/animation distinct from an actual RushX repair photograph.
 No new manufacturer authorisation claim. Asset provenance/owner selection are
 recorded in the existing manifest; independent reuse licence was not verified.
 
-Source image1020×555; output320px9,442bytes,640px39,602bytes,1020px110,160bytes.
+Source image1020×555; output320px9,848bytes,640px40,632bytes,1020px115,828bytes.
 Original checksum and all derivative hashes are recorded; all images remain within
 the existing180KB per-asset budget. Logo stays DOM-rendered from the canonical
 component, so it is not distorted or cropped with the photographed car.
@@ -191,3 +191,21 @@ Services-category link and About footer at all four widths. Direct raw-HTML
 inspection confirms footer links on all eight public routes, plus Home/Services
 entry points. Updated full CI must pass for the combined head; earlier image-only
 CI is historical evidence. No new route/CD setting, merge or deployment.
+
+
+### Review remediation — 2026-12-21
+
+Verified and addressed two automated findings: missing local-master contract and
+wrapper visibility including caption/control. Original JPEG125,515bytes is retained
+outside public output, matches the recorded source checksum, and has master metadata.
+The unchanged documented encoder completed for all13 assets in an isolated source
+checkout; only Nexon outputs copied back, preserving every legacy delivery asset.
+Quality84 outputs are9,848/40,632/115,828bytes at320/640/1020px. Existing unit coverage
+now verifies all source-master checksums as well as derivatives;228 tests passed.
+
+Observer now targets the image-sized SVG. Browser coverage explicitly scrolls the
+photo out while caption/control remain visible and requires animation to pause.
+All20 Nexon cases passed, including the three new in-site entry points and motion
+states, plus production build and21 artifact/config/package checks. This is a new
+head requiring fresh full CI; previous combined-source CI is historical evidence.
+No new route, live operation or deployment occurred.

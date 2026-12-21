@@ -62,6 +62,11 @@ test('charging motion can pause, survives viewport pauses and respects reduced m
  await page.goto(route);
  const visual=page.locator('.rx-nexon-charging-visual'),path=page.locator('.rx-nexon-charge-path');
  await visual.scrollIntoViewIfNeeded();await expect(visual).toHaveAttribute('data-flow-active','true');
+ // Caption/control can remain in view after the photograph has left the viewport.
+ await page.evaluate(()=>{const svg=document.querySelector('.rx-nexon-charging-overlay');window.scrollTo(0,window.scrollY+svg.getBoundingClientRect().bottom+2);});
+ await expect(visual).toHaveAttribute('data-flow-active','false');
+ await expect(page.getByRole('button',{name:'Pause charging animation',exact:true})).toBeVisible();
+ await visual.scrollIntoViewIfNeeded();await expect(visual).toHaveAttribute('data-flow-active','true');
  const brand=visual.locator('[data-testid=logo] img');
  await expect(brand).toBeVisible();
  await expect(visual.getByText('RushX',{exact:true})).toBeVisible();

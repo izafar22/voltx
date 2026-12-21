@@ -504,3 +504,9 @@ card, early Services category navigation and permanent public footer link. Exist
 low-page text links are replaced; main-nav labels, other service anchors and repair
 intake remain unchanged. Existing navigation/browser coverage extended; updated CI
 required for this source. No live change or merge approval inferred.
+
+PR112 review fixes: preserve the official original JPEG as a reviewed local master
+for the existing offline encoder (quality84, no upscaling), and observe actual
+photo/SVG visibility rather than caption/control wrapper. Encoder13-asset rehearsal,
+master-hash228-unit, Nexon20-browser and artifact21 checks/build passed. Updated
+full head CI remains the gate; no live configuration or deployment change.

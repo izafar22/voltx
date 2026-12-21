@@ -51,3 +51,9 @@ service card and early Services category navigation; permanent footer link added
 
 No merge/deployment performed. Main navigation labels, service anchors, metadata,
 and repair/tracking/auth flows retained.
+
+
+Review remediation: both local-master/rebuild and caption-only viewport findings
+verified and fixed. Offline encoder succeeded for13 assets; master-hash228-unit,
+Nexon20-browser and artifact21 checks/build passed. New full CI required; no
+merge/deployment performed.

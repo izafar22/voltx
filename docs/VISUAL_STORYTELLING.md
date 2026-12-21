@@ -76,3 +76,18 @@ Frontend tests cover distinct mapping across all four pages, five-step semantics
 The [screenshot index](visual-storytelling/SCREENSHOTS.md) includes before/after production-build captures for all four pages at 375px and 1280px in light/dark. Before is the PR #20 base. Review includes image composition and legibility, content hierarchy, responsive reading order and theme surfaces. These are local controlled screenshots, not deployed pages. Human visual/content approval, stacked dependency integration and production field-performance measurement remain outstanding. No merge or deployment is authorized by this draft.
 
 Local validation: **166 frontend tests (16 suites), 84 application browser checks, 131 Storybook browser checks** passed. Both application and Storybook production builds passed. Controlled browser checks assert CLS at or below 0.02; production Core Web Vitals remain unmeasured. The final screenshot set contains 32 before/after captures.
+
+
+## Owner-selected Nexon source — 2026-12-21
+
+The original Tata image is retained at
+`frontend/visual-storytelling-sources/nexon-ev-charging.jpg`, outside public output.
+Its manifest `master`/`masterSha256` participate in the existing offline encoder;
+source URL and original checksum remain in per-asset provenance. Standard quality84,
+no upscaling:320/640/1020px derivatives,9,848/40,632/115,828bytes. The car/charger
+content stays unchanged except resizing/encoding; RushX Logo and cable animation
+are separate DOM/SVG overlays. Existing legacy output bytes were preserved.
+The documented encoder completed for all13 assets in a disposable source checkout;
+only the new Nexon outputs/metadata were copied back. Master existence/checksums
+are covered by the existing asset-integrity test. Source selection is owner-approved;
+no independent manufacturer reuse licence or endorsement is asserted.

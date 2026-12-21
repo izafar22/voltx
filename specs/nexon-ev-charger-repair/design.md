@@ -62,3 +62,10 @@ pattern and NEXON_PATH. Remove the two replaced lower-page inline links. No new
 header dropdown or crowded model-specific main-nav item; existing mobile Services
 entry and permanent footer provide the route. Requirements/design reviewed before
 this small amendment; reuse current browser navigation checks for all paths.
+
+
+Review refinement: observe the SVG image-area overlay itself for visibility,
+not the wrapper containing caption/control. Keep the original JPEG as the reviewed
+local `master` and encode through the existing quality84/no-upscale pipeline;
+manifest original and master checksums agree. This preserves the documented offline
+rebuild contract without a parallel encoder or changes to legacy delivery assets.

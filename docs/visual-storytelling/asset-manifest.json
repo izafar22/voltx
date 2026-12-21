@@ -426,22 +426,22 @@
           "src": "/assets/visual-storytelling/nexon-ev-charging-320.webp",
           "width": 320,
           "height": 174,
-          "bytes": 9442,
-          "sha256": "9eb7eb1f70aadda4860e709e40e4d3f2e00005079ba4f3d894a6a7a054c95113"
+          "bytes": 9848,
+          "sha256": "06350315a4488e792cb87c0f5bea7bcf7edd22e9adfc2ec912bf73ca61731599"
         },
         {
           "src": "/assets/visual-storytelling/nexon-ev-charging-640.webp",
           "width": 640,
           "height": 348,
-          "bytes": 39602,
-          "sha256": "686f9580905b9a135decc492136016141c1f6c251c3d5750fe8efdfb5be38aa3"
+          "bytes": 40632,
+          "sha256": "b6ea79bbfae3c5c52dfcae74ea9ccc062271a9780c6579aa0986c001d0dc9ef2"
         },
         {
           "src": "/assets/visual-storytelling/nexon-ev-charging-1020.webp",
           "width": 1020,
           "height": 555,
-          "bytes": 110160,
-          "sha256": "3acb8720b02cf5a9527f19a28160627a9d17ff1d2623cb4e3c9152b939da56e6"
+          "bytes": 115828,
+          "sha256": "4d9292989117779cca769d621b364f7de93f23f4070ce0f36ff37bd00e418b40"
         }
       ],
       "source": {
@@ -451,7 +451,9 @@
         "retrieved": "2026-12-21",
         "originalSHA256": "df5f32dc34479b0155dadf8c19fe47f8fc8e43c1799cf8b3666799b96ce72f07"
       },
-      "provenance": "Manufacturer-supplied original image, selected by owner and approved after local branded preview. Responsive WebP derivatives only; car/charger image is not AI-recreated. RushX logo and illustrative motion are separate DOM/SVG overlays. No actual RushX repair or manufacturer endorsement asserted; reuse licence not independently verified."
+      "provenance": "Manufacturer-supplied original image, selected by owner and approved after local branded preview. Responsive WebP derivatives only; car/charger image is not AI-recreated. RushX logo and illustrative motion are separate DOM/SVG overlays. No actual RushX repair or manufacturer endorsement asserted; reuse licence not independently verified.",
+      "master": "frontend/visual-storytelling-sources/nexon-ev-charging.jpg",
+      "masterSha256": "df5f32dc34479b0155dadf8c19fe47f8fc8e43c1799cf8b3666799b96ce72f07"
     }
   ]
 }
