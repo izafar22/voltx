@@ -83,3 +83,19 @@ merge/deployment performed.
 
 Prior CI-pending/not-merged lines are historical preparation. Actual evidence and
 retained previous86e5ed4 pair: validation.md final checkpoint. No production change.
+
+
+### Owner-authorised production1.6.0 — 2026-12-21
+
+- [x] Owner accepted progression and explicitly authorised production promotion.
+- [x] Verify live baseline/source; select only Nexon Studio delta on production backend.
+- [x] Exact staging frontend/selected backend CI50810067471 passed all gates.
+- [x] Prepare/review route-only Nginx delta, protected paired backup and rollback.
+- [x] Deploy exact pair; independent component/process/HTTP checks and rollback preflight passed.
+- [x] Live375/1280 light/dark image/logo/motion/axe and guest/internal navigation checks passed.
+- [ ] Owner production UI acceptance and existing performance/field-INP/attribution follow-ups.
+
+Production frontend d84b294, backend1b0a657, release_20261221_version1.6.0.
+Canonical evidence/recovery are in validation.md/rollout.md. Earlier pending
+production statements are historical checkpoints superseded by this release.
+No production valid enquiry, account/provider send, migration or Ads change.

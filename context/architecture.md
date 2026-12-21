@@ -233,3 +233,13 @@ verified on staging atd84b294/run793 for both components. Mainline50803470236 pa
 CI/CD; backend active and actual cwd verified. No further host configuration change;
 noindex and previous86e5ed4 pair preserved. Current evidence: Nexon validation final
 checkpoint. Production is unchanged; pending production-selection controls still apply.
+
+
+2026-12-21 Nexon production checkpoint: frontend d84b294 (exact staging artifact),
+backend1b0a657 (prior production4fb6cbb plus only Nexon Studio delta), selected release
+release_20261221_version1.6.0. Exact-pair CI50810067471 and live checks passed; backend
+active PID324755/process cwd verified. Production Nginx now serves eight pre-rendered
+public routes, adding only Nexon exact/slash locations. Existing generic app shell,
+private/API/Studio controls and production environment remain. Retained0d82d7a .venv
+still supplies the backend runtime. Canonical evidence and guarded paired rollback:
+Nexon validation.md/rollout.md; automatic production deployment remains disabled.

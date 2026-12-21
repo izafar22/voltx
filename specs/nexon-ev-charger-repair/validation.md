@@ -310,3 +310,81 @@ Only GET/HEAD network requests allowed; no enquiry submission or WhatsApp send.
 Next: owner staging acceptance and separately approved selected production release.
 Existing LCP/field-INP/attribution follow-ups remain unverified; no ranking or traffic
 improvement is claimed by this deployment.
+
+
+## Production1.6.0 — 2026-12-21
+
+Owner explicitly authorised “promote it to production” for the merged PR110/112
+Nexon selection. Fresh operator SSH verified the baseline frontend acdce93 and
+backend4fb6cbb, active PID298345 and actual process cwd; all62 backend source files
+matched the recorded source. Dedicated production checker returned publickey denial;
+it was not changed. Independent operator SSH supplied the runtime evidence below.
+
+The exact frontend artifact from staging50803470236/run793 was reused without
+rebuilding: source d84b294e0a80362e0938cde62f501c556c971626. Selected backend
+1b0a6575f42d78ecb065554b9f712770e610ca1f preserves the active production4fb6cbb
+backend and adds only studio_cms.py Nexon route/sitemap/llms/article links plus two
+regression-test files. Requirements, indexes, server/auth/guest/lifecycle/provider
+code match production; unrelated staging lifecycle changes were excluded.
+The temporary codex/nexon-production-pair branch starts at fetched integration
+d84b294 and must not be merged into repair-mvp. Frontend tree matches d84b294.
+
+[Exact-pair CI50810067471](https://github.com/izafar22/voltx/actions/runs/50810067471)
+passed463 backend tests/3 skipped,22 frontend suites/228 tests,208 browser tests,
+167 Storybook checks, artifact validation and isolated Nginx routing. It downloaded
+the exact staging package and checked the actual selected backend shell fallback;
+production-pair.json confirms both SHAs, source run, archive fingerprint and no
+rebuild. The selected backend archive's63 files independently matched that commit.
+
+- Frontend source package SHA256:81b65c58b192032f62bfed8e02fdb596546b80dbace9243ba8735869df7c7145.
+- Selected backend archive SHA256:ec1cadd901731d954595ed60eb1e78dcb8929f8c2dc55317db15267047d32c62.
+- Public HTML manifest SHA256:ab61930d47578317e19f2ee8cc1a9c7866f0458bc50d02218a5b8292791a1ed4.
+- Production Nginx before:908edf9ff2feb9ff66dd074fd21923506e182a844c958315835a3c38f3dce5ed.
+- Production Nginx after:37f2285d4176288db9598e8ee411f2881176788e47bdbde117eba3eee8f36565.
+- Root-only promotion/recovery script SHA256:648f84bc7f417dc9c17101726305a6f8f0c218f64eeb432dfa3d8bb921428d8e.
+
+Eight local operational regressions passed: exact route-only delta/indexability,
+unsafe archive rejection, actual package integrity/tampering, restart/Nginx/HTTP
+failure recovery, successful exact-pair selection and configuration-first rollback.
+These are disposable mocked recovery checks, not an induced production failure.
+Full current Nginx includes with the proposed route passed a separate candidate
+syntax check before switching; live nginx -t and graceful reload also passed.
+Existing production/profile/frontend locks and root-owned release-switch helper
+were reused. The only Nginx change adds the generated Nexon exact/slash pair.
+
+Fresh operator SSH and /release.json independently confirm:
+
+- Frontend /var/www/rushx/releases/d84b294e0a80362e0938cde62f501c556c971626.
+- Backend /opt/rushx/releases/1b0a6575f42d78ecb065554b9f712770e610ca1f/backend.
+- Backend ActiveState active, MainPID324755; /proc/324755/cwd matched.
+- Release ref release_20261221_version1.6.0 points exactly to the selected backend.
+  Frontend has no exact release-ref match; release metadata and CI pair establish
+  its staging-source provenance separately.
+
+All eight public documents and referenced JS/CSS/SVG bytes matched the retained
+manifest during promotion. External HTTP checks passed exact title/H1/canonical/
+schema, indexable robots with no staging noindex header, original image/logo,
+paused SSR state, internal links on eight pages, slash/query handling, sitemap/
+llms and three related blog links, private app shells, protected API401 and unknown404.
+API-host anonymous auth also returned401 with TLS validation. Guest empty-body
+validation422 and anonymous claim401 were checked without submitting a valid enquiry.
+
+Live375/1280 light/dark browser checks passed original image/logo, pause/play,
+image-only offscreen pause, reduced motion, keyboard FAQ, guest-form navigation and
+actual Home/Services/footer entry clicks. No JS/hydration errors, overflow or axe
+violations were captured. All non-GET/HEAD browser requests were blocked; no valid
+form submission or provider message was attempted.
+
+Previous frontend acdce93/backend4fb6cbb, full Nginx snapshot/service drop-ins and
+root-only paired rollback are retained at /var/backups/rushx/nexon-20261221 (0700).
+Rollback preflight passed after switching; no rollback was needed or induced.
+See rollout.md for the current guarded command; do not invoke an older release's
+rollback script for this pair. Existing production0d82d7a virtual environment is
+reused unchanged and must remain while ExecStart depends on it. Environment, API
+vhost, DNS/TLS, provider settings and data are unchanged; no migrations, production
+test records or provider sends. Automatic production deployment remains false.
+
+The earlier local LCP4.1s target miss, unavailable field INP and conversion
+attribution remain unresolved. Publication does not establish indexing, rankings,
+Google Ads approval or conversion improvement. Next: owner production UI acceptance,
+then read-only crawl/acquisition and performance follow-up under existing SEO tasks.

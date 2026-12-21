@@ -558,3 +558,17 @@ previous86e5ed4/run780 pair retained and helper-validated. Canonical evidence an
 recovery: Nexon validation/rollout latest checkpoints. No production change, enquiry
 submission or WhatsApp send. Next: owner staging acceptance, then separately approved
 production selection; existing performance/INP and attribution tasks remain open.
+
+
+## 2026-12-21 — Nexon production1.6.0 verified
+
+Owner explicitly authorised production promotion. Exact staging frontend d84b294/
+run793 plus production-selected backend1b0a657 passed CI50810067471 and are live.
+Backend selection adds only Nexon Studio discovery/routing on prior4fb6cbb; unrelated
+staging lifecycle changes excluded. Operator SSH verified frontend/backend paths,
+active backend PID324755 and actual process cwd; raw HTML/assets/discovery, protected
+routes and 375/1280 light/dark browser checks passed. Production indexability and prior pair preserved;
+guarded paired rollback preflight passed. No migrations/test enquiries/provider
+sends or Ads edits. Automatic production deploy remains false. Canonical evidence/
+recovery: specs/nexon-ev-charger-repair/validation.md and rollout.md. Next: owner UI
+acceptance, existing performance/field-INP/attribution and crawl/acquisition follow-up.

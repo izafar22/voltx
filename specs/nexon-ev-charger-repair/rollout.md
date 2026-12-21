@@ -116,3 +116,34 @@ The old PR110 configuration rollback script is a different seven-route transitio
 and intentionally refuses after application metadata changes; do not use it for an
 image-only rollback. Full current paths/checks are in the final validation checkpoint.
 No rollback was required or induced. Production promotion remains separately gated.
+
+
+## Approved production1.6.0 — 2026-12-21
+
+Owner authorised production promotion of PR110/112. Exact staging frontend d84b294/
+run793 and selected production-backend1b0a657 passed compatibility CI50810067471
+and are now independently verified live. Release ref release_20261221_version1.6.0
+identifies that selection. Full fingerprints/component paths/evidence are in
+validation.md. Staging-only backend lifecycle changes were excluded.
+
+Only the generated Nexon Nginx exact/slash pair was added; existing public/private/
+API/Studio routing and production indexability remain. Environment/provider settings,
+DNS/TLS and data were preserved. Existing runtime0d82d7a's .venv is still required;
+do not remove it. Automatic production deployment remains disabled.
+
+Previous frontend acdce93 and backend4fb6cbb, Nginx and all existing service drop-ins
+are retained. Root-only recovery snapshot: /var/backups/rushx/nexon-20261221.
+
+```sh
+sudo python3 /var/backups/rushx/nexon-20261221/rollback.py --rollback-check
+# Only for required/authorised recovery of this exact release:
+sudo python3 /var/backups/rushx/nexon-20261221/rollback.py --rollback
+```
+
+Preflight passed after promotion. Recovery guards frontend/backend selections,
+environment and existing drop-in/config drift under existing production locks.
+It restores the prior Nginx route contract before switching to the seven-route
+frontend, removes only the1.6.0 drop-in, restarts the previous backend and verifies
+public/private/API health. It never deletes enquiry records. No deliberate live
+rollback was induced. Older rendering/guest rollback scripts describe different
+pairs and must not be used for this release.
