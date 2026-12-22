@@ -1,0 +1,94 @@
+.rx-public .rx-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--home-contact-gap);
+  min-height: var(--home-contact-height);
+  font: var(--home-contact-font);
+  letter-spacing: var(--home-contact-tracking);
+}
+
+.rx-contact > :is(span, a) {
+  display: inline-flex;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.rx-contact .pickup {
+  margin-inline-end: auto;
+  color: var(--muted);
+}
+
+.rx-contact a {
+  min-height: var(--control-min-height);
+}
+
+.rx-contact a:hover {
+  color: hsl(var(--brand-foreground));
+}
+
+.rx-contact .call-now {
+  position: relative;
+  padding-inline-start: var(--home-contact-gap);
+}
+
+.rx-contact .call-now::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  height: 1lh;
+  border-inline-start: var(--home-contact-divider);
+}
+
+.rx-contact .call-now strong {
+  font-weight: var(--home-contact-number-weight);
+  letter-spacing: var(--home-contact-number-tracking);
+}
+
+.rx-contact svg {
+  flex-shrink: 0;
+  width: var(--home-contact-icon);
+  height: var(--home-contact-icon);
+  color: hsl(var(--brand-foreground));
+  stroke-width: var(--home-contact-icon-stroke);
+}
+
+.rx-contact .call-now svg {
+  width: var(--space-4);
+  height: var(--space-4);
+}
+
+.rx-contact .chat svg {
+  width: var(--home-contact-chat-icon);
+  height: var(--home-contact-chat-icon);
+  fill: currentColor;
+}
+
+@media (max-width: 760px) {
+  .rx-public .rx-contact {
+    min-height: var(--home-contact-height-compact);
+    justify-content: space-between;
+    column-gap: var(--space-2);
+    font-size: var(--home-contact-size-compact);
+  }
+  .rx-contact .pickup,
+  .rx-contact .call-now::before {
+    display: none;
+  }
+  .rx-contact .call-now {
+    padding-inline-start: 0;
+  }
+  .rx-contact a {
+    gap: var(--home-contact-gap-compact);
+  }
+  .rx-contact .chat svg {
+    width: var(--home-contact-icon);
+    height: var(--home-contact-icon);
+  }
+}
+
+@media (max-width: 385px) {
+  .rx-contact .call-now span {
+    display: none;
+  }
+}

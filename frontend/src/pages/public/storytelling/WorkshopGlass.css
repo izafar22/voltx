@@ -1,0 +1,178 @@
+.rx-workshop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  background: hsl(var(--workshop-black));
+}
+
+.rx-workshop .rx-story-image {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  overflow: hidden;
+}
+
+.rx-workshop .rx-story-image img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Crop the 3:2 workshop to the panel, preserving the native proportions. */
+@supports (width: 1cqh) {
+  .rx-workshop .rx-story-image img {
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    width: max(100%, 150cqh);
+    max-width: none;
+    height: auto;
+  }
+}
+
+.rx-workshop .rx-story-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      hsl(var(--workshop-black) / 0.93),
+      hsl(var(--workshop-black) / 0.6) 43%,
+      transparent 65%
+    ),
+    linear-gradient(0deg, hsl(var(--workshop-black) / 0.6), transparent 19%),
+    hsl(var(--workshop-black) / var(--workshop-depth));
+}
+
+.rx-workshop-reflection,
+.rx-workshop-edge {
+  position: absolute;
+  inset: var(--workshop-rim);
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.rx-workshop-reflection {
+  opacity: var(--workshop-gloss);
+  mask-image: linear-gradient(90deg, #0003, #0005 36%, #000 68%);
+}
+
+.rx-workshop-reflection::before,
+.rx-workshop-reflection::after,
+.rx-workshop-edge::before {
+  content: "";
+  position: absolute;
+  transition: transform var(--workshop-track);
+}
+
+.rx-workshop-reflection::before {
+  inset: -6.7% -5.625%;
+  background: url("./workshop-reflections.svg") center / 100% 100% no-repeat;
+  transform: translate(
+    calc(var(--rx-view-x, 0) * 2.8%),
+    calc(var(--rx-view-y, 0) * 3.35%)
+  );
+}
+
+.rx-workshop-reflection::after {
+  inset: -10% -12%;
+  background: var(--workshop-sheen);
+  transform: translate(
+    calc(var(--rx-view-x, 0) * 5.7%),
+    calc(var(--rx-view-y, 0) * 0.8%)
+  );
+}
+
+.rx-workshop-edge {
+  border: var(--workshop-rim) solid var(--workshop-edge);
+  box-shadow: var(--workshop-bevel);
+}
+
+.rx-workshop-edge::before {
+  inset: 0 -30%;
+  background: var(--workshop-glint);
+  mask-image: linear-gradient(
+    black,
+    transparent var(--space-1),
+    transparent calc(100% - var(--space-1)),
+    black
+  );
+  opacity: var(--workshop-gloss);
+  transform: translateX(calc(var(--rx-view-x, 0) * 14%));
+}
+
+.rx-workshop-mounts {
+  position: absolute;
+  inset: var(--workshop-mount-offset);
+}
+
+.rx-workshop-mounts i {
+  position: absolute;
+  width: var(--workshop-mount-size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--workshop-metal);
+  box-shadow: var(--workshop-mount-shadow);
+}
+
+.rx-workshop-mounts i::after {
+  content: "";
+  position: absolute;
+  inset: 13%;
+  border-radius: inherit;
+  background: inherit;
+  transform: rotate(68deg);
+}
+
+.rx-workshop-mounts i:nth-child(even) {
+  right: 0;
+}
+
+.rx-workshop-mounts i:nth-child(n + 3) {
+  bottom: 0;
+}
+
+@media (max-width: 760px) {
+  .rx-workshop .rx-story-image,
+  .rx-workshop-reflection {
+    bottom: auto;
+    height: calc(var(--rx-model-height) + var(--space-6));
+  }
+
+  .rx-workshop .rx-story-image::after {
+    background:
+      linear-gradient(0deg, hsl(var(--workshop-black)) 0%, transparent 32%),
+      hsl(var(--workshop-black) / var(--workshop-depth));
+  }
+
+  .rx-workshop-reflection {
+    mask-image: linear-gradient(black 48%, transparent 100%);
+    opacity: calc(var(--workshop-gloss) * 0.82);
+  }
+
+  .rx-workshop-reflection::before {
+    left: -65%;
+  }
+
+  .rx-workshop-mounts i {
+    width: var(--space-2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rx-workshop-reflection::before,
+  .rx-workshop-reflection::after,
+  .rx-workshop-edge::before {
+    transition: none;
+    transform: none;
+  }
+}

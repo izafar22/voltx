@@ -498,14 +498,49 @@ for (const [route, count] of [
       ).toEqual([]);
     });
 
-for (const theme of ["light", "dark"])
-  test(`WhatsApp button exact brand colour and geometry / ${theme}`, async ({ page }) => {
+for (const theme of ["light", "dark"]) {
+  test(`Home offers inline WhatsApp and phone contact / ${theme}`, async ({ page }) => {
     await page.addInitScript(
       (t) => localStorage.setItem("rushx-theme", t),
       theme,
     );
     await page.goto("/");
     await expect(page.locator("html")).toHaveCSS("color-scheme", theme);
+    const contact = page.getByRole("group", { name: "Contact RushX" });
+    const chat = contact.getByTestId("whatsapp-chat-link");
+    const call = contact.getByRole("link", { name: "Call now +91 85280 77908" });
+    await expect(page.getByTestId("whatsapp-chat-link")).toHaveCount(1);
+    await expect(chat).toBeVisible();
+    await expect(chat).toHaveText("Chat on WhatsApp");
+    await expect(chat).not.toHaveCSS("position", "fixed");
+    await expect(chat).toHaveAttribute("target", "_blank");
+    await expect(chat).toHaveAttribute("rel", "noopener noreferrer");
+    const url = new URL(await chat.getAttribute("href"));
+    expect(url.origin + url.pathname).toBe("https://wa.me/918528077908");
+    expect(url.searchParams.get("text")).toContain("EV charger repair");
+    await expect(call).toHaveAttribute("href", "tel:+918528077908");
+    await expect(call.getByText("+91 85280 77908")).toBeVisible();
+    const { width } = page.viewportSize();
+    await expect(contact.getByText("Free pickup across Delhi NCR")).toBeVisible({ visible: width > 760 });
+    await expect(call.getByText("Call now")).toBeVisible({ visible: width > 385 });
+    for (const link of [chat, call]) {
+      await link.focus();
+      await expect(link).toBeFocused();
+      const box = await link.boundingBox();
+      expect(box.x).toBeGreaterThanOrEqual(0);
+      expect(box.x + box.width).toBeLessThanOrEqual(width);
+      expect(box.height).toBeGreaterThanOrEqual(44);
+    }
+  });
+
+  test(`WhatsApp button exact brand colour and geometry / ${theme}`, async ({ page }) => {
+    await page.addInitScript(
+      (t) => localStorage.setItem("rushx-theme", t),
+      theme,
+    );
+    await page.goto("/services");
+    await expect(page.locator("html")).toHaveCSS("color-scheme", theme);
+    await expect(page.locator(".rx-contact")).toHaveCount(0);
     const button = page.getByTestId("whatsapp-chat-link");
     await expect(button).toBeVisible();
     await expect(button).toHaveCSS("background-color", "rgb(37, 211, 102)");
@@ -524,3 +559,4 @@ for (const theme of ["light", "dark"])
     await expect(button).toHaveCSS("transform", "matrix(1.05, 0, 0, 1.05, 0, 0)");
     await expect(button).toHaveCSS("background-color", "rgb(37, 211, 102)");
   });
+}

@@ -34,57 +34,6 @@
   line-height: 1.6;
   margin: 10px 0 0;
 }
-.rx-story-heading {
-  display: flex;
-  gap: 32px;
-  justify-content: space-between;
-  align-items: end;
-  margin-bottom: 24px;
-}
-.rx-story-heading > p {
-  max-width: 340px;
-  font-size: 14px;
-}
-.rx-story-services {
-  padding: 32px 0;
-  border-top: 1px solid var(--line);
-}
-.rx-story-preview-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
-}
-.rx-story-preview {
-  padding: 22px;
-  background: hsl(var(--card));
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  display: flex;
-  flex-direction: column;
-  transition: border-color 0.15s;
-}
-.rx-story-preview:hover {
-  border-color: hsl(var(--brand-foreground));
-}
-.rx-story-preview-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  color: hsl(var(--brand-foreground));
-  font: 12px var(--font-code);
-  margin-bottom: 22px;
-}
-.rx-story-preview h3 {
-  font-size: 1.35rem;
-}
-.rx-story-preview p {
-  font-size: 14px;
-  flex: 1;
-}
-.rx-story-preview .rx-text-link {
-  font-size: 12px;
-  margin-top: 10px;
-}
 .rx-story-next {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -225,9 +174,6 @@
   font-size: 11px;
 }
 @media (max-width: 1000px) {
-  .rx-story-preview-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
   .rx-story-hero,
   .rx-story-service,
   .rx-story-journey > li,
@@ -253,21 +199,6 @@
   }
   .rx-story-hero h1 {
     font-size: clamp(2.4rem, 8vw, 3.3rem);
-  }
-  .rx-story-heading {
-    display: block;
-  }
-  .rx-story-heading > p {
-    max-width: none;
-  }
-  .rx-story-preview {
-    padding: 18px;
-  }
-  .rx-story-preview h3 {
-    font-size: 1.15rem;
-  }
-  .rx-story-preview .rx-text-link {
-    gap: 6px;
   }
   .rx-story-next {
     padding: 24px 0;
@@ -298,11 +229,6 @@
     padding: 18px;
   }
 }
-@media (max-width: 360px) {
-  .rx-story-preview-grid {
-    grid-template-columns: 1fr;
-  }
-}
 .rx-public .rx-story-coverage h2 {
   font-size: 1.35rem;
 }
@@ -321,5 +247,3 @@
   margin-inline-start: var(--space-2);
   color: hsl(var(--brand-foreground));
 }
-
-.rx-nexon-service-link { grid-column: 1 / -1; }

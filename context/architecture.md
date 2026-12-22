@@ -15,8 +15,20 @@ The public repair-lifecycle explainer is presentation-only. `lifecycleData.js`
 provides eight fictional, crawlable stage records to `LifecycleRing.jsx`; the
 component has no API, authentication, payment, repair mutation or WhatsApp provider
 hook. CSS/SVG supplies the visual ring and ambient motion, while React owns stage
-selection and independent pause reasons. Homepage and How-it-works reuse this one
-contract so public explanations cannot drift.
+selection and independent pause reasons. The ring is used on How it works and
+the Nexon landing page. Home has a short summary that links to How it works.
+
+### Homepage repair preview (2026-12-23, feature branch)
+
+`HomeStory` renders the contact row, original heading and copy, local imagery,
+booking and service links without a graphics context. `HomeHero` dynamically
+imports `storytelling/charger/viewer.js` on interaction. The Three.js model
+illustrates one relay fault. Its controls and simulated approval only affect
+local presentation. They have no connection to the repair API or consent state.
+The viewer stops drawing when idle or hidden, disposes on unmount and falls back
+to the poster if graphics fail. `HomeServices` uses existing service IDs and
+illustrations. The shared WhatsApp link supplies both contact variants and
+the public phone number. See [the spec](../specs/homepage-repair-preview/design.md).
 
 ## Operational boundaries
 Oracle production has independently selected frontend and backend releases. Use the read-only check in `AGENTS.md` to verify the active frontend release directory, backend working directory and service PID. See `docs/ORACLE_PRODUCTION_DEPLOYMENT.md` for the dated hosting snapshot. Production database bootstrap, index checks and admin provisioning require operator-approved runbooks.

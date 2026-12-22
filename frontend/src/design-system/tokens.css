@@ -90,3 +90,85 @@
   --chart-4: 0 0% 70%;
   --chart-5: 280 65% 65%;
 }
+
+.rx-contact {
+  --home-contact-height: 3.625rem;
+  --home-contact-height-compact: 2.9375rem;
+  --home-contact-gap: 1.375rem;
+  --home-contact-gap-compact: 0.375rem;
+  --home-contact-font: 600 0.8125rem/1.4 var(--font-body);
+  --home-contact-size-compact: 0.75rem;
+  --home-contact-tracking: -0.01em;
+  --home-contact-number-weight: 760;
+  --home-contact-number-tracking: 0.015em;
+  --home-contact-icon: 1.125rem;
+  --home-contact-chat-icon: 1.1875rem;
+  --home-contact-icon-stroke: 1.8;
+  --home-contact-divider: 1px solid hsl(var(--border));
+}
+
+/* Workshop glazing is black in both themes. The reflectance is independent
+   of the tint so the workshop remains sharp beneath the foreground. */
+:root {
+  --workshop-black: 0 0% 0%;
+  --workshop-depth: 0.75;
+  --workshop-gloss: 0.65;
+  --workshop-track: 320ms ease-out;
+  --workshop-rim: 1px;
+  --workshop-edge: #96969669;
+  --workshop-bevel:
+    inset 1px 1px 1px #fdfdfd82, inset -1px -1px 1px #aaaaaa8e,
+    inset 0 0 0 3px #bfbfbf35, inset 0 0 0 4px #17171745,
+    inset 0 0 0 5px #fdfdfd16, inset 0 0 13px #88888826;
+  --workshop-glint: linear-gradient(101deg, transparent 8%, white 18%, transparent 25%,
+      transparent 32%, white 45%, transparent 53%, #f9f9f9 68%, transparent 81%);
+  --workshop-sheen:
+    linear-gradient(116deg, transparent 5%, #f2f2f246 21%, transparent 21.25%,
+      transparent 38%, #f9f9f927 44.2%, transparent 44.5%, transparent 73%,
+      #eaeaea20 79%, transparent 79.2%, #fcfcfc5a 91%, transparent 98%),
+    radial-gradient(ellipse at 23% 0%, #d5d5d548, transparent 31%),
+    radial-gradient(ellipse at 93% 22%, #aaaaaa2b, transparent 30%);
+  --workshop-mount-size: clamp(11px, 1vw, 18px);
+  --workshop-mount-offset: clamp(12px, 1.44vw, 22px);
+  --workshop-metal: conic-gradient(from 19deg, #424242, #b7b7b7 15%, #fafafa 19%,
+      #878787 29%, #3c3c3c 41%, #989898 55%, #f2f2f2 69%, #828282 81%, #353535 99%);
+  --workshop-mount-shadow: 0 0 0 1px #0c0c0c, 0 0 0 2px #f4f4f450,
+    1px 2px 1px 1px #121212bb, 2px 4px 7px 1px #15151588, inset 0 1px 1px white;
+}
+
+/* Public equipment navigation and the dark photographic surface in both themes. */
+:root {
+  --home-label: .75rem;
+  --home-caption: .8125rem;
+  --home-description: .875rem;
+  --home-service-title: clamp(1.125rem, 1.48vw, 1.35rem);
+  --home-accent-speed: 220ms ease;
+  --home-art-glow: radial-gradient(ellipse 68% 59% at 50% 50%,hsl(var(--brand-foreground) / .09),transparent 68%);
+  --home-art-shadow: 0 .65rem .45rem hsl(0 0% 0% / .24);
+  --home-guide-wash: linear-gradient(105deg,hsl(var(--brand-surface)),hsl(var(--card)) 75%);
+  --home-divider: 1px solid hsl(var(--border));
+  --home-pill: 100vmax;
+  --home-ink: #fbfcff;
+  --home-hint: #cbd2dc;
+  --home-mint: #49f5ab;
+  --home-on-mint: #042315;
+  --home-mint-hover: #88ffcd;
+  --home-glass-edge: 1px solid rgb(255 255 255 / .45);
+  --home-glass-control: rgb(5 7 8 / .75);
+  --home-glass-selected: rgb(255 255 255 / .16);
+  --home-hero-title: clamp(1.75rem, 3.86vw, 3.1875rem);
+  --home-title-tracking: -.045em;
+  --home-body-size: clamp(.9375rem, 1.14vw, 1.025rem);
+  --home-hero-gutter: clamp(2rem, 4.15vw, 3.5rem);
+  --home-hero-height: clamp(28.875rem, 40vw, 33.125rem);
+  --home-model-compact: clamp(11.875rem, 59vw, 18rem);
+  --home-hero-compact: clamp(1.375rem, 7.1vw, 2.625rem);
+  --home-hero-label: clamp(.625rem, .94vw, .75rem);
+  --home-shadow: radial-gradient(ellipse closest-side, rgb(0 0 0 / .9), transparent);
+  --home-action-height: 3.125rem;
+  --home-demo-height: clamp(28rem, 60svh, 42rem);
+  --home-demo-compact: clamp(15rem, 39svh, 25rem);
+  --home-demo-title: clamp(1.625rem, 4vw, 3.75rem);
+  --home-step-label: clamp(.625rem, 2.9vw, .9375rem);
+  --home-ring: 2px solid var(--home-mint);
+}
