@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-90 -45 1780 760" preserveAspectRatio="none" fill="none">
+  <!-- Reflected window and ceiling light. Filters affect only this artwork. -->
+  <g opacity=".82">
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stop-color="#c0c0c0" stop-opacity=".54"/>
+          <stop offset=".42" stop-color="#f3f3f3"/><stop offset=".77" stop-color="#e3e3e3" stop-opacity=".62"/>
+          <stop offset="1" stop-color="#adadad" stop-opacity=".08"/>
+        </linearGradient>
+        <linearGradient id="fall"><stop stop-color="#d7d7d7" stop-opacity="0"/><stop offset=".32" stop-color="#d7d7d7" stop-opacity=".35"/><stop offset="1" stop-color="#fcfcfc"/></linearGradient>
+        <pattern id="louvres" width="20" height="9" patternUnits="userSpaceOnUse" patternTransform="skewY(-14)"><rect width="20" height="1.4" fill="#858585"/></pattern>
+        <filter id="optics" x="-15%" y="-18%" width="130%" height="136%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2"/></filter>
+        <filter id="bloom" x="-40%" y="-100%" width="180%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="13"/></filter>
+        <filter id="diffusion" x="-10%" y="-20%" width="120%" height="140%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5"/></filter>
+        <path id="glazing" d="M1015 141L1120 109L1125 212L1017 229Z M1134 104L1255 67L1263 190L1140 210Z M1272 62L1415 19L1426 164L1281 187Z M1434 13L1610 -40L1626 132L1446 161Z M1631 -47L1750 -84L1771 109L1647 129Z
+        M1018 240L1126 225L1138 424L1021 400Z M1140 223L1264 205L1282 455L1152 427Z M1282 202L1428 181L1451 490L1300 458Z M1448 178L1628 152L1664 534L1472 495Z M1649 149L1772 132L1812 565L1686 539Z"/>
+        <clipPath id="lights-of-day"><use href="#glazing"/></clipPath>
+        <mask id="sunlit" maskUnits="userSpaceOnUse" x="960" y="-80" width="860" height="740">
+          <rect x="1000" y="-80" width="720" height="740" fill="url(#fall)"/>
+          <path fill="#353535" d="M950 338L1150 338V301H1202V319H1269V307H1300V329H1380V308H1412V270H1449V283H1496V336H1522V312H1570V304H1604V252H1656V279H1765V586H950Z"/>
+          <path fill="#868686" d="M1110 356L1664 342V360L1110 369Z"/>
+          <rect fill="url(#louvres)" x="990" y="-45" width="820" height="155" opacity=".65"/>
+          <g id="leaves" fill="#101010" stroke="#191919" stroke-width="2">
+            <path d="M1670 537Q1587 418 1571 283M1638 507Q1573 390 1468 321M1658 491Q1615 337 1659 219" fill="none" stroke-width="5"/>
+            <path d="M1578 328Q1549 294 1558 227Q1588 261 1578 328M1584 351Q1537 314 1511 265Q1551 269 1584 351M1590 370Q1581 277 1618 237Q1624 299 1590 370M1599 406Q1544 345 1511 322Q1566 330 1599 406M1600 397Q1598 309 1655 267Q1642 336 1600 397M1555 404Q1543 357 1489 317Q1500 372 1555 404M1540 386Q1484 344 1431 356Q1480 380 1540 386M1504 350Q1492 299 1447 278Q1458 318 1504 350M1567 421Q1485 381 1430 408Q1497 419 1567 421M1620 449Q1582 390 1500 379Q1550 425 1620 449M1620 455Q1628 380 1695 347Q1672 407 1620 455"/>
+          </g>
+        </mask>
+        <g id="window">
+          <use href="#glazing" fill="url(#sky)" mask="url(#sunlit)"/>
+          <g clip-path="url(#lights-of-day)" opacity=".23" fill="#fafafa">
+            <path d="M1100 217L1700 118L1700 139L1100 223ZM1255 72L1268 72L1288 470L1281 470ZM1410 17L1425 16L1461 498L1445 498ZM1603 -36L1616 -43L1670 540L1659 540Z"/>
+          </g>
+        </g>
+      </defs>
+      <g filter="url(#optics)">
+        <use href="#window" opacity=".53"/>
+        <use href="#window" x="-7" y="3" opacity=".14"/>
+      </g>
+      <use href="#window" filter="url(#bloom)" opacity=".17"/>
+      <g transform="translate(1426 -51) scale(-.92 .97)" filter="url(#diffusion)" opacity=".22"><use href="#window"/></g>
+      <g transform="translate(-123 930) scale(1.07 -1)" filter="url(#diffusion)" opacity=".08"><use href="#window"/></g>
+    </g>
+  <g opacity=".67">
+      <defs>
+        <linearGradient id="lamp" x1="0" y1="0" x2=".6" y2="1">
+          <stop stop-color="#fdfdfd"/><stop offset=".7" stop-color="#f9f9f9"/><stop offset="1" stop-color="#e4e4e4" stop-opacity=".73"/>
+        </linearGradient>
+        <linearGradient id="skylight" x2="1" y2=".15"><stop stop-color="white" stop-opacity=".14"/><stop offset=".3" stop-color="#f6f6f6"/><stop offset="1" stop-color="#cecece" stop-opacity=".34"/></linearGradient>
+        <filter id="lamp-glow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="12"/></filter>
+        <filter id="light-soft" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="1.3"/></filter>
+        <g id="sourceLights">
+          <path d="M-31 -35L43 -35L328 61L287 61Z" opacity=".54"/>
+          <path d="M385 -26L453 -26L604 88L565 88Z" />
+          <path d="M794 -27L843 -27L835 85L807 85Z" opacity=".66"/>
+          <path d="M1198 -38L1272 -38L1093 66L1051 66Z" opacity=".81"/>
+          <path d="M1580 -48L1660 -48L1386 43L1336 43Z" opacity=".69"/>
+        </g>
+        <g id="overhead">
+          <use href="#sourceLights" fill="url(#lamp)" />
+          <g transform="translate(353 121) scale(.57)" opacity=".43"><use href="#sourceLights" fill="url(#skylight)"/></g>
+        </g>
+      </defs>
+      <g filter="url(#light-soft)">
+        <use href="#overhead" opacity=".76"/>
+        <use href="#overhead" opacity=".24" x="-4" y="5"/>
+      </g>
+      <use href="#overhead" opacity=".52" filter="url(#lamp-glow)"/>
+    </g>
+</svg>

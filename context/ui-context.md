@@ -21,9 +21,21 @@ Check at 320, 375, 768 and 1280 px where practical; both themes; keyboard access
 ## Repair workflow transparency (2026-11-24, feature branch)
 
 `LifecycleRing.jsx` is the single production presentation for the public eight-stage
-repair journey on `/` and `/how-it-works`; its reviewed content lives in
+repair journey on `/how-it-works` and `/nexon-ev-charger-repair`. Its reviewed content lives in
 `lifecycleData.js`. It uses semantic React, CSS and SVG with native stage buttons,
 one synchronized illustrative message and one selected-stage detail panel. The
 loop pauses for explicit control, hover, focus, off-screen/hidden state and reduced
 motion. Do not reintroduce the removed stage grid or build a second hard-coded
 journey. This implementation is locally validated but not a deployment claim.
+
+## Homepage (2026-12-23, feature branch)
+
+On Home, show chat and the public phone below navigation. Other public routes
+retain floating chat. Keep the original introduction over the sharp workshop
+image behind reflective black glass in both themes. The unbranded charger has
+a static first frame, optional 3D inspection and a fictional relay example.
+Keep the four-step summary and How it works link independent of this demo.
+“What needs repair?” uses four illustrated links with fault examples, a direct
+guest enquiry option and a dedicated Nexon guide. Review the Repair Homepage
+story in Patterns / Visual Storytelling, including narrow screens, keyboard
+navigation, reduced motion and the static fallback.

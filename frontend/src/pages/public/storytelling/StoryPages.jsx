@@ -4,6 +4,9 @@ import { services, steps } from "../content";
 import { StoryImage } from "./StoryImage";
 import { LifecycleRing } from "./LifecycleRing";
 import "./StoryPages.css";
+import { HomeContact } from "./HomeContact";
+import { HomeHero } from "./HomeHero";
+import { HomeServices } from "./HomeServices";
 
 export function RepairLink({
   children = "Book a Repair",
@@ -38,64 +41,29 @@ const Intro = ({ label, title, children }) => (
 export function HomeStory() {
   return (
     <div className="rx-wrap rx-story-home">
-      <section className="rx-story-hero">
-        <div>
-          <p className="rx-eyebrow">EV charger repair in Delhi NCR</p>
-          <h1>
-            Repair when possible.
-            <br />
-            <em>Replace when necessary.</em>
-          </h1>
-          <p className="rx-lead">
-            RushX assesses and repairs chargers for electric scooters, e-rickshaws
-            and cars, subject to technical feasibility. Serving New Delhi and Delhi
-            NCR, we explain the findings and quotation and seek your approval before
-            repair, with clear progress updates throughout the repair lifecycle.
-            Repair feasibility depends on the model, fault, parts and safe testing.
-          </p>
-          <div className="rx-actions">
-            <RepairLink />
-            <TextLink to="/services">Explore charger repair services</TextLink>
-          </div>
-        </div>
-        <StoryImage asset="hero" priority />
-      </section>
-      <section
-        className="rx-story-services"
-        aria-labelledby="home-services-title"
+      <HomeContact />
+      <HomeHero
+        booking={<RepairLink />}
+        services={
+          <TextLink to="/services">Explore charger repair services</TextLink>
+        }
       >
-        <div className="rx-story-heading">
-          <div>
-            <p className="rx-eyebrow">What can we assess?</p>
-            <h2 id="home-services-title">From the charger to the circuit.</h2>
-          </div>
-          <p>
-            Tell us the vehicle type, charger brand/model if known, and what has
-            gone wrong. We confirm the next assessment step before you send
-            equipment or arrange pickup.
-          </p>
-        </div>
-        <div className="rx-story-preview-grid">
-          {services.map(({ id, icon: Icon, name, short }, i) => (
-            <Link to={`/services#${id}`} key={id} className="rx-story-preview">
-              <span className="rx-story-preview-top">
-                <Icon aria-hidden="true" size={28} />
-                <span>0{i + 1}</span>
-              </span>
-              <h3>{name}</h3>
-              <p>{short}</p>
-              <span className="rx-text-link">
-                Explore service <ArrowUpRight size={16} aria-hidden="true" />
-              </span>
-            </Link>
-          ))}
-          <Link className="rx-story-preview rx-nexon-service-link" to="/nexon-ev-charger-repair">
-            <h3>Tata Nexon EV charger repair</h3>
-            <p>Explore assessment of compatible portable and home chargers in Delhi NCR.</p>
-            <span className="rx-text-link">Explore Nexon charger repair <ArrowUpRight size={16} aria-hidden="true" /></span>
-          </Link>
-        </div>
-      </section>
+        <p className="rx-eyebrow">EV charger repair in Delhi NCR</p>
+        <h1>
+          Repair when possible.
+          <br />
+          <em>Replace when necessary.</em>
+        </h1>
+        <p className="rx-lead">
+          RushX assesses and repairs chargers for electric scooters, e-rickshaws
+          and cars, subject to technical feasibility. Serving New Delhi and
+          Delhi NCR, we explain the findings and quotation and seek your
+          approval before repair, with clear progress updates throughout the
+          repair lifecycle. Repair feasibility depends on the model, fault,
+          parts and safe testing.
+        </p>
+      </HomeHero>
+      <HomeServices />
       <section className="rx-story-next">
         <StoryImage
           asset="testing"
@@ -109,13 +77,16 @@ export function HomeStory() {
             Approve the next step.
           </h2>
           <p>
-            Share the fault, review the assessment and quotation, and approve the
-            proposed work before repair. We keep you informed through the repair
-            workflow, with WhatsApp updates where enabled and consented to, and
-            repair progress in your account. Testing and return arrangements
-            follow the agreed scope.
+            Share the fault, review the assessment and quotation, and approve
+            the proposed work before repair. We keep you informed through the
+            repair workflow, with WhatsApp updates where enabled and consented
+            to, and repair progress in your account. Testing and return
+            arrangements follow the agreed scope.
           </p>
-          <ol className="rx-process-summary" aria-label="Repair process at a glance">
+          <ol
+            className="rx-process-summary"
+            aria-label="Repair process at a glance"
+          >
             <li>Assessment</li>
             <li>Quotation &amp; approval</li>
             <li>Repair &amp; testing</li>

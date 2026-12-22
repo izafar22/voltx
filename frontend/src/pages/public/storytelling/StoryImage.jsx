@@ -1,7 +1,7 @@
 import assets from "./assets.json";
 export { default as storyAssets } from "./assets.json";
 
-export function StoryImage({ asset, priority = false, caption }) {
+export function StoryImage({ asset, priority = false, caption, sizes }) {
   const item = assets[asset];
   if (!item) return null;
   const largest = item.outputs[item.outputs.length - 1];
@@ -14,7 +14,7 @@ export function StoryImage({ asset, priority = false, caption }) {
       <img
         src={largest.src}
         srcSet={item.outputs.map((o) => `${o.src} ${o.width}w`).join(", ")}
-        sizes="(max-width:760px) calc(100vw - 44px), (max-width:1000px) 45vw, 610px"
+        sizes={sizes || "(max-width:760px) calc(100vw - 44px), (max-width:1000px) 45vw, 610px"}
         width={item.width}
         height={item.height}
         alt={item.alt}

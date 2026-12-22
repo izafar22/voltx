@@ -5,6 +5,7 @@ export const services = [
     icon: CircuitBoard,
     name: "PCB & control boards",
     short: "A closer look at the electronics behind the fault.",
+    faultExample: "No power, intermittent operation or a communication error.",
     description:
       "Diagnosis and component-level repair of EV charger PCBs and control boards where technically feasible.",
     symptoms:
@@ -17,6 +18,7 @@ export const services = [
     icon: PlugZap,
     name: "AC chargers",
     short: "Assessment for compatible home charging equipment.",
+    faultExample: "Charging won’t start, cuts out or shows a warning light.",
     description:
       "Repair enquiries for compatible AC chargers, including 3.3 kW and 7 kW / 7.4 kW models. These ratings are examples, not a guarantee of acceptance.",
     symptoms:
@@ -29,6 +31,7 @@ export const services = [
     icon: Gauge,
     name: "DC fast chargers",
     short: "Technical review before a repair is accepted.",
+    faultExample: "The station shows a fault code or stops mid-charge.",
     description:
       "Diagnostic and repair enquiries for compatible DC fast charger electronics, subject to technical acceptance.",
     symptoms:
@@ -41,6 +44,7 @@ export const services = [
     icon: Cpu,
     name: "Power supplies & electronics",
     short: "Explore repair options for supporting power modules.",
+    faultExample: "A power module loses output or delivers unstable power.",
     description:
       "Assessment of auxiliary power supplies and power-electronics modules associated with charging equipment.",
     symptoms:

@@ -515,3 +515,17 @@ PR112 footer image notice corrected: AI-generated scenes are identified without
 mislabeling the separately credited original Tata image. Source/master, image-area
 visibility and in-site entry paths remain covered by the combined checks. No live
 change; latest-source CI must be verified before merge.
+
+## 2026-12-23 — Homepage repair preview
+
+The owner selected implementation on `feature/home-call-now` and a draft
+against `repair-mvp` (base `d84b294`). The original introduction and booking
+link now sit over the reflective workshop banner with a user-initiated 3D
+example. The contact row and illustrated service links include a direct
+route to guest intake. The prior lifecycle notes described a ring on Home.
+Source inspection found the summary there and the ring on How it works and
+the Nexon page. Those placements are preserved.
+
+See [validation and release review](../specs/homepage-repair-preview/tasks.md).
+Next, check draft CI and review the service design and graphics on mobile.
+No merge, deployment or live account changes were authorised for this work.

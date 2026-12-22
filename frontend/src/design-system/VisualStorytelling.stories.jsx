@@ -1,5 +1,6 @@
 import React from "react";
 import { NexonChargingVisual } from "../pages/public/NexonChargingVisual";
+import { HomeStory } from "../pages/public/storytelling/StoryPages";
 import "../pages/public/NexonChargerRepair.css";
 import {
   StoryImage,
@@ -36,4 +37,12 @@ export const NexonChargingHero = {
     docs: { description: { story: "Original Tata Motors charging image with canonical RushX logo. Decorative cable motion is pausable, stops offscreen/in hidden tabs and is static with reduced motion. No live charge or repair status is implied." } },
   },
   render: () => <div className="rx-public"><NexonChargingVisual /></div>,
+};
+
+export const RepairHomepage = {
+  render: () => (
+    <div className="rx-public">
+      <HomeStory />
+    </div>
+  ),
 };
