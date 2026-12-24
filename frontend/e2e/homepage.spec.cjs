@@ -251,12 +251,22 @@ test("Home keeps the full intro on desktop and expands it on phones", async ({ p
 
 test("Idle Home starts once without moving focus and respects Back", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
+  const now = Date.now();
+  await page.clock.install({ time: new Date(now) });
+  await page.clock.pauseAt(new Date(now + 60000));
   await page.goto("/");
   const hero = page.locator(".rx-home-hero");
+  await expect(hero).toBeVisible();
+  await page.clock.fastForward(3999);
+  await expect(button(page, "Pause animation")).toBeHidden();
   await expect(hero).toHaveAttribute("data-demo", "false");
+  await page.clock.fastForward(2);
+  await page.clock.resume();
   await expect(button(page, "Pause animation")).toBeVisible({ timeout: 12000 });
   expect(await page.evaluate(() => document.activeElement === document.body && scrollY === 0)).toBe(true);
   await button(page, "Back").click();
+  await page.clock.fastForward(6000);
+  await expect(button(page, "Pause animation")).toBeHidden();
   await checkIntro(page);
   await expect(hero).toHaveAttribute("data-demo", "false");
 });
@@ -275,6 +285,10 @@ for (const reason of ["reduced motion", "visitor input", "wheel", "data saver"])
     await page.goto("/");
     if (reason === "visitor input") await page.keyboard.press("Tab");
     await page.clock.fastForward(1000);
+    const scripts = [];
+    page.on("request", (request) => {
+      if (request.resourceType() === "script") scripts.push(request.url());
+    });
     if (reason === "wheel") {
       await page.locator(".rx-home-hero").dispatchEvent("wheel", { deltaY: -100 });
     }
@@ -287,6 +301,10 @@ for (const reason of ["reduced motion", "visitor input", "wheel", "data saver"])
       });
     }
     await page.clock.fastForward(6000);
+    await page.waitForLoadState("networkidle");
+    await expect(page.locator(".rx-home-hero")).toHaveAttribute("data-demo", "false");
+    await expect(button(page, "Pause animation")).toBeHidden();
+    expect(scripts).toEqual([]);
     await expect(page.locator(".rx-charger-poster")).toBeVisible();
     await expect(button(page, startLabel)).toBeEnabled();
     await checkIntro(page);
@@ -316,11 +334,21 @@ test("Call now glows in both themes and respects reduced motion", async ({ page 
   await expect(call).toHaveAttribute("href", /^tel:/);
   const label = call.locator(".call-text");
   const number = call.locator("strong");
-  const tint = () => number.evaluate((el) => getComputedStyle(el).getPropertyValue("--home-call-peak"));
-  expect((await tint()).trim()).toBeTruthy();
-  const initialTint = await tint();
+  const peak = () => label.evaluate((el) => {
+    const pulse = el.getAnimations().find((a) => a.animationName === "rx-call-text-breathe");
+    pulse.pause();
+    pulse.currentTime = pulse.effect.getTiming().duration / 2;
+    return getComputedStyle(el).color;
+  });
+  const light = "rgb(0, 112, 68)";
+  const dark = "rgb(82, 255, 176)";
+  const initial = await peak();
+  expect([light, dark]).toContain(initial);
+  await expect(number).toHaveCSS("color", initial);
   await page.getByRole("button", { name: /Switch to .* theme/ }).click();
-  await expect.poll(tint).not.toBe(initialTint);
+  const other = initial === light ? dark : light;
+  await expect.poll(peak).toBe(other);
+  await expect(number).toHaveCSS("color", other);
   await expect(label).toHaveCSS("animation-name", "rx-call-text-breathe");
   await expect(number).toHaveCSS("animation-name", "none");
   await expect(call.locator("svg")).toHaveCSS("animation-name", "none");
