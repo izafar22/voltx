@@ -178,7 +178,7 @@ export default function PublicPage() {
         {pathname === "/privacy-policy" && <PrivacyPolicy />}
         {pathname === "/data-deletion" && <DataDeletion />}
       </main>
-      {pathname !== "/" && <WhatsAppChatLink />}
+      <WhatsAppChatLink home={pathname === "/"} />
       <footer className="rx-footer">
         <div className="rx-wrap">
           <section

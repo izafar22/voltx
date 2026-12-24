@@ -130,6 +130,11 @@ test("Home opens the charger and steps through an accessible demo without submit
     await expect(
       page.locator('[aria-label="Repair stages"] [aria-current="step"]'),
     ).toHaveCount(1);
+    if (i === 2) {
+      expect(await page.locator(".rx-demo-next").evaluate(
+        (el) => getComputedStyle(el, "::after").animationName,
+      )).toBe("none");
+    }
     if (i === 1) {
       await button(page, "Inspect relay").press("Enter");
       await expect(button(page, "Close relay details")).toBeFocused();
@@ -181,4 +186,127 @@ test("Without WebGL, Home keeps the intro and booking and removes unusable contr
     await expect(button(page, name)).toBeHidden();
   await checkIntro(page);
   await checkLayout(page);
+});
+
+test("Home switches between clear and smoked glass with the theme", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("rushx-theme", "light"));
+  await page.goto("/");
+  const glass = page.locator(".rx-home-hero .rx-glass-stage");
+  const overlay = () => glass.locator(".rx-workshop .rx-story-image").evaluate(
+    (el) => getComputedStyle(el, "::after").backgroundImage,
+  );
+  await expect(glass).toHaveCSS("color", "rgb(16, 27, 24)");
+  const mobile = page.viewportSize().width <= 760;
+  const chargerTint = () => glass.locator(".rx-workshop .rx-story-image").evaluate(
+    (el) => getComputedStyle(el, "::before").backgroundImage,
+  );
+  const lightTint = await chargerTint();
+  if (mobile) expect(lightTint).toContain("radial-gradient");
+  else expect(lightTint).toBe("none");
+  const clear = await overlay();
+  expect(clear).toContain("linear-gradient");
+  await button(page, "Switch to dark theme").click();
+  await expect(glass).toHaveCSS("background-color", "rgb(0, 0, 0)");
+  await expect(glass).toHaveCSS("color", "rgb(251, 252, 255)");
+  expect(await overlay()).not.toBe(clear);
+  if (mobile) {
+    const darkTint = await chargerTint();
+    expect(darkTint).toContain("radial-gradient");
+    expect(darkTint).not.toBe(lightTint);
+  } else {
+    expect(await chargerTint()).toBe("none");
+  }
+  await button(page, "Switch to light theme").click();
+  await expect(glass).toHaveCSS("color", "rgb(16, 27, 24)");
+  expect(await overlay()).toBe(clear);
+  expect(await chargerTint()).toBe(lightTint);
+});
+
+test("Home keeps the full intro on desktop and expands it on phones", async ({ page }) => {
+  await page.goto("/");
+  const lead = page.locator(".rx-intro-copy .rx-lead");
+  const details = lead.locator("#home-intro-details");
+  const toggle = lead.locator(".rx-intro-toggle");
+  await expect(details).toContainText("New Delhi and Delhi NCR");
+  if (page.viewportSize().width <= 760) {
+    await expect(details).toBeHidden();
+    await expect(lead).toHaveText(
+      "RushX assesses and repairs chargers for electric scooters, e-rickshaws and cars, subject to technical feasibility. Read more",
+      { useInnerText: true },
+    );
+    await toggle.click();
+    await expect(details).toBeVisible();
+    await expect(toggle).toHaveAttribute("aria-expanded", "true");
+    await toggle.click();
+    await expect(details).toBeHidden();
+  } else {
+    await expect(toggle).toBeHidden();
+    await expect(details).toBeVisible();
+    await expect(lead).toHaveText(
+      "RushX assesses and repairs chargers for electric scooters, e-rickshaws and cars, subject to technical feasibility. Serving New Delhi and Delhi NCR, we explain the findings and quotation and seek your approval before repair, with clear progress updates throughout the repair lifecycle. Repair feasibility depends on the model, fault, parts and safe testing.",
+      { useInnerText: true },
+    );
+  }
+});
+
+test("Idle Home starts once without moving focus and respects Back", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  const hero = page.locator(".rx-home-hero");
+  await expect(hero).toHaveAttribute("data-demo", "false");
+  await expect(button(page, "Pause animation")).toBeVisible({ timeout: 12000 });
+  expect(await page.evaluate(() => document.activeElement === document.body && scrollY === 0)).toBe(true);
+  await button(page, "Back").click();
+  await checkIntro(page);
+  await expect(hero).toHaveAttribute("data-demo", "false");
+});
+
+for (const reason of ["reduced motion", "visitor input"]) {
+  test("Home skips autoplay for " + reason, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: reason === "reduced motion" ? "reduce" : "no-preference" });
+    await page.clock.install();
+    await page.goto("/");
+    if (reason === "visitor input") await page.keyboard.press("Tab");
+    await page.clock.fastForward(6000);
+    await expect(page.locator(".rx-charger-poster")).toBeVisible();
+    await expect(button(page, startLabel)).toBeEnabled();
+    await checkIntro(page);
+  });
+}
+
+test("Only the paused demo approval glows and approval stops the glow", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  await button(page, startLabel).click();
+  const next = page.locator(".rx-demo-next");
+  const glow = () => next.evaluate((el) => getComputedStyle(el, "::after").animationName);
+  await expect(next).toBeVisible();
+  expect(await glow()).toBe("none");
+  await page.getByRole("group", { name: "Repair stages" }).getByRole("button", { name: /approv/i }).click();
+  await expect.poll(glow).toBe("rx-home-breathe");
+  await button(page, "Approve demo repair").click();
+  await expect.poll(glow).toBe("none");
+});
+
+test("Call now glows in both themes and respects reduced motion", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  const call = page.locator(".rx-contact .call-now");
+  await expect(call).toHaveAttribute("href", /^tel:/);
+  const label = call.locator(".call-text");
+  const number = call.locator("strong");
+  const tint = () => number.evaluate((el) => getComputedStyle(el).getPropertyValue("--home-call-peak"));
+  expect((await tint()).trim()).toBeTruthy();
+  const initialTint = await tint();
+  await page.getByRole("button", { name: /Switch to .* theme/ }).click();
+  await expect.poll(tint).not.toBe(initialTint);
+  await expect(label).toHaveCSS("animation-name", "rx-call-text-breathe");
+  await expect(number).toHaveCSS("animation-name", "none");
+  await expect(call.locator("svg")).toHaveCSS("animation-name", "none");
+  expect(await call.evaluate((el) => getComputedStyle(el, "::after").boxShadow)).toBe("none");
+  await page.getByRole("button", { name: /Switch to .* theme/ }).click();
+  await expect(label).toHaveCSS("animation-name", "rx-call-text-breathe");
+  await checkLayout(page);
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(label).toHaveCSS("animation-name", "none");
 });

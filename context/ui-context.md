@@ -30,10 +30,11 @@ journey. This implementation is locally validated but not a deployment claim.
 
 ## Homepage (2026-12-23, feature branch)
 
-On Home, show chat and the public phone below navigation. Other public routes
+On Home, show chat and the public phone below navigation. Only the call label and number share the approval glow timing and respects reduced motion. Other public routes
 retain floating chat. Keep the original introduction over the sharp workshop
-image behind reflective black glass in both themes. The unbranded charger has
-a static first frame, optional 3D inspection and a fictional relay example.
+image behind clear glass in light mode and smoked black glass in dark mode. On mobile, a theme-coloured gradient behind the charger preserves the sharp workshop image and its framing. The full introduction stays in the HTML. At widths up to 760px, Read more expands the remaining details after the first sentence. The unbranded charger has
+a static first frame and an illustrated repair journey that starts after four idle seconds. Reduced motion and data saver keep manual playback.
+The paused demo approval button has a gentle green glow unless reduced motion is enabled.
 Keep the four-step summary and How it works link independent of this demo.
 “What needs repair?” uses four illustrated links with fault examples, a direct
 guest enquiry option and a dedicated Nexon guide. Review the Repair Homepage

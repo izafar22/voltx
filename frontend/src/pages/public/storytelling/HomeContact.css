@@ -41,7 +41,6 @@
 }
 
 .rx-contact .call-now strong {
-  font-weight: var(--home-contact-number-weight);
   letter-spacing: var(--home-contact-number-tracking);
 }
 
@@ -88,7 +87,44 @@
 }
 
 @media (max-width: 385px) {
-  .rx-contact .call-now span {
+  .rx-contact .call-text > span {
     display: none;
+  }
+}
+
+.rx-contact .call-now .call-text {
+  display: inline-flex;
+  gap: inherit;
+  color: var(--home-call-rest);
+  font-weight: var(--home-contact-number-weight);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rx-contact .call-now .call-text {
+    animation: rx-call-text-breathe var(--home-breathe-cycle) ease-in-out infinite;
+  }
+}
+
+@keyframes rx-call-text-breathe {
+  0%, 100% { color: var(--home-call-rest); text-shadow: none; }
+  50% { color: var(--home-call-peak); text-shadow: var(--home-call-halo); }
+}
+
+@media (max-width: 760px) {
+  .rx-public [data-home-chat] {
+    right: var(--space-2);
+    bottom: max(var(--space-2), env(safe-area-inset-bottom));
+    width: var(--control-min-height);
+    height: var(--control-min-height);
+  }
+
+  .rx-story-home .rx-equipment-heading > p,
+  .rx-story-home .rx-demo-player {
+    padding-inline-end: var(--control-min-height);
+  }
+
+  .rx-story-home .rx-demo-player,
+  .rx-story-home .rx-demo-player [role="group"] {
+    gap: var(--space-1);
   }
 }

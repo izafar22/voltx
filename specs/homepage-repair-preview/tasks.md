@@ -1,5 +1,20 @@
 # Tasks and validation
 
+## Follow-up to merged PR #113
+
+Base verified at `e54d309` on `origin/repair-mvp`. The owner requested a new PR
+for these refinements. Merge and production promotion require separate approval.
+
+- [x] Apply clear and smoked glass, the mobile gradient and expandable copy.
+- [x] Start the idle demo after four seconds and cue the simulated decision.
+- [x] Animate the call text only and restore the floating chat shortcut.
+- [x] Validate the frontend build, 231 unit tests, 21 public HTML tests and
+  the isolated local HTML candidate. Exercise mobile and desktop in Chromium.
+- [ ] Confirm CI and review the staging result after an approved merge.
+  Check autoplay on a physical phone and verify the approval and contact controls.
+
+## Original PR #113 history
+
 Owner requested implementation and a draft on 2026-12-23. Base verified at
 d84b294 on origin/repair-mvp. New service design and code await draft review.
 
