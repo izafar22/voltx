@@ -20,7 +20,8 @@ export function mountViewer(canvas, { pin, slider, publish, failed }) {
   const renderer = createRenderer(canvas);
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   const phone = window.matchMedia("(max-width: 760px)");
-  let frame = 0,
+  let idleTimer = 0,
+    frame = 0,
     last = 0,
     visible = true,
     disposed = false;
@@ -51,6 +52,7 @@ export function mountViewer(canvas, { pin, slider, publish, failed }) {
     }
   }
   function request() {
+    clearTimeout(idleTimer);
     if (!frame && !disposed && visible && !document.hidden)
       frame = requestAnimationFrame(tick);
   }
@@ -80,6 +82,7 @@ export function mountViewer(canvas, { pin, slider, publish, failed }) {
       const marker = renderer.draw({
         ...pose,
         time,
+        faultTime: demo || target !== null ? time : now / 1000,
         reducedMotion: reduced.matches,
         compact: demo && phone.matches,
       });
@@ -100,7 +103,11 @@ export function mountViewer(canvas, { pin, slider, publish, failed }) {
       return;
     }
     if (target !== null || moving) request();
-    else last = 0;
+    else {
+      last = 0;
+      // Only refresh the idle LCD at a low cadence. Input still renders immediately.
+      if (!demo && !reduced.matches) idleTimer = setTimeout(request, 64);
+    }
   }
   function seek(to, animate = false, rate = 1) {
     target = null;
@@ -139,12 +146,14 @@ export function mountViewer(canvas, { pin, slider, publish, failed }) {
   function visibility() {
     last = 0;
     if (!visible || document.hidden) {
+      clearTimeout(idleTimer);
       cancelAnimationFrame(frame);
       frame = 0;
     } else request();
   }
   function motionChange() {
     if (reduced.matches) seek(demo ? time : open ? stops[1] : 0);
+    else request();
   }
   const resize = new ResizeObserver(request);
   resize.observe(canvas);
@@ -215,6 +224,7 @@ export function mountViewer(canvas, { pin, slider, publish, failed }) {
     },
     dispose() {
       disposed = true;
+      clearTimeout(idleTimer);
       cancelAnimationFrame(frame);
       document.removeEventListener("visibilitychange", visibility);
       canvas.removeEventListener("webglcontextlost", failed);

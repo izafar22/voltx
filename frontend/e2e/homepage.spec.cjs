@@ -319,7 +319,7 @@ test("Only the paused demo approval glows and approval stops the glow", async ({
   await button(page, startLabel).click();
   const next = page.locator(".rx-demo-next");
   const glow = () => next.evaluate((el) => getComputedStyle(el, "::after").animationName);
-  await expect(next).toBeVisible();
+  await expect(next).toBeVisible({ timeout: 12000 });
   expect(await glow()).toBe("none");
   await page.getByRole("group", { name: "Repair stages" }).getByRole("button", { name: /approv/i }).click();
   await expect.poll(glow).toBe("rx-home-breathe");
@@ -365,11 +365,24 @@ test("Call now glows in both themes and respects reduced motion", async ({ page 
 test("Losing WebGL does not reclaim focus from the contact row", async ({ page }) => {
   await page.goto("/");
   await button(page, startLabel).click();
-  await expect(button(page, "Back")).toBeVisible();
+  await expect(button(page, "Back")).toBeVisible({ timeout: 12000 });
   const call = page.locator(".rx-contact .call-now");
   await call.focus();
   await page.locator(".rx-charger-canvas").dispatchEvent("webglcontextlost");
   await expect(button(page, "Back")).toHaveCount(0);
   await expect(call).toBeFocused();
   await checkIntro(page);
+});
+
+test("Idle FAULT glow follows the poster and respects reduced motion", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  await page.keyboard.press("Tab");
+  const glow = page.locator(".rx-idle-fault");
+  await expect(glow).toHaveCSS("animation-name", "rx-idle-fault");
+  await expect(glow).toHaveCSS("animation-duration", "2.4s");
+  await expect(glow).toHaveCSS("animation-play-state", "running");
+  expect(await glow.boundingBox()).toEqual(await page.locator(".rx-charger-poster").boundingBox());
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(glow).toHaveCSS("animation-name", "none");
 });

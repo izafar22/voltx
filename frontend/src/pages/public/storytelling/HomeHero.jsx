@@ -88,6 +88,17 @@ export function HomeHero({ children, booking, services }) {
   const busy = status === "loading",
     inactive = status === "unavailable";
   const interactive = status === "ready";
+  const posterGlow = useRef(null);
+  useEffect(() => {
+    const glow = posterGlow.current;
+    if (!glow || !window.IntersectionObserver) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      glow.style.animationPlayState = entry.isIntersecting ? "running" : "paused";
+    });
+    observer.observe(glow);
+    return () => observer.disconnect();
+  }, [interactive]);
+
   const wasDemo = useRef(false);
   const autoEntry = useRef(false);
   useEffect(() => {
@@ -347,6 +358,24 @@ export function HomeHero({ children, booking, services }) {
                 decoding="async"
                 alt="Illustration of an unbranded portable EV charger showing a fault."
               />
+            )}
+            {!interactive && (
+              <svg
+                ref={posterGlow}
+                className="rx-idle-fault"
+                viewBox="0 0 500 500"
+                aria-hidden="true"
+              >
+                {/* Match the square poster's LCD, including its slight tilt. */}
+                <defs>
+                  <radialGradient id="rx-fault-amber">
+                    <stop stopColor="#ffad30" stopOpacity=".85" />
+                    <stop offset="1" stopColor="#ff8500" stopOpacity="0" />
+                  </radialGradient>
+                </defs>
+                <ellipse cx="339" cy="234" rx="34" ry="26"
+                  transform="rotate(6 339 234)" fill="url(#rx-fault-amber)" />
+              </svg>
             )}
             <canvas
               ref={canvas}
