@@ -1,5 +1,11 @@
 export const clamp = (t, a = 0, b = 1) => Math.max(a, Math.min(b, t)),
   mix = (a, b, t) => a + (b - a) * t;
+// Use journey time so pausing and hiding the viewer also hold the LCD.
+export function faultBrightness(seconds, reducedMotion) {
+  if (reducedMotion) return 1;
+  return 1.3 - 0.6 * Math.cos((2 * Math.PI * seconds) / 2.4);
+}
+
 export const soft = (t) => {
   t = clamp(t);
   return t * t * t * (10 + t * (-15 + 6 * t));

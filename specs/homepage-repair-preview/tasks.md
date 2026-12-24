@@ -1,5 +1,10 @@
 # Tasks and validation
 
+## Charger fault indicator
+
+- [x] Add the FAULT glow and test brightness, reduced motion, playback and theme switching at 375 and 1280 px.
+- [ ] Review the visual intensity on staging after merge.
+
 ## Follow-up to merged PR #113
 
 Base verified at `e54d309` on `origin/repair-mvp`. The owner requested a new PR

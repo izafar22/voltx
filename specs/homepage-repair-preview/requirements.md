@@ -1,5 +1,9 @@
 # Homepage repair preview
 
+## Charger fault indicator
+
+The charger warning triangle and FAULT text should breathe in amber during playback in both themes. Keep TEST and READY steady and respect reduced motion.
+
 PR #113 introduced the workshop hero, charger demo and illustrated services.
 The owner requested a separate follow-up PR against repair-mvp for the glass,
 mobile copy, playback and contact refinements. Keep the current release unchanged

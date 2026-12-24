@@ -136,6 +136,9 @@ function screen(lid) {
     c.lineCap = "round";
     c.lineJoin = "round";
     if (mode === "error") {
+      // Bake the halo once, keeping the warning and lettering sharp.
+      c.shadowColor = "#ff8900";
+      c.shadowBlur = 42;
       c.beginPath();
       c.moveTo(384, 50);
       c.lineTo(300, 194);
@@ -168,6 +171,7 @@ function screen(lid) {
     c.textAlign = "center";
     c.font = "800 232px Manrope";
     c.fillText(label, 384, 437, 682);
+    c.shadowBlur = 0;
     c.fillStyle = "#334953";
     c.fillRect(51, 493, 666, 26);
     const map = new T.CanvasTexture(sheet);
@@ -197,7 +201,8 @@ function screen(lid) {
   // Keep the materials outside the opaque geometry batch until they are grouped.
   meter.material.transparent = true;
   panel.userData.modes = textures;
-  return (mode, progress) => {
+  return (mode, progress, brightness = 1) => {
+    panel.material.color.setScalar(mode === "error" ? brightness : 1);
     panel.material.map = textures[mode];
     const v = mode === "error" ? 0.16 : mode === "ready" ? 1 : progress;
     const total = (1.218 * 666) / 768;
