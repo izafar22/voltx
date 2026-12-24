@@ -373,3 +373,16 @@ test("Losing WebGL does not reclaim focus from the contact row", async ({ page }
   await expect(call).toBeFocused();
   await checkIntro(page);
 });
+
+test("Idle FAULT glow follows the poster and respects reduced motion", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  await page.keyboard.press("Tab");
+  const glow = page.locator(".rx-idle-fault");
+  await expect(glow).toHaveCSS("animation-name", "rx-idle-fault");
+  await expect(glow).toHaveCSS("animation-duration", "2.4s");
+  await expect(glow).toHaveCSS("animation-play-state", "running");
+  expect(await glow.boundingBox()).toEqual(await page.locator(".rx-charger-poster").boundingBox());
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(glow).toHaveCSS("animation-name", "none");
+});

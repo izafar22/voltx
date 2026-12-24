@@ -42,7 +42,7 @@ function resize(renderer, width, height, dpr) {
   }
 }
 
-function animateUnit(unit, lighting, center, p, t, yaw, pitch, reducedMotion) {
+function animateUnit(unit, lighting, center, p, t, yaw, pitch, brightness) {
   const {
     root,
     body,
@@ -112,7 +112,7 @@ function animateUnit(unit, lighting, center, p, t, yaw, pitch, reducedMotion) {
   unit.updateScreen(
     t < 24.55 ? "error" : t < 27.46 ? "test" : "ready",
     p.test,
-    faultBrightness(t, reducedMotion),
+    brightness,
   );
   unit.updateLight(p.signal);
   lighting.update(p);
@@ -167,6 +167,7 @@ export function createRenderer(canvas) {
 
   function draw({
     time = 0,
+    faultTime = time,
     yaw = 0,
     pitch = 0,
     zoom = 1,
@@ -189,7 +190,9 @@ export function createRenderer(canvas) {
     cam.zoom = (10 * zoom) / (p.span * (1 + 1.52 * shift));
     cam.position.x = (-shift * 10 * aspect) / cam.zoom;
     cam.updateProjectionMatrix();
-    animateUnit(unit, lighting, center, p, t, yaw, pitch, reducedMotion);
+    animateUnit(unit, lighting, center, p, t, yaw, pitch,
+      faultBrightness(faultTime, reducedMotion),
+    );
     renderer.render(scene, cam);
 
     // Project the relay into local CSS pixels only while its front face is visible.

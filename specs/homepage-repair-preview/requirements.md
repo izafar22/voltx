@@ -2,6 +2,8 @@
 
 ## Charger fault indicator
 
+Show the same amber pulse before autoplay and after Back. Keep the journey still while idle and freeze the indicator on explicit demo pause.
+
 The charger warning triangle and FAULT text should breathe in amber during playback in both themes. Keep TEST and READY steady and respect reduced motion.
 
 PR #113 introduced the workshop hero, charger demo and illustrated services.

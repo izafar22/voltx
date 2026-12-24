@@ -2,6 +2,8 @@
 
 ## Charger fault indicator
 
+Align a 2.4-second SVG glow with the square poster before WebGL loads. After Back, use a separate low-frequency LCD clock without advancing the repair timeline. Suspend idle updates offscreen and under reduced motion.
+
 Bake the amber halo into the FAULT texture and vary LCD brightness on a 2.4-second cycle using journey time. No extra frames or texture uploads are needed while paused.
 
 The theme-aware glass layout keeps one semantic heading over the

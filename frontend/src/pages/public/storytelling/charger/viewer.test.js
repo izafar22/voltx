@@ -78,6 +78,29 @@ afterEach(() => {
   }
 });
 
+test("idle glow redraws without advancing the journey and stops offscreen", () => {
+  jest.useFakeTimers();
+  try {
+    advance(1);
+    const first = renderer.draw.mock.calls.at(-1)[0];
+    jest.advanceTimersByTime(80);
+    advance(1);
+    const next = renderer.draw.mock.calls.at(-1)[0];
+    expect(next.time).toBe(0);
+    expect(next.faultTime).toBeGreaterThan(first.faultTime);
+    visibility(false);
+    jest.advanceTimersByTime(100);
+    expect(frame).toBeNull();
+    visibility(true);
+    advance(1);
+    viewer.dispose();
+    viewer = null;
+    expect(jest.getTimerCount()).toBe(0);
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
 test("automatic playback waits for a demo decision and stops at the final test", () => {
   viewer.enter();
   advance(1000);
