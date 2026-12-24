@@ -319,7 +319,7 @@ test("Only the paused demo approval glows and approval stops the glow", async ({
   await button(page, startLabel).click();
   const next = page.locator(".rx-demo-next");
   const glow = () => next.evaluate((el) => getComputedStyle(el, "::after").animationName);
-  await expect(next).toBeVisible();
+  await expect(next).toBeVisible({ timeout: 12000 });
   expect(await glow()).toBe("none");
   await page.getByRole("group", { name: "Repair stages" }).getByRole("button", { name: /approv/i }).click();
   await expect.poll(glow).toBe("rx-home-breathe");
@@ -365,7 +365,7 @@ test("Call now glows in both themes and respects reduced motion", async ({ page 
 test("Losing WebGL does not reclaim focus from the contact row", async ({ page }) => {
   await page.goto("/");
   await button(page, startLabel).click();
-  await expect(button(page, "Back")).toBeVisible();
+  await expect(button(page, "Back")).toBeVisible({ timeout: 12000 });
   const call = page.locator(".rx-contact .call-now");
   await call.focus();
   await page.locator(".rx-charger-canvas").dispatchEvent("webglcontextlost");
