@@ -107,6 +107,7 @@ export function HomeHero({ children, booking, services }) {
       autoEntry.current = false;
       if (demo) return;
     }
+    if (!viewer.current) return; // A graphics failure is not a manual exit.
     const focus = demo ? back.current : start.current || preview.current;
     focus?.focus({ preventScroll: true });
     const rect = preview.current.getBoundingClientRect();
@@ -137,8 +138,9 @@ export function HomeHero({ children, booking, services }) {
   useEffect(() => {
     if (status !== "static" || !window.matchMedia) return;
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const connection = navigator.connection;
     // Input can precede React attaching the event listeners.
-    if (motion.matches || navigator.connection?.saveData ||
+    if (motion.matches || connection?.saveData ||
         navigator.userActivation?.hasBeenActive ||
         document.activeElement !== document.body) return;
     let cancelled = false;
@@ -148,7 +150,7 @@ export function HomeHero({ children, booking, services }) {
       window.clearTimeout(timer);
     };
     const eligible = () => {
-      if (cancelled || document.hidden || motion.matches || pending.current ||
+      if (cancelled || document.hidden || motion.matches || connection?.saveData || pending.current ||
           viewer.current || !preview.current) return false;
       const rect = preview.current.getBoundingClientRect();
       return rect.top >= 0 && rect.top < window.innerHeight / 2;
@@ -169,12 +171,17 @@ export function HomeHero({ children, booking, services }) {
         }
       }, 4000);
     };
-    const events = ["pointerdown", "keydown", "focusin", "scroll"];
-    events.forEach((event) => window.addEventListener(event, cancel, true));
+    const onConnectionChange = () => {
+      if (connection.saveData) cancel();
+    };
+    connection?.addEventListener?.("change", onConnectionChange);
+    const events = ["pointerdown", "keydown", "focusin", "scroll", "wheel"];
+    events.forEach((event) => window.addEventListener(event, cancel, { capture: true, passive: true }));
     if (document.readyState === "complete") schedule();
     else window.addEventListener("load", schedule, { once: true });
     return () => {
       cancel();
+      connection?.removeEventListener?.("change", onConnectionChange);
       window.removeEventListener("load", schedule);
       events.forEach((event) => window.removeEventListener(event, cancel, true));
     };

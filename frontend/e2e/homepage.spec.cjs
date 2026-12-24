@@ -261,12 +261,31 @@ test("Idle Home starts once without moving focus and respects Back", async ({ pa
   await expect(hero).toHaveAttribute("data-demo", "false");
 });
 
-for (const reason of ["reduced motion", "visitor input"]) {
+for (const reason of ["reduced motion", "visitor input", "wheel", "data saver"]) {
   test("Home skips autoplay for " + reason, async ({ page }) => {
     await page.emulateMedia({ reducedMotion: reason === "reduced motion" ? "reduce" : "no-preference" });
+    if (reason === "data saver") {
+      await page.addInitScript(() => {
+        Object.defineProperty(navigator, "connection", {
+          value: Object.assign(new EventTarget(), { saveData: false }),
+        });
+      });
+    }
     await page.clock.install();
     await page.goto("/");
     if (reason === "visitor input") await page.keyboard.press("Tab");
+    await page.clock.fastForward(1000);
+    if (reason === "wheel") {
+      await page.locator(".rx-home-hero").dispatchEvent("wheel", { deltaY: -100 });
+    }
+    if (reason === "data saver") {
+      await page.evaluate(() => {
+        for (const enabled of [true, false]) {
+          navigator.connection.saveData = enabled;
+          navigator.connection.dispatchEvent(new Event("change"));
+        }
+      });
+    }
     await page.clock.fastForward(6000);
     await expect(page.locator(".rx-charger-poster")).toBeVisible();
     await expect(button(page, startLabel)).toBeEnabled();
@@ -285,7 +304,9 @@ test("Only the paused demo approval glows and approval stops the glow", async ({
   await page.getByRole("group", { name: "Repair stages" }).getByRole("button", { name: /approv/i }).click();
   await expect.poll(glow).toBe("rx-home-breathe");
   await button(page, "Approve demo repair").click();
-  await expect.poll(glow).toBe("none");
+  await expect(next).toHaveAccessibleName("See the test", { timeout: 15000 });
+  await expect(next).toHaveAttribute("data-awaiting-approval", "false");
+  expect(await glow()).toBe("none");
 });
 
 test("Call now glows in both themes and respects reduced motion", async ({ page }) => {
@@ -309,4 +330,16 @@ test("Call now glows in both themes and respects reduced motion", async ({ page 
   await checkLayout(page);
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(label).toHaveCSS("animation-name", "none");
+});
+
+test("Losing WebGL does not reclaim focus from the contact row", async ({ page }) => {
+  await page.goto("/");
+  await button(page, startLabel).click();
+  await expect(button(page, "Back")).toBeVisible();
+  const call = page.locator(".rx-contact .call-now");
+  await call.focus();
+  await page.locator(".rx-charger-canvas").dispatchEvent("webglcontextlost");
+  await expect(button(page, "Back")).toHaveCount(0);
+  await expect(call).toBeFocused();
+  await checkIntro(page);
 });
