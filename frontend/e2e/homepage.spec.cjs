@@ -312,6 +312,8 @@ for (const reason of ["reduced motion", "visitor input", "wheel", "data saver"])
 }
 
 test("Only the paused demo approval glows and approval stops the glow", async ({ page }) => {
+  // Match the 3D journey budget on runners using software WebGL.
+  test.setTimeout(60000);
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/");
   await button(page, startLabel).click();
