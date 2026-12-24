@@ -1,5 +1,9 @@
 # Design
 
+## Charger fault indicator
+
+Bake the amber halo into the FAULT texture and vary LCD brightness on a 2.4-second cycle using journey time. No extra frames or texture uploads are needed while paused.
+
 The theme-aware glass layout keeps one semantic heading over the
 existing sharp illustrative workshop asset. The gradient behind the copy preserves contrast for the
 text. On phones the charger sits above the copy. The glass treatment updates

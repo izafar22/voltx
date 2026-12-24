@@ -80,6 +80,7 @@ export function mountViewer(canvas, { pin, slider, publish, failed }) {
       const marker = renderer.draw({
         ...pose,
         time,
+        reducedMotion: reduced.matches,
         compact: demo && phone.matches,
       });
       const el = pin.current;

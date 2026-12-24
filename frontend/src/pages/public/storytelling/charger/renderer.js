@@ -1,7 +1,7 @@
 import * as T from "three";
 import { makeUnit } from "./model.js";
 import { studio } from "./light.js";
-import { clamp, end, pose, ramp, soft } from "./motion.js";
+import { clamp, end, faultBrightness, pose, ramp, soft } from "./motion.js";
 
 // The relay clones, cable prepasses and display modes share GPU resources.
 function unitResources(root) {
@@ -42,7 +42,7 @@ function resize(renderer, width, height, dpr) {
   }
 }
 
-function animateUnit(unit, lighting, center, p, t, yaw, pitch) {
+function animateUnit(unit, lighting, center, p, t, yaw, pitch, reducedMotion) {
   const {
     root,
     body,
@@ -109,7 +109,11 @@ function animateUnit(unit, lighting, center, p, t, yaw, pitch) {
   outline.visible = p.amber + p.green > 0.001;
   outlineMat.opacity = (p.amber + p.green) * 0.92;
   outlineMat.color.setHex(p.green > 0 ? 0x00f696 : 0xffb043);
-  unit.updateScreen(t < 24.55 ? "error" : t < 27.46 ? "test" : "ready", p.test);
+  unit.updateScreen(
+    t < 24.55 ? "error" : t < 27.46 ? "test" : "ready",
+    p.test,
+    faultBrightness(t, reducedMotion),
+  );
   unit.updateLight(p.signal);
   lighting.update(p);
 }
@@ -168,6 +172,7 @@ export function createRenderer(canvas) {
     zoom = 1,
     inspect = 0,
     compact = false,
+    reducedMotion = false,
   }) {
     if (disposed) return hiddenPin;
     const { width, height } = canvas.getBoundingClientRect();
@@ -184,7 +189,7 @@ export function createRenderer(canvas) {
     cam.zoom = (10 * zoom) / (p.span * (1 + 1.52 * shift));
     cam.position.x = (-shift * 10 * aspect) / cam.zoom;
     cam.updateProjectionMatrix();
-    animateUnit(unit, lighting, center, p, t, yaw, pitch);
+    animateUnit(unit, lighting, center, p, t, yaw, pitch, reducedMotion);
     renderer.render(scene, cam);
 
     // Project the relay into local CSS pixels only while its front face is visible.

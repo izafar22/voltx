@@ -1,8 +1,15 @@
 import { mountViewer } from "./viewer";
 import { createRenderer } from "./renderer";
-import { gate, end } from "./motion";
+import { gate, end, faultBrightness } from "./motion";
 
 jest.mock("./renderer", () => ({ createRenderer: jest.fn() }));
+
+test("FAULT breathes smoothly over 2.4 seconds and stays steady with reduced motion", () => {
+  expect(faultBrightness(0, false)).toBeCloseTo(0.7);
+  expect(faultBrightness(1.2, false)).toBeCloseTo(1.9);
+  expect(faultBrightness(2.4, false)).toBeCloseTo(0.7);
+  for (const t of [0, 0.6, 1.2, 2.4]) expect(faultBrightness(t, true)).toBe(1);
+});
 
 // Drive the real timeline with a deterministic frame clock, without a GPU.
 let viewer, frame, clock, visibility, state, canvas, renderer, failed;

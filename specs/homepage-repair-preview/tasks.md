@@ -1,5 +1,11 @@
 # Tasks and validation
 
+## Charger fault indicator
+
+- [x] Add the FAULT glow and test brightness, reduced motion, playback and theme switching at 375 and 1280 px.
+- [x] Owner approved the wider amber halo in both local theme previews. The revised build and four viewer tests passed.
+- [ ] Review the visual intensity on staging after merge.
+
 ## Follow-up to merged PR #113
 
 Base verified at `e54d309` on `origin/repair-mvp`. The owner requested a new PR
@@ -10,8 +16,8 @@ for these refinements. Merge and production promotion require separate approval.
 - [x] Animate the call text only and restore the floating chat shortcut.
 - [x] Validate the frontend build, 231 unit tests, 21 public HTML tests and
   the isolated local HTML candidate. Exercise mobile and desktop in Chromium.
-- [ ] Confirm CI and review the staging result after an approved merge.
-  Check autoplay on a physical phone and verify the approval and contact controls.
+- [x] PR #114 passed [CI and staging deployment](https://github.com/izafar22/voltx/actions/runs/51618660889). The owner approved staging on 2026-12-24.
+- [ ] Check autoplay, approval and contact controls on a physical phone.
 
 ## Original PR #113 history
 
