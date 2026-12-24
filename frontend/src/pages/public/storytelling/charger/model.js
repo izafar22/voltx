@@ -137,8 +137,15 @@ function screen(lid) {
     c.lineJoin = "round";
     if (mode === "error") {
       // Bake the halo once, keeping the warning and lettering sharp.
+      const halo = c.createRadialGradient(384, 284, 0, 384, 284, 380);
+      halo.addColorStop(0, "rgba(255, 132, 0, 0.22)");
+      halo.addColorStop(0.65, "rgba(255, 132, 0, 0.11)");
+      halo.addColorStop(1, "rgba(255, 132, 0, 0)");
+      c.fillStyle = halo;
+      c.fillRect(0, 0, sheet.width, sheet.height);
+      c.fillStyle = color;
       c.shadowColor = "#ff8900";
-      c.shadowBlur = 42;
+      c.shadowBlur = 54;
       c.beginPath();
       c.moveTo(384, 50);
       c.lineTo(300, 194);

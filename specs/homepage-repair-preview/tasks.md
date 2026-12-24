@@ -3,6 +3,7 @@
 ## Charger fault indicator
 
 - [x] Add the FAULT glow and test brightness, reduced motion, playback and theme switching at 375 and 1280 px.
+- [x] Owner approved the wider amber halo in both local theme previews. The revised build and four viewer tests passed.
 - [ ] Review the visual intensity on staging after merge.
 
 ## Follow-up to merged PR #113
