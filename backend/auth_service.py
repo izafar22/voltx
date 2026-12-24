@@ -58,17 +58,17 @@ class AuthSettings:
                    os.getenv("EXPOSE_DEMO_OTP", "false").lower() == "true", origins)
 
     def validate(self):
-        if self.environment not in ("production", "staging", "development", "test"):
-            raise RuntimeError("APP_ENV must be production, staging, development, or test")
+        if self.environment not in ("production", "development", "test"):
+            raise RuntimeError("APP_ENV must be production, development, or test")
         if self.otp_mode not in ("demo", "provider"):
             raise RuntimeError("OTP_MODE must be demo or provider")
         if not self.origins or any(not re.fullmatch(r"https?://[^/]+", origin) or "*" in origin for origin in self.origins):
             raise RuntimeError("Configure explicit CORS_ORIGINS without wildcards")
-        if self.environment in ("production", "staging"):
+        if self.environment == "production":
             if self.otp_mode == "demo" or self.expose_demo:
-                raise RuntimeError("Demo OTP is forbidden in production and staging")
+                raise RuntimeError("Demo OTP is forbidden in production")
             if len(self.secret) < 32 or any(not origin.startswith("https://") for origin in self.origins):
-                raise RuntimeError("Production and staging require a strong JWT_SECRET and HTTPS frontend origins")
+                raise RuntimeError("Production requires a strong JWT_SECRET and HTTPS frontend origins")
 
 
 class OtpProvider(Protocol):
@@ -183,14 +183,6 @@ class AuthService:
     async def request_otp(self, phone: str, ip: str | None, binding=None):
         ip = ip or "unknown"
         phone = normalize_phone(phone)
-
-        # Reject non-test recipients before writing challenges or consuming rate limits.
-        # The staging preflight independently validates this allowlist at startup.
-        if self.settings.environment == "staging" and isinstance(self.provider, UnconfiguredOtpProvider) is False:
-            if os.getenv("OTP_DELIVERY_PROVIDER", "none").lower() == "whatsapp":
-                allowed = {p.strip() for p in os.getenv("STAGING_OTP_ALLOWED_PHONES", "").split(",")}
-                if phone not in allowed:
-                    raise HTTPException(403, "OTP is restricted to approved staging test accounts")
 
         if isinstance(self.provider, UnconfiguredOtpProvider):
             raise HTTPException(503, "SMS delivery is not configured")
