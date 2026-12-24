@@ -247,3 +247,8 @@
   margin-inline-start: var(--space-2);
   color: hsl(var(--brand-foreground));
 }
+
+@keyframes rx-home-breathe {
+  0%, 100% { opacity: .25; }
+  50% { opacity: 1; }
+}

@@ -19,7 +19,9 @@ export function HomeContact() {
         aria-label={`Call now ${SUPPORT_PHONE}`}
       >
         <Phone aria-hidden="true" />
-        <span>Call now</span> <strong>{SUPPORT_PHONE}</strong>
+        <span className="call-text">
+          <span>Call now</span> <strong>{SUPPORT_PHONE}</strong>
+        </span>
       </a>
     </div>
   );

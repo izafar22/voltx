@@ -11,7 +11,8 @@
   min-height: var(--home-hero-height);
   padding: var(--space-12) var(--home-hero-gutter);
   border-radius: var(--radius-card);
-  background: hsl(var(--workshop-black));
+  background: hsl(var(--workshop-tint));
+  box-shadow: var(--workshop-shadow, none);
   color: var(--home-ink);
 }
 .rx-home-hero button {
@@ -76,6 +77,9 @@
   font-weight: 480;
   margin: var(--space-4) 0 var(--space-6);
   text-wrap: pretty;
+}
+.rx-home-hero .rx-intro-toggle {
+  display: none;
 }
 .rx-intro-copy .rx-actions {
   gap: var(--space-3);
@@ -292,7 +296,7 @@
 }
 .rx-relay-detail {
   bottom: 0;
-  background: hsl(var(--workshop-black) / 0.92);
+  background: hsl(var(--workshop-tint) / 0.92);
   border-radius: var(--radius-card);
   padding: var(--space-4);
   width: min(94%, 17rem);
@@ -373,6 +377,17 @@
   }
 }
 @media (max-width: 760px) {
+  .rx-home-hero .rx-intro-collapsed {
+    display: none;
+  }
+  .rx-home-hero .rx-intro-toggle {
+    display: inline-flex;
+    color: var(--home-mint);
+    font-size: inherit;
+    min-height: var(--space-6);
+    text-decoration: underline;
+    text-underline-offset: var(--space-1);
+  }
   .rx-public .rx-story-home {
     padding-inline: clamp(var(--space-3), 4.3vw, var(--space-8));
   }
@@ -485,5 +500,21 @@
   }
   .rx-demo-player [role="group"] {
     gap: var(--space-1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rx-demo-next[data-awaiting-approval="true"] {
+    position: relative;
+  }
+
+  .rx-demo-next[data-awaiting-approval="true"]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    box-shadow: var(--approval-halo);
+    animation: rx-home-breathe var(--home-breathe-cycle) ease-in-out infinite;
   }
 }

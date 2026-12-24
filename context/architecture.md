@@ -22,7 +22,7 @@ the Nexon landing page. Home has a short summary that links to How it works.
 
 `HomeStory` renders the contact row, original heading and copy, local imagery,
 booking and service links without a graphics context. `HomeHero` dynamically
-imports `storytelling/charger/viewer.js` on interaction. The Three.js model
+imports `storytelling/charger/viewer.js` on interaction or after four idle seconds following page load. The Three.js model
 illustrates one relay fault. Its controls and simulated approval only affect
 local presentation. They have no connection to the repair API or consent state.
 The viewer stops drawing when idle or hidden, disposes on unmount and falls back

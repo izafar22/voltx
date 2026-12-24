@@ -1,11 +1,11 @@
 # Design
 
-The owner's selected black-glass layout keeps one semantic heading over the
-existing sharp illustrative workshop asset. The darker left side supports the
+The theme-aware glass layout keeps one semantic heading over the
+existing sharp illustrative workshop asset. The gradient behind the copy preserves contrast for the
 text. On phones the charger sits above the copy. The glass treatment updates
 the older no-overlay convention specifically for this homepage hero.
 
-Use a lightweight first frame and load the 3D renderer on interaction. React
+Use a lightweight first frame and load the 3D renderer on interaction or four seconds after load. Skip automatic entry when the page is hidden, the hero is out of view, reduced motion or data saving is enabled, or the visitor interacts. Recheck after loading the renderer and avoid focus or scroll changes during automatic entry. React
 owns accessible controls and the original introduction. A transient example
 about a worn relay illustrates one possible assessment. The canonical lifecycle
 and the original closing summary stay independent of that example. No demo

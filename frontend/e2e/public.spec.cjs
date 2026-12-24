@@ -507,9 +507,16 @@ for (const theme of ["light", "dark"]) {
     await page.goto("/");
     await expect(page.locator("html")).toHaveCSS("color-scheme", theme);
     const contact = page.getByRole("group", { name: "Contact RushX" });
-    const chat = contact.getByTestId("whatsapp-chat-link");
+    const chat = contact.getByTestId("whatsapp-inline-link");
     const call = contact.getByRole("link", { name: "Call now +91 85280 77908" });
-    await expect(page.getByTestId("whatsapp-chat-link")).toHaveCount(1);
+    const floating = page.getByTestId("whatsapp-chat-link");
+    await expect(floating).toHaveCount(1);
+    await expect(floating).toHaveCSS("position", "fixed");
+    await expect(floating).toHaveAttribute("href", await chat.getAttribute("href"));
+    await expect(floating).toBeInViewport();
+    await page.locator(".rx-footer").scrollIntoViewIfNeeded();
+    await expect(floating).toBeInViewport();
+    await contact.scrollIntoViewIfNeeded();
     await expect(chat).toBeVisible();
     await expect(chat).toHaveText("Chat on WhatsApp");
     await expect(chat).not.toHaveCSS("position", "fixed");

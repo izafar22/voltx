@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -89,6 +89,7 @@ export function HomeHero({ children, booking, services }) {
     inactive = status === "unavailable";
   const interactive = status === "ready";
   const wasDemo = useRef(false);
+  const autoEntry = useRef(false);
   useEffect(() => {
     mounted.current = true;
     return () => {
@@ -101,6 +102,12 @@ export function HomeHero({ children, booking, services }) {
     viewer.current?.resize();
     if (wasDemo.current === demo) return;
     wasDemo.current = demo;
+    // Only a manual start should move focus or scroll the page.
+    if (autoEntry.current) {
+      autoEntry.current = false;
+      if (demo) return;
+    }
+    if (!viewer.current) return; // A graphics failure is not a manual exit.
     const focus = demo ? back.current : start.current || preview.current;
     focus?.focus({ preventScroll: true });
     const rect = preview.current.getBoundingClientRect();
@@ -116,7 +123,70 @@ export function HomeHero({ children, booking, services }) {
     setScene(initial);
     setStatus("unavailable");
   }
-  // Don't fetch the Three.js chunk or create a graphics context on page load.
+  const mount = useCallback((mountViewer) => {
+    viewer.current = mountViewer(canvas.current, {
+      pin,
+      slider,
+      publish: setScene,
+      failed: fail,
+    });
+    setStatus("ready");
+  }, []);
+
+  // Keep the first paint static. A visitor's actions always take priority,
+  // including while the optional renderer is downloading.
+  useEffect(() => {
+    if (status !== "static" || !window.matchMedia) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const connection = navigator.connection;
+    // Input can precede React attaching the event listeners.
+    if (motion.matches || connection?.saveData ||
+        navigator.userActivation?.hasBeenActive ||
+        document.activeElement !== document.body) return;
+    let cancelled = false;
+    let timer;
+    const cancel = () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+    const eligible = () => {
+      if (cancelled || document.hidden || motion.matches || connection?.saveData || pending.current ||
+          viewer.current || !preview.current) return false;
+      const rect = preview.current.getBoundingClientRect();
+      return rect.top >= 0 && rect.top < window.innerHeight / 2;
+    };
+    const schedule = () => {
+      if (cancelled) return;
+      timer = window.setTimeout(async () => {
+        if (!eligible()) return;
+        try {
+          const { mountViewer } = await import("./charger/viewer");
+          if (!eligible()) return;
+          mount(mountViewer);
+          autoEntry.current = true;
+          viewer.current.enter();
+        } catch {
+          autoEntry.current = false;
+          if (!cancelled) fail();
+        }
+      }, 4000);
+    };
+    const onConnectionChange = () => {
+      if (connection.saveData) cancel();
+    };
+    connection?.addEventListener?.("change", onConnectionChange);
+    const events = ["pointerdown", "keydown", "focusin", "scroll", "wheel"];
+    events.forEach((event) => window.addEventListener(event, cancel, { capture: true, passive: true }));
+    if (document.readyState === "complete") schedule();
+    else window.addEventListener("load", schedule, { once: true });
+    return () => {
+      cancel();
+      connection?.removeEventListener?.("change", onConnectionChange);
+      window.removeEventListener("load", schedule);
+      events.forEach((event) => window.removeEventListener(event, cancel, true));
+    };
+  }, [mount, status]);
+
   const pending = useRef(null);
   async function run(action) {
     if (inactive) return;
@@ -130,14 +200,8 @@ export function HomeHero({ children, booking, services }) {
     try {
       const { mountViewer } = await import("./charger/viewer");
       if (!mounted.current) return;
-      viewer.current = mountViewer(canvas.current, {
-        pin,
-        slider,
-        publish: setScene,
-        failed: fail,
-      });
+      mount(mountViewer);
       pending.current(viewer.current);
-      setStatus("ready");
     } catch {
       if (mounted.current) fail();
     } finally {
@@ -257,6 +321,7 @@ export function HomeHero({ children, booking, services }) {
             </div>
             <button
               className="rx-demo-next"
+              data-awaiting-approval={step === 2 && !playing}
               type="button"
               onClick={() => viewer.current.next()}
             >

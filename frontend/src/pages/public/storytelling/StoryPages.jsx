@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, Check, Zap } from "lucide-react";
 import { services, steps } from "../content";
@@ -39,6 +40,7 @@ const Intro = ({ label, title, children }) => (
 );
 
 export function HomeStory() {
+  const [expanded, setExpanded] = useState(false);
   return (
     <div className="rx-wrap rx-story-home">
       <HomeContact />
@@ -56,11 +58,22 @@ export function HomeStory() {
         </h1>
         <p className="rx-lead">
           RushX assesses and repairs chargers for electric scooters, e-rickshaws
-          and cars, subject to technical feasibility. Serving New Delhi and
-          Delhi NCR, we explain the findings and quotation and seek your
-          approval before repair, with clear progress updates throughout the
-          repair lifecycle. Repair feasibility depends on the model, fault,
-          parts and safe testing.
+          and cars, subject to technical feasibility.{" "}
+          <span id="home-intro-details" className={expanded ? undefined : "rx-intro-collapsed"}>
+            Serving New Delhi and Delhi NCR, we explain the findings and
+            quotation and seek your approval before repair, with clear progress
+            updates throughout the repair lifecycle. Repair feasibility depends
+            on the model, fault, parts and safe testing.
+          </span>{" "}
+          <button
+            type="button"
+            className="rx-intro-toggle"
+            aria-expanded={expanded}
+            aria-controls="home-intro-details"
+            onClick={() => setExpanded((open) => !open)}
+          >
+            {expanded ? "Read less" : "Read more"}
+          </button>
         </p>
       </HomeHero>
       <HomeServices />

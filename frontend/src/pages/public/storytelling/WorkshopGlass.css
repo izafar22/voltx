@@ -5,7 +5,7 @@
   border-radius: inherit;
   overflow: hidden;
   pointer-events: none;
-  background: hsl(var(--workshop-black));
+  background: hsl(var(--workshop-tint));
 }
 
 .rx-workshop .rx-story-image {
@@ -45,12 +45,16 @@
   background:
     linear-gradient(
       90deg,
-      hsl(var(--workshop-black) / 0.93),
-      hsl(var(--workshop-black) / 0.6) 43%,
+      hsl(var(--workshop-tint) / 0.93),
+      hsl(var(--workshop-tint) / 0.6) 43%,
       transparent 65%
     ),
-    linear-gradient(0deg, hsl(var(--workshop-black) / 0.6), transparent 19%),
-    hsl(var(--workshop-black) / var(--workshop-depth));
+    linear-gradient(0deg, hsl(var(--workshop-tint) / 0.6), transparent 19%),
+    hsl(var(--workshop-tint) / var(--workshop-depth));
+}
+
+.rx-home-hero:not(.dark *) .rx-workshop .rx-story-image::after {
+  background: var(--workshop-clear-overlay);
 }
 
 .rx-workshop-reflection,
@@ -142,6 +146,15 @@
 }
 
 @media (max-width: 760px) {
+  .rx-workshop .rx-story-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: var(--workshop-charger-gradient);
+    opacity: var(--workshop-charger-opacity);
+  }
+
   .rx-workshop .rx-story-image,
   .rx-workshop-reflection {
     bottom: auto;
@@ -150,13 +163,17 @@
 
   .rx-workshop .rx-story-image::after {
     background:
-      linear-gradient(0deg, hsl(var(--workshop-black)) 0%, transparent 32%),
-      hsl(var(--workshop-black) / var(--workshop-depth));
+      linear-gradient(0deg, hsl(var(--workshop-tint)) 0%, transparent 32%),
+      hsl(var(--workshop-tint) / var(--workshop-depth));
+  }
+
+  .rx-home-hero:not(.dark *) .rx-workshop .rx-story-image::after {
+    background: var(--workshop-clear-compact);
   }
 
   .rx-workshop-reflection {
     mask-image: linear-gradient(black 48%, transparent 100%);
-    opacity: calc(var(--workshop-gloss) * 0.82);
+    opacity: var(--workshop-compact-gloss, calc(var(--workshop-gloss) * 0.82));
   }
 
   .rx-workshop-reflection::before {

@@ -107,10 +107,10 @@
   --home-contact-divider: 1px solid hsl(var(--border));
 }
 
-/* Workshop glazing is black in both themes. The reflectance is independent
+/* Smoked glass defaults for the dark theme. The reflectance is independent
    of the tint so the workshop remains sharp beneath the foreground. */
 :root {
-  --workshop-black: 0 0% 0%;
+  --workshop-tint: 0 0% 0%;
   --workshop-depth: 0.75;
   --workshop-gloss: 0.65;
   --workshop-track: 320ms ease-out;
@@ -136,7 +136,7 @@
     1px 2px 1px 1px #121212bb, 2px 4px 7px 1px #15151588, inset 0 1px 1px white;
 }
 
-/* Public equipment navigation and the dark photographic surface in both themes. */
+/* Public equipment navigation and the photographic surface. */
 :root {
   --home-label: .75rem;
   --home-caption: .8125rem;
@@ -171,4 +171,68 @@
   --home-demo-title: clamp(1.625rem, 4vw, 3.75rem);
   --home-step-label: clamp(.625rem, 2.9vw, .9375rem);
   --home-ring: 2px solid var(--home-mint);
+}
+
+/* Clear glass keeps the workshop visible while shielding the introduction. */
+.rx-home-hero:not(.dark *) {
+  --workshop-tint: 164 24% 96%;
+  --workshop-edge: #c0ded4;
+  --workshop-bevel: inset 0 0 0 1px #19453980, inset 0 0 0 3px #efffffc9,
+    inset 0 0 0 4px #37675673, inset 0 0 14px #132f3838;
+  --workshop-shadow: 0 0 0 1px #142d2326, 0 9px 26px #0b322410;
+  --workshop-clear-overlay:
+    linear-gradient(96deg, #f6faf8f7, #f4faf7ed 28%, #f1f7f4da 47%, transparent 69%),
+    linear-gradient(0deg, #e9f6f3cf, transparent 18%), #95c6bd18;
+  --workshop-clear-compact:
+    linear-gradient(0deg, hsl(var(--workshop-tint)), transparent 34%), #a5d2cd23;
+  --home-ink: #101b18;
+  --home-hint: #30443c;
+  --home-mint: #006542;
+  --home-on-mint: white;
+  --home-mint-hover: #00492f;
+  --home-glass-edge: 1px solid #12352850;
+  --home-glass-control: #f7fffbeb;
+  --home-glass-selected: #00654224;
+  --home-shadow: radial-gradient(ellipse closest-side, #122c224f, transparent);
+  --home-ring: 2px solid var(--home-mint);
+}
+
+.rx-home-hero:not(.dark *) .rx-workshop-reflection {
+  --workshop-gloss: .9;
+  --workshop-compact-gloss: var(--workshop-gloss);
+}
+
+/* Local tint behind the mobile charger follows the active hero palette. */
+.rx-home-hero {
+  --workshop-charger-gradient: radial-gradient(ellipse 48% 55% at 54% 43%,
+    hsl(var(--workshop-tint) / .82), hsl(var(--workshop-tint) / .58) 52%, transparent 100%);
+  --workshop-charger-opacity: 1;
+}
+
+.dark .rx-home-hero {
+  --workshop-charger-opacity: .72;
+}
+
+.rx-home-hero {
+  --approval-halo: 0 0 0 6px rgb(73 245 171 / .34), 0 0 28px 4px rgb(73 245 171 / .84);
+
+}
+
+.rx-home-hero:not(.dark *) {
+  --approval-halo: 0 0 0 6px rgb(0 124 74 / .32), 0 0 26px 4px rgb(0 160 92 / .74);
+}
+
+:root {
+  --home-breathe-cycle: 1.8s;
+  --home-call-rest: #003e2b;
+  --home-call-peak: #007044;
+  --home-call-halo: 0 0 3px rgb(0 236 130 / .68),
+    0 0 8px rgb(0 222 125 / .76), 0 0 14px rgb(0 201 117 / .48);
+}
+
+.dark {
+  --home-call-rest: #f5fffa;
+  --home-call-peak: #52ffb0;
+  --home-call-halo: 0 0 3px rgb(0 255 145 / .94),
+    0 0 8px rgb(0 255 145 / .88), 0 0 16px rgb(0 255 145 / .72);
 }
