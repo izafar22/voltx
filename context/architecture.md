@@ -232,3 +232,6 @@ original/derivative hashes and attribution are in the existing visual-storytelli
 manifest. Requirements/design/tasks/validation stay in the existing Nexon spec.
 No backend, route, request/tracking, CMS or deployment-configuration change. Existing
 eight-route staging prerequisite was already activated for PR110 (PR111 handoff).
+
+## Admin repair email
+Guest and signed-in creation can embed a private admin_email queue entry on insert. A separate worker sends only to the fixed RushX mailbox. The API needs no Gmail credential. See [activation and recovery](../specs/admin-repair-email/design.md).
