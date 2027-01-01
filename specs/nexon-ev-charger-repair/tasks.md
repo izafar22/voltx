@@ -57,3 +57,9 @@ Review remediation: both local-master/rebuild and caption-only viewport findings
 verified and fixed. Offline encoder succeeded for13 assets; master-hash228-unit,
 Nexon20-browser and artifact21 checks/build passed. New full CI required; no
 merge/deployment performed.
+
+## Nexon charger guide preview
+
+- [x] Prepare a Nexon-only search and page preview.
+- [x] Owner approved the Nexon preview for PR review. Local build, 20 browser tests and 9 HTML artifact tests passed.
+- [ ] Confirm CI, review and staging before any separately authorised production release.
