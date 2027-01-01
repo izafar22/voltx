@@ -5,15 +5,37 @@ const models = [
   ['punch', 'Tata Punch EV', 'public charging'],
   ['mg-windsor', 'MG Windsor EV', 'i-SMART'],
 ];
+test.beforeEach(async ({page}) => {
+  await page.route('**/*', route => {
+    const url = new URL(route.request().url());
+    if (url.origin !== 'http://127.0.0.1:3100') return route.abort();
+    if (url.pathname === '/api/auth/me') return route.fulfill({status:401,json:{}});
+    return route.continue();
+  });
+});
+
 for (const [slug, name, detail] of models) {
   const path = '/' + slug + '-ev-charger-repair';
-  test(name + ' guide, schema and enquiry links', async ({page}) => {
-    await page.route('**/*', r => {
-      const url = new URL(r.request().url());
-      if (url.origin !== 'http://127.0.0.1:3100') return r.abort();
-      if (url.pathname === '/api/auth/me') return r.fulfill({status:401,json:{}});
-      return r.continue();
+  for (const theme of ['light', 'dark']) {
+    test(name + ' layout / ' + theme, async ({page}) => {
+      await page.addInitScript(value => localStorage.setItem('rushx-theme', value), theme);
+      await page.goto(path);
+      const hero = page.locator('.rx-vehicle .rx-story-hero');
+      await hero.locator('figure img').evaluate(img => img.decode());
+      await page.evaluate(() => document.fonts.ready);
+      expect(await page.evaluate(() => document.documentElement.classList.contains('dark'))).toBe(theme === 'dark');
+      const heading = await hero.locator('h1').boundingBox();
+      const visual = await hero.locator('.rx-nexon-charging-visual').boundingBox();
+      const question = await hero.locator('.rx-nexon-question').boundingBox();
+      if (page.viewportSize().width <= 760) {
+        expect(visual.y).toBeGreaterThanOrEqual(heading.y + heading.height);
+        expect(question.y).toBeGreaterThanOrEqual(visual.y + visual.height);
+      } else {
+        expect(visual.x).toBeGreaterThanOrEqual(heading.x + heading.width);
+      }
     });
+  }
+  test(name + ' guide, schema and enquiry links', async ({page}) => {
     await page.goto(path + '?utm_source=synthetic&email=private');
     await expect(page.locator('h1')).toHaveText(name + ' Charger Repair in Delhi NCR');
     await expect(page.locator('#symptoms')).toContainText(detail);

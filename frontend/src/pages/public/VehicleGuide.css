@@ -60,3 +60,18 @@
 @media (max-width: 760px) {
   .rx-vehicle .rx-story-image figcaption { padding-inline-end: 4rem; }
 }
+
+/* Keep the animated figure between the model heading and repair question on phones. */
+@media (max-width: 760px) {
+  .rx-vehicle .rx-story-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .rx-vehicle .rx-story-hero > div:first-child { display: contents; }
+  .rx-vehicle .rx-story-hero h1 { margin: 12px 0 18px; }
+  .rx-vehicle .rx-story-hero > .rx-nexon-charging-visual { order: 1; }
+  .rx-vehicle .rx-story-hero h1 ~ * { order: 2; }
+  .rx-vehicle .rx-story-hero .rx-nexon-question { margin-top: 14px; }
+}
