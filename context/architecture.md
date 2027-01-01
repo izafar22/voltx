@@ -222,7 +222,7 @@ Canonical scope, evidence and rollout: `specs/nexon-ev-charger-repair/`.
 
 ## Approved Nexon charging-image amendment (2026-12-21, feature branch)
 
-NexonChargingVisual composes StoryImage and canonical Logo with an owner-selected
+ChargingVisual (originally NexonChargingVisual) composes StoryImage and canonical Logo with an owner-selected
 Tata-supplied image, responsive local WebP derivatives and a decorative cable SVG.
 Its image-space geometry is recorded as a reviewed exception; layout/palette/motion
 roles use canonical tokens. CSS animation is initially paused in server/first-client

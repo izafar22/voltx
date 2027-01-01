@@ -53,6 +53,7 @@ test('Nexon crawler HTML contains exact metadata, indexability and service graph
 
 test('vehicle guides expose model-specific content before hydration',()=>{
  const {JSDOM}=require('jsdom');
+ const questions = new Set();
  for(const [slug,name] of [['tiago','Tata Tiago EV'],['punch','Tata Punch EV'],['mg-windsor','MG Windsor EV']]){
   const route=slug+'-ev-charger-repair';
   const doc=new JSDOM(fs.readFileSync(path.join(root,route,'index.html'),'utf8')).window.document;
@@ -60,7 +61,14 @@ test('vehicle guides expose model-specific content before hydration',()=>{
   assert.equal(doc.querySelector('meta[name="robots"]').content,'index,follow');
   assert.equal(doc.querySelector('h1').textContent,name+' Charger Repair in Delhi NCR');
   assert.equal(doc.querySelectorAll('#equipment .rx-equipment-pair svg').length,2);
-  assert.ok(doc.querySelector('.rx-guide-example h3').textContent.toLowerCase().includes(slug.split('-').pop()));
+  const items = doc.querySelectorAll('.rx-vehicle details summary');
+  assert.equal(items.length, 5);
+  for (const item of items) {
+    assert.ok(!questions.has(item.textContent));
+    questions.add(item.textContent);
+  }
+  assert.ok(doc.querySelector('[data-story-asset="'+slug.replace('mg-', '')+'"] img'));
+  assert.equal(doc.querySelector('.rx-nexon-charging-visual').dataset.flowActive,'false');
   const graph=JSON.parse(doc.querySelector('[data-vehicle-schema]').textContent)['@graph'];
   assert.equal(graph[1].url,'https://evchargerrepair.in/'+route);
   assert.equal(graph[1].provider['@id'],graph[0]['@id']);

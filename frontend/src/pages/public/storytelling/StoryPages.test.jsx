@@ -135,7 +135,7 @@ test("every approved runtime asset matches its review manifest, is local WebP, a
       "utf8",
     ),
   );
-  expect(manifest.assets).toHaveLength(13);
+  expect(manifest.assets).toHaveLength(16);
   for (const asset of manifest.assets) {
     expect(typeof asset.master).toBe("string");
     const master = fs.readFileSync(path.join(process.cwd(), "..", asset.master));

@@ -25,6 +25,19 @@ for (const [slug, name, detail] of models) {
     await expect(page.locator('.rx-vehicle a[href*="wa.me"]').first()).not.toHaveAttribute('href',/synthetic|private/);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
     expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()).violations.map(v=>v.id)).toEqual([]);
+    const hero = page.locator('.rx-nexon-charging-visual');
+    await hero.scrollIntoViewIfNeeded();
+    await hero.locator('figure img').evaluate(img => img.decode());
+    await expect(hero.locator('[data-testid="logo"]')).toBeVisible();
+    const pulse = hero.locator('.rx-wire-core');
+    const led = hero.locator('.rx-charge-led');
+    for (const el of [led, pulse]) await expect(el).toHaveCSS('animation-play-state','running');
+    await hero.getByRole('button',{name:'Pause charging animation'}).click();
+    for (const el of [led, pulse]) await expect(el).toHaveCSS('animation-play-state','paused');
+    await hero.getByRole('button',{name:'Play charging animation'}).click();
+    await page.emulateMedia({ reducedMotion:'reduce' });
+    for (const el of [led, pulse]) await expect(el).toHaveCSS('animation-name','none');
+    await expect(hero.getByRole('button')).toBeHidden();
     for(const parent of ['/','/services']) {
       await page.goto(parent);
       await expect(page.locator('main a[href="'+path+'"]')).toBeVisible();

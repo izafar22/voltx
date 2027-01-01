@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowUpRight, Check, PlugZap, ShieldCheck, Truck, MessageCircle } from 'lucide-react';
 import { FAQ } from '../../components/patterns/RepairPatterns';
 import { WHATSAPP_CHAT_URL } from '../../components/WhatsAppChatLink';
-import { NexonChargingVisual } from './NexonChargingVisual';
+import { ChargingVisual } from './ChargingVisual';
 import { LifecycleRing } from './storytelling/LifecycleRing';
 import { RepairLink } from './storytelling/StoryPages';
 import { useRepairCampaignDestination } from '../../lib/repairCampaign';
@@ -47,7 +47,7 @@ export default function NexonChargerRepair() {
         <p>Find out whether your Nexon EV charger can be repaired before you buy a new one. RushX checks portable chargers and home wall boxes, explains the fault and gives you an estimate.</p>
         {actions}<p className="text-sm">No account needed to send an enquiry. RushX is an independent repair service, not an authorised Tata Motors service centre.</p>
       </div>
-      <NexonChargingVisual />
+      <ChargingVisual />
     </section>
     <nav className="rx-nexon-guide" aria-label="Nexon charger guide">
       <a href="#nexon-types">Identify your charger ↓</a>

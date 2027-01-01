@@ -24,10 +24,39 @@
   margin-block: 1.5rem;
 }
 .rx-equipment-pair svg { color: hsl(var(--brand-foreground)); margin-bottom: 1rem; }
-.rx-guide-example {
-  border-inline-start: 3px solid hsl(var(--brand-foreground));
-  padding-inline-start: 1.25rem;
-  margin-block: 2rem;
-  max-width: 70ch;
+.rx-vehicle .rx-nexon-photo-brand {
+  background: #061013e8;
+  padding: 5px 10px;
+  border-radius: 10px;
+  color: white;
 }
-.rx-guide-example h3 { margin-block: .6rem; font-size: 1.35rem; font-weight: 600; }
+.rx-vehicle .rx-nexon-photo-brand img { width: 24px; height: 24px; }
+.rx-wire {
+  fill: none;
+  stroke: #00ef95;
+  stroke-width: .32%;
+  stroke-linecap: round;
+  stroke-dasharray: 86 1029;
+  filter: drop-shadow(0 0 5px #00ff96);
+  animation: rx-wire-flow 3.2s linear infinite paused;
+}
+.rx-wire-core {
+  stroke: #dbfff7;
+  stroke-width: .16%;
+  stroke-dasharray: 32 1083;
+  animation-delay: -.155s;
+}
+.rx-charge-led {
+  fill: #e2ffef;
+  filter: drop-shadow(0 0 5px #00ff83) drop-shadow(0 0 10px #00ff83);
+  animation: rx-led-glow 1.6s ease-in-out infinite paused;
+}
+[data-flow-active="true"] :is(.rx-wire, .rx-charge-led) { animation-play-state: running; }
+@keyframes rx-wire-flow { from { stroke-dashoffset: 115; } to { stroke-dashoffset: -1000; } }
+@keyframes rx-led-glow { 0%, 100% { opacity: .12; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .rx-wire, .rx-charge-led { display: none; animation: none; }
+}
+@media (max-width: 760px) {
+  .rx-vehicle .rx-story-image figcaption { padding-inline-end: 4rem; }
+}

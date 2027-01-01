@@ -8,3 +8,9 @@
 Local validation passed on the feature branch with a production build and public HTML generation, 233 frontend unit tests, 32 browser checks, 22 HTML checks, 37 targeted backend tests and 8 simulated staging deployment tests. No live rollout.
 
 After integrating #117, added equipment sketches and labelled hypothetical examples. Production build, 10 static HTML tests and 32 browser checks passed locally. Owner technical review pending.
+
+## Integrated visual and editorial review
+- [x] Replace generic equipment illustrations with approved responsive scenes, cable motion and LED overlays. See docs/visual-storytelling/asset-manifest.json for provenance.
+- [x] Replace repetitive examples and shared FAQs with 15 unique questions. Updated Tata references (Tiago p. 33, Punch p. 24) after finding two broken PDF links. MG card advice conditional on installation.
+- [x] Local production build, Storybook, 233 unit tests, 22 public HTML tests, 32 browser checks across 320/375/768/1280 px. Reviewed light mobile and dark desktop previews and adjusted mobile caption clearance.
+- [ ] Owner review before merge. Confirm Tiago image publication rights. No live rollout.
