@@ -1,0 +1,19 @@
+.rx-vehicle-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+  padding-block: var(--space-4);
+  border-block-start: 1px solid hsl(var(--border));
+}
+.rx-vehicle-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-min-height);
+  color: hsl(var(--brand-foreground));
+  font-weight: 600;
+}
+.rx-vehicle-links a:hover { text-decoration: underline; }
+.rx-vehicle section[id] { scroll-margin-top: 6rem; }
+@media (min-width: 1000px) {
+  .rx-vehicle .rx-nexon-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

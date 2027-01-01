@@ -1,3 +1,4 @@
+import { vehicleGuides } from "./vehicleGuides";
 export const publicPageMeta = {
   "/nexon-ev-charger-repair": [
     "Nexon EV Charger Repair in Delhi NCR",
@@ -7,6 +8,7 @@ export const publicPageMeta = {
     "Transparent EV charger repair in Delhi NCR",
     "RushX assesses your EV charger, explains the findings and quotation, and seeks approval before repair—with clear progress updates throughout the repair lifecycle.",
   ],
+  ...Object.fromEntries(vehicleGuides.map(g => [g.path, [g.name + " Charger – Repair & Diagnosis", g.description]])),
   "/services": [
     "Transparent EV charger repair in Delhi NCR",
     "Charger repair for electric scooters, e-rickshaws and cars in Delhi NCR. Inspection, repair approval and free pickup arranged with RushX.",
@@ -33,4 +35,4 @@ export const publicPageMeta = {
   ],
 };
 
-export const publicPageRobots = { "/nexon-ev-charger-repair": "index,follow" };
+export const publicPageRobots = { ...Object.fromEntries(vehicleGuides.map(g => [g.path, "index,follow"])), "/nexon-ev-charger-repair": "index,follow" };

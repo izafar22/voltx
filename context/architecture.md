@@ -203,6 +203,10 @@ Specs and verification: `specs/guest-repair-enquiries/`. This paragraph describe
 source implementation; merge/staging evidence must be checked in its tasks.md.
 
 
+## Vehicle charger guides
+
+VehicleGuide renders model data from vehicleGuides.js with shared charger schema and guest enquiry links. Keep the SPA routes, public HTML manifest, staging validator and Studio discovery routes aligned. The 11-route build retains validator support for rollback to 8 or 7 routes. See specs/ev-model-charger-guides/.
+
 ## Nexon charger landing (2026-12-21, implementation branch)
 
 `/nexon-ev-charger-repair` composes PublicPage, StoryImage, LifecycleRing, FAQ and

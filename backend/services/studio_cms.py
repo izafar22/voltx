@@ -54,12 +54,12 @@ LLMS_BUDGET = 10.0        # llms.txt waits this long for Studio in total, then a
 # The React app's own routes (frontend/src/App.js). They keep answering 200 with index.html.
 # tests/test_studio_cms.py fails when App.js gains a route that is not covered here.
 SPA_EXACT = frozenset({"/", "/login", "/services", "/about", "/how-it-works", "/faq",
-                       "/privacy-policy", "/data-deletion", "/nexon-ev-charger-repair",
+                       "/privacy-policy", "/data-deletion", "/nexon-ev-charger-repair", "/tiago-ev-charger-repair", "/punch-ev-charger-repair", "/mg-windsor-ev-charger-repair",
                        "/app", "/repairs", "/owner", "/admin"})
 SPA_PREFIXES = ("/app/", "/repairs/")
 # Public pages of the React app listed in the sitemap.
 SITEMAP_STATIC = ("/", "/services", "/how-it-works", "/about", "/faq",
-                  "/privacy-policy", "/data-deletion", "/nexon-ev-charger-repair")
+                  "/privacy-policy", "/data-deletion", "/nexon-ev-charger-repair", "/tiago-ev-charger-repair", "/punch-ev-charger-repair", "/mg-windsor-ev-charger-repair")
 
 
 @dataclass
@@ -445,6 +445,9 @@ LLMS_MAX_POSTS = 500
 LLMS_MAX_PAGES = 50
 # The public React pages (frontend/src/pages/public), described from their own copy.
 LLMS_SITE_PAGES = (
+    ("/tiago-ev-charger-repair", "Tata Tiago EV charger repair", "Portable cable fault indicators and charger assessment in Delhi NCR"),
+    ("/punch-ev-charger-repair", "Tata Punch EV charger repair", "Home AC wall box assessment and repair options in Delhi NCR"),
+    ("/mg-windsor-ev-charger-repair", "MG Windsor EV charger repair", "Scheduled charging and external charger fault assessment in Delhi NCR"),
     ("/nexon-ev-charger-repair", "Nexon EV charger repair", "Independent assessment of compatible portable and home chargers in Delhi NCR"),
     ("/", "Home", "What RushX repairs and how to start a repair enquiry"),
     ("/services", "Services", "PCB and control boards, AC chargers, DC fast chargers, power supplies and electronics"),

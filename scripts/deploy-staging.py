@@ -58,7 +58,10 @@ def unpack(archive, destination):
 
 LEGACY_PUBLIC_HTML_ROUTES = ("/", "/services", "/about", "/how-it-works", "/faq",
                       "/privacy-policy", "/data-deletion")
-PUBLIC_HTML_ROUTES = LEGACY_PUBLIC_HTML_ROUTES + ("/nexon-ev-charger-repair",)
+NEXON_PUBLIC_HTML_ROUTES = LEGACY_PUBLIC_HTML_ROUTES + ("/nexon-ev-charger-repair",)
+PUBLIC_HTML_ROUTES = NEXON_PUBLIC_HTML_ROUTES + (
+    "/tiago-ev-charger-repair", "/punch-ev-charger-repair", "/mg-windsor-ev-charger-repair",
+)
 
 
 def validate_public_html(frontend, metadata, sha, required=False):
@@ -81,7 +84,7 @@ def validate_public_html(frontend, metadata, sha, required=False):
     if (manifest.get("format") != 1 or manifest.get("kind") != "public-html-candidate"
             or manifest.get("sourceSha") != sha or manifest.get("dirty") is not False
             or sorted(manifest.get("routes", [])) not in
-                [sorted(PUBLIC_HTML_ROUTES), sorted(LEGACY_PUBLIC_HTML_ROUTES)]):
+                [sorted(PUBLIC_HTML_ROUTES), sorted(NEXON_PUBLIC_HTML_ROUTES), sorted(LEGACY_PUBLIC_HTML_ROUTES)]):
         raise RuntimeError("Public HTML source/route mismatch")
     expected = manifest.get("files")
     if not isinstance(expected, dict):

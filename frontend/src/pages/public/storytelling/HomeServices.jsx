@@ -1,3 +1,4 @@
+import { vehicleGuides } from "../vehicleGuides";
 import { ArrowRight, ArrowUpRight, CarFront } from "lucide-react";
 import { Link } from "react-router-dom";
 import { TechnicalIllustration } from "../../../components/illustrations/TechnicalIllustration";
@@ -57,6 +58,9 @@ export function HomeServices() {
           View Nexon guide <ArrowRight aria-hidden="true" />
         </span>
       </Link>
+      <nav className="rx-vehicle-links" aria-label="More EV charger guides">
+        {vehicleGuides.map(g => <Link key={g.path} to={g.path}>{g.name} charger repair <ArrowUpRight size={15} aria-hidden="true" /></Link>)}
+      </nav>
     </section>
   );
 }

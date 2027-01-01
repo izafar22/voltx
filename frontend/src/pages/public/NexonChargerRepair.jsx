@@ -1,3 +1,4 @@
+import { chargerSchema } from './chargerSchema';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Check, PlugZap, ShieldCheck, Truck, MessageCircle } from 'lucide-react';
 import { FAQ } from '../../components/patterns/RepairPatterns';
@@ -9,7 +10,6 @@ import { useRepairCampaignDestination } from '../../lib/repairCampaign';
 import './NexonChargerRepair.css';
 
 export const NEXON_PATH = '/nexon-ev-charger-repair';
-const origin = 'https://evchargerrepair.in';
 export const nexonFAQs = [
   ['Can a Tata Nexon EV charger be repaired?', 'Some compatible portable and home chargers can be repaired after professional assessment. Feasibility depends on the exact charger model, fault, condition, parts availability and safe testing. RushX is an independent service and cannot promise every Nexon variant or charger is repairable.'],
   ['Why is my Nexon EV charger not working?', 'A charging interruption or error indicator can relate to the charger, portable charging cable, connector, electrical supply, earthing, installation or vehicle. Indicator meanings differ by model. Symptoms alone do not identify the faulty component; use the manufacturer’s guidance and professional diagnosis rather than opening the equipment.'],
@@ -30,16 +30,7 @@ const problems = [
   ['Internal electronics faults', 'Where appropriate, diagnosis may consider the control board, power electronics and protection circuits. A suspected PCB fault is not a confirmed diagnosis.'],
 ];
 export function nexonStructuredData() {
-  const business = origin + '/#rushx';
-  return { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'LocalBusiness', '@id': business, name: 'RushX', url: origin + '/', telephone: '+918528077908',
-      description: 'Independent EV charger assessment and repair service in Delhi NCR. No manufacturer authorisation claimed.',
-      address: { '@type': 'PostalAddress', streetAddress: 'C-29/184, behind Zakir Nagar Post Office', addressLocality: 'New Delhi', addressRegion: 'Delhi', postalCode: '110025', addressCountry: 'IN' },
-      openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '08:00', closes: '22:00' }],
-      areaServed: ['Delhi', 'Noida', 'Greater Noida', 'Ghaziabad', 'Gurugram', 'Faridabad'].map(name => ({ '@type': 'City', name })) },
-    { '@type': 'Service', '@id': origin + NEXON_PATH + '#service', name: 'Tata Nexon EV compatible charger assessment and repair', serviceType: 'EV charger fault diagnosis and repair assessment', url: origin + NEXON_PATH, provider: { '@id': business }, areaServed: { '@type': 'AdministrativeArea', name: 'Delhi NCR' }, description: 'Assessment of compatible portable and home chargers; repair depends on diagnosis, parts availability and safe testing. Customer approval before paid repair.' },
-    { '@type': 'BreadcrumbList', itemListElement: [ ['Home', '/'], ['Services', '/services'], ['Nexon EV charger repair', NEXON_PATH] ].map(([name, path], index) => ({ '@type': 'ListItem', position: index + 1, name, item: origin + path })) },
-  ] };
+  return chargerSchema('Tata Nexon EV', NEXON_PATH, 'Nexon EV');
 }
 export default function NexonChargerRepair() {
   const repairTo = useRepairCampaignDestination();

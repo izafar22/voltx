@@ -11,7 +11,7 @@ function mutate(file,change,run,{rehash=false}={}) {
   try {fs.writeFileSync(filename,change(original.toString()));if(rehash){const m=JSON.parse(savedManifest);m.files[file]=sha256(fs.readFileSync(filename));fs.writeFileSync(manifestPath,JSON.stringify(m));}run();}
   finally {fs.writeFileSync(filename,original);fs.writeFileSync(manifestPath,savedManifest);}
 }
-test('complete local candidate validates',()=>assert.equal(validate(root).routes.length,8));
+test('complete local candidate validates',()=>assert.equal(validate(root).routes.length,11));
 test('local candidate cannot pass release approval',()=>assert.throws(()=>validate(root,{release:true}),/not an approved CI release/));
 test('rejects a different expected source SHA',()=>assert.throws(()=>validate(root,{expectedSha:'f'.repeat(40)}),/SHA mismatch/));
 test('rejects changed bundle bytes',()=>{
@@ -44,4 +44,18 @@ test('Nexon crawler HTML contains exact metadata, indexability and service graph
  assert.ok(doc.body.textContent.includes('Image: Tata Motors.'));
  assert.ok(doc.body.textContent.includes('Separately credited'));
  assert.ok(!doc.body.textContent.includes('Public-page imagery is AI-generated and fictional'));
+});
+
+test('vehicle guides expose model-specific content before hydration',()=>{
+ const {JSDOM}=require('jsdom');
+ for(const [slug,name] of [['tiago','Tata Tiago EV'],['punch','Tata Punch EV'],['mg-windsor','MG Windsor EV']]){
+  const route=slug+'-ev-charger-repair';
+  const doc=new JSDOM(fs.readFileSync(path.join(root,route,'index.html'),'utf8')).window.document;
+  assert.equal(doc.title,name+' Charger – Repair & Diagnosis | RushX');
+  assert.equal(doc.querySelector('meta[name="robots"]').content,'index,follow');
+  assert.equal(doc.querySelector('h1').textContent,name+' Charger Repair in Delhi NCR');
+  const graph=JSON.parse(doc.querySelector('[data-vehicle-schema]').textContent)['@graph'];
+  assert.equal(graph[1].url,'https://evchargerrepair.in/'+route);
+  assert.equal(graph[1].provider['@id'],graph[0]['@id']);
+ }
 });
