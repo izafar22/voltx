@@ -181,3 +181,7 @@ informational page role and natural /services and /how-it-works links. Preserve
 transactional city intent on /services; do not publish copied city variants.
 Current address wording in any publication must follow the owner's newest display
 decision, not the older EB03 review draft. Genuine case/images still deferred.
+
+## Vehicle guide review before publishing
+
+Use one canonical guide per vehicle. Identify a distinct owner question, verify equipment claims against current manufacturer references, and explain when a workshop, installer or vehicle service centre is appropriate. Compare the draft against existing guides. Keep common service terms consistent and concise, link to How It Works and remove repeated scenarios. Consolidate material if changing the model name is the only meaningful difference. Label illustrative visuals and distinguish documented repairs from hypothetical examples. Require owner technical review. See ../ev-model-charger-guides/ for the first group.

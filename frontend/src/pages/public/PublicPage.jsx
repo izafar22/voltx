@@ -21,6 +21,8 @@ import { FAQ } from "../../components/patterns/RepairPatterns";
 import { faqs } from "./content";
 import { DataDeletion, PrivacyPolicy } from "./PolicyPages";
 import "./PublicPage.css";
+import VehicleGuide from "./VehicleGuide";
+import { vehicleGuides } from "./vehicleGuides";
 import NexonChargerRepair, { NEXON_PATH } from "./NexonChargerRepair";
 import { useRepairCampaignDestination } from "../../lib/repairCampaign";
 import { publicPageMeta as meta, publicPageRobots } from "./metadata";
@@ -45,7 +47,8 @@ export default function PublicPage() {
   const { pathname: locationPathname, hash } = useLocation();
   const pathname = normalizePublicPath(locationPathname);
   const { user } = useAuth();
-  const repairTo = useRepairCampaignDestination(pathname === NEXON_PATH);
+  const guide = vehicleGuides.find(g => g.path === pathname);
+  const repairTo = useRepairCampaignDestination(pathname === NEXON_PATH || Boolean(guide));
   const [open, setOpen] = useState(false);
   const main = useRef(null);
   const previous = useRef(pathname);
@@ -152,6 +155,7 @@ export default function PublicPage() {
       </header>
       <main id="public-main" tabIndex={-1} ref={main}>
         {pathname === "/" && <HomeStory />}
+        {guide && <VehicleGuide key={pathname} guide={guide} repairTo={repairTo} />}
         {pathname === NEXON_PATH && <NexonChargerRepair />}
         {pathname === "/services" && <ServicesStory />}
         {pathname === "/how-it-works" && <JourneyStory />}

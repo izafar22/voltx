@@ -129,6 +129,13 @@ class StagingDeployTests(unittest.TestCase):
             component = frontend / "public-html"
             file = component / "public-html-manifest.json"
             manifest = json.loads(file.read_text())
+            for route in set(deploy.PUBLIC_HTML_ROUTES) - set(deploy.NEXON_PUBLIC_HTML_ROUTES):
+                name = route.lstrip("/") + "/index.html"
+                manifest["files"].pop(name)
+                (component / name).unlink()
+            manifest["routes"] = deploy.NEXON_PUBLIC_HTML_ROUTES
+            file.write_text(json.dumps(manifest))
+            self.assertTrue(deploy.validate_public_html(frontend, {"public_html": contract}, sha, required=True))
             manifest["routes"] = deploy.LEGACY_PUBLIC_HTML_ROUTES
             name = "nexon-ev-charger-repair/index.html"
             manifest["files"].pop(name)

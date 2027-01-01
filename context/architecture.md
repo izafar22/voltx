@@ -203,6 +203,10 @@ Specs and verification: `specs/guest-repair-enquiries/`. This paragraph describe
 source implementation; merge/staging evidence must be checked in its tasks.md.
 
 
+## Vehicle charger guides
+
+VehicleGuide renders model data from vehicleGuides.js with shared charger schema and guest enquiry links. Keep the SPA routes, public HTML manifest, staging validator and Studio discovery routes aligned. The 11-route build retains validator support for rollback to 8 or 7 routes. See specs/ev-model-charger-guides/.
+
 ## Nexon charger landing (2026-12-21, implementation branch)
 
 `/nexon-ev-charger-repair` composes PublicPage, StoryImage, LifecycleRing, FAQ and
@@ -218,7 +222,7 @@ Canonical scope, evidence and rollout: `specs/nexon-ev-charger-repair/`.
 
 ## Approved Nexon charging-image amendment (2026-12-21, feature branch)
 
-NexonChargingVisual composes StoryImage and canonical Logo with an owner-selected
+ChargingVisual (originally NexonChargingVisual) composes StoryImage and canonical Logo with an owner-selected
 Tata-supplied image, responsive local WebP derivatives and a decorative cable SVG.
 Its image-space geometry is recorded as a reviewed exception; layout/palette/motion
 roles use canonical tokens. CSS animation is initially paused in server/first-client

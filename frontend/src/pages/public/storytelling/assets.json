@@ -347,5 +347,92 @@
         "sha256": "4d9292989117779cca769d621b364f7de93f23f4070ce0f36ff37bd00e418b40"
       }
     ]
+  },
+  "tiago": {
+    "file": "tiago-ev-charging",
+    "alt": "Tata Tiago EV plugged into a home wall charger at the rear side charging port.",
+    "width": 1024,
+    "height": 563,
+    "outputs": [
+      {
+        "src": "/assets/visual-storytelling/tiago-ev-charging-320.webp",
+        "width": 320,
+        "height": 176,
+        "bytes": 10540,
+        "sha256": "0032120cdea5e06f2dcfa15f3ab9171136abf09141313e1aeb479d7f7fe49f8c"
+      },
+      {
+        "src": "/assets/visual-storytelling/tiago-ev-charging-640.webp",
+        "width": 640,
+        "height": 352,
+        "bytes": 34814,
+        "sha256": "7b4b1fda616eb3b027cf611ee0b59180dee67e5c3afdd92482f6f91831ee6b36"
+      },
+      {
+        "src": "/assets/visual-storytelling/tiago-ev-charging-1024.webp",
+        "width": 1024,
+        "height": 563,
+        "bytes": 83668,
+        "sha256": "681e1d0678f74429e88c1e962dc0ca8a9c7bf5c9b75532314a9f765a01e3a97c"
+      }
+    ]
+  },
+  "punch": {
+    "file": "punch-ev-charging",
+    "alt": "Tata Punch EV plugged into a home wall charger at the front centre charging port.",
+    "width": 1691,
+    "height": 930,
+    "outputs": [
+      {
+        "src": "/assets/visual-storytelling/punch-ev-charging-320.webp",
+        "width": 320,
+        "height": 176,
+        "bytes": 9734,
+        "sha256": "e84604b344b96e065c72cf27bcf117b345ac814f54a5fa723236fcd50aa1052d"
+      },
+      {
+        "src": "/assets/visual-storytelling/punch-ev-charging-640.webp",
+        "width": 640,
+        "height": 352,
+        "bytes": 29906,
+        "sha256": "a63cea74cbfebdb94e8165e8a3e8c59cfa1d85bd78486046b48e6a707e16a05a"
+      },
+      {
+        "src": "/assets/visual-storytelling/punch-ev-charging-1280.webp",
+        "width": 1280,
+        "height": 704,
+        "bytes": 111084,
+        "sha256": "1fef2b39388fa6051029166929e1d52abc2022920c6be4cc580c189bdff94934"
+      }
+    ]
+  },
+  "windsor": {
+    "file": "windsor-ev-charging",
+    "alt": "MG Windsor EV plugged into a home wall charger at the front side charging port.",
+    "width": 1692,
+    "height": 930,
+    "outputs": [
+      {
+        "src": "/assets/visual-storytelling/windsor-ev-charging-320.webp",
+        "width": 320,
+        "height": 176,
+        "bytes": 10140,
+        "sha256": "41ec793de76bcbc6e3e07bba2634d23ecc0165e81bcd609b125fe764f11d5ec1"
+      },
+      {
+        "src": "/assets/visual-storytelling/windsor-ev-charging-640.webp",
+        "width": 640,
+        "height": 352,
+        "bytes": 31554,
+        "sha256": "3590b6e17f07b9b7fb9c63329f25d8c97b5eb1e5f16653319b379440f7588135"
+      },
+      {
+        "src": "/assets/visual-storytelling/windsor-ev-charging-1280.webp",
+        "width": 1280,
+        "height": 704,
+        "bytes": 111296,
+        "sha256": "3144b91a9a7a3aa1d08aa6ffd4804831141bb6ec6dc369942816557f3af969a0"
+      }
+    ]
   }
 }

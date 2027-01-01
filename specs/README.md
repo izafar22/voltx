@@ -23,6 +23,7 @@ Finalize requirements first, then review the design where needed, then prepare a
 | Privacy and data deletion (design/task review) | [Requirements](privacy-and-data-deletion/requirements.md) | [Design proposal](privacy-and-data-deletion/design.md) | [Implementation tasks](privacy-and-data-deletion/tasks.md) |
 | Customer profile | [Requirements](customer-profile/requirements.md) | [Design](customer-profile/design.md) | [Tasks](customer-profile/tasks.md) |
 | Nexon EV charger repair landing | [Requirements](nexon-ev-charger-repair/requirements.md) | [Design](nexon-ev-charger-repair/design.md) | [Tasks and evidence](nexon-ev-charger-repair/tasks.md) |
+| EV model charger guides | [Requirements](ev-model-charger-guides/requirements.md) | [Design](ev-model-charger-guides/design.md) | [Tasks](ev-model-charger-guides/tasks.md) |
 | Guest repair enquiries | [Requirements](guest-repair-enquiries/requirements.md) | [Design](guest-repair-enquiries/design.md) | [Tasks and evidence](guest-repair-enquiries/tasks.md) |
 
 Earlier specifications and operational references in `docs/` retain their existing locations until deliberately reorganized. New specs follow this structure.

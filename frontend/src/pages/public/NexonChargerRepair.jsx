@@ -1,15 +1,15 @@
+import { chargerSchema } from './chargerSchema';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Check, PlugZap, ShieldCheck, Truck, MessageCircle } from 'lucide-react';
 import { FAQ } from '../../components/patterns/RepairPatterns';
 import { WHATSAPP_CHAT_URL } from '../../components/WhatsAppChatLink';
-import { NexonChargingVisual } from './NexonChargingVisual';
+import { ChargingVisual } from './ChargingVisual';
 import { LifecycleRing } from './storytelling/LifecycleRing';
 import { RepairLink } from './storytelling/StoryPages';
 import { useRepairCampaignDestination } from '../../lib/repairCampaign';
 import './NexonChargerRepair.css';
 
 export const NEXON_PATH = '/nexon-ev-charger-repair';
-const origin = 'https://evchargerrepair.in';
 export const nexonFAQs = [
   ['What affects the price of a replacement Tata Nexon EV charger?', 'A portable charging cable and a fixed AC wall box are different purchases. Ask your dealer or installer for a current quote for your exact model, power rating and installation needs. RushX can provide a repair estimate after diagnosis so you can compare the two.'],
   ['Can a Tata Nexon EV charger be repaired?', 'Some compatible portable and home chargers can be repaired after professional assessment. Feasibility depends on the exact charger model, fault, condition, parts availability and safe testing. RushX is an independent service and cannot promise every Nexon variant or charger is repairable.'],
@@ -31,16 +31,7 @@ const problems = [
   ['Internal electronics faults', 'Where appropriate, diagnosis may consider the control board, power electronics and protection circuits. A suspected PCB fault is not a confirmed diagnosis.'],
 ];
 export function nexonStructuredData() {
-  const business = origin + '/#rushx';
-  return { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'LocalBusiness', '@id': business, name: 'RushX', url: origin + '/', telephone: '+918528077908',
-      description: 'Independent EV charger assessment and repair service in Delhi NCR. No manufacturer authorisation claimed.',
-      address: { '@type': 'PostalAddress', streetAddress: 'C-29/184, behind Zakir Nagar Post Office', addressLocality: 'New Delhi', addressRegion: 'Delhi', postalCode: '110025', addressCountry: 'IN' },
-      openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '08:00', closes: '22:00' }],
-      areaServed: ['Delhi', 'Noida', 'Greater Noida', 'Ghaziabad', 'Gurugram', 'Faridabad'].map(name => ({ '@type': 'City', name })) },
-    { '@type': 'Service', '@id': origin + NEXON_PATH + '#service', name: 'Tata Nexon EV compatible charger assessment and repair', serviceType: 'EV charger fault diagnosis and repair assessment', url: origin + NEXON_PATH, provider: { '@id': business }, areaServed: { '@type': 'AdministrativeArea', name: 'Delhi NCR' }, description: 'Assessment of compatible portable and home chargers; repair depends on diagnosis, parts availability and safe testing. Customer approval before paid repair.' },
-    { '@type': 'BreadcrumbList', itemListElement: [ ['Home', '/'], ['Services', '/services'], ['Nexon EV charger repair', NEXON_PATH] ].map(([name, path], index) => ({ '@type': 'ListItem', position: index + 1, name, item: origin + path })) },
-  ] };
+  return chargerSchema('Tata Nexon EV', NEXON_PATH, 'Nexon EV');
 }
 export default function NexonChargerRepair() {
   const repairTo = useRepairCampaignDestination();
@@ -56,7 +47,7 @@ export default function NexonChargerRepair() {
         <p>Find out whether your Nexon EV charger can be repaired before you buy a new one. RushX checks portable chargers and home wall boxes, explains the fault and gives you an estimate.</p>
         {actions}<p className="text-sm">No account needed to send an enquiry. RushX is an independent repair service, not an authorised Tata Motors service centre.</p>
       </div>
-      <NexonChargingVisual />
+      <ChargingVisual />
     </section>
     <nav className="rx-nexon-guide" aria-label="Nexon charger guide">
       <a href="#nexon-types">Identify your charger ↓</a>

@@ -1,0 +1,3 @@
+# Vehicle charger guides
+
+The owner approved Nexon first and requested similar pages for other cars. The proposed first group is Tiago EV, Punch EV and MG Windsor EV. Keep one canonical page per model, a distinct identification guide, manufacturer reference, symptoms, repair decision, warranty advice, free Delhi NCR pickup terms and guest/WhatsApp links. Use the approved Tiago image and approved Punch and Windsor AI illustrations with RushX branding, animated charging cables, breathing indicators and motion controls. Provide five distinct FAQs per model. Focus on Tiago portable equipment, Punch home charging interruptions and Windsor timing or access issues. Owner technical and visual review precedes release.

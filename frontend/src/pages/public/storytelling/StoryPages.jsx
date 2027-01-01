@@ -1,3 +1,4 @@
+import { vehicleGuides } from "../vehicleGuides";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, Check, Zap } from "lucide-react";
@@ -130,6 +131,7 @@ export function ServicesStory() {
       </Intro>
       <nav className="rx-service-jumps" aria-label="Service categories">
         <Link to="/nexon-ev-charger-repair">Nexon EV charger repair <ArrowUpRight size={15} aria-hidden="true" /></Link>
+        {vehicleGuides.map(g => <Link key={g.path} to={g.path}>{g.name} charger repair <ArrowUpRight size={15} aria-hidden="true" /></Link>)}
         {services.map((s) => (
           <a key={s.id} href={`#${s.id}`}>
             {s.name}
