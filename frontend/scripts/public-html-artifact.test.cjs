@@ -59,6 +59,8 @@ test('vehicle guides expose model-specific content before hydration',()=>{
   assert.equal(doc.title,name+' Charger – Repair & Diagnosis | RushX');
   assert.equal(doc.querySelector('meta[name="robots"]').content,'index,follow');
   assert.equal(doc.querySelector('h1').textContent,name+' Charger Repair in Delhi NCR');
+  assert.equal(doc.querySelectorAll('#equipment .rx-equipment-pair svg').length,2);
+  assert.ok(doc.querySelector('.rx-guide-example h3').textContent.toLowerCase().includes(slug.split('-').pop()));
   const graph=JSON.parse(doc.querySelector('[data-vehicle-schema]').textContent)['@graph'];
   assert.equal(graph[1].url,'https://evchargerrepair.in/'+route);
   assert.equal(graph[1].provider['@id'],graph[0]['@id']);

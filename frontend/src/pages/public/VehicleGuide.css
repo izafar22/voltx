@@ -17,3 +17,17 @@
 @media (min-width: 1000px) {
   .rx-vehicle .rx-nexon-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+.rx-equipment-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+.rx-equipment-pair svg { color: hsl(var(--brand-foreground)); margin-bottom: 1rem; }
+.rx-guide-example {
+  border-inline-start: 3px solid hsl(var(--brand-foreground));
+  padding-inline-start: 1.25rem;
+  margin-block: 2rem;
+  max-width: 70ch;
+}
+.rx-guide-example h3 { margin-block: .6rem; font-size: 1.35rem; font-weight: 600; }

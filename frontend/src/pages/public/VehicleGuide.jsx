@@ -8,6 +8,21 @@ import { RepairLink } from "./storytelling/StoryPages";
 import { chargerSchema } from "./chargerSchema";
 import "./VehicleGuide.css";
 
+function EquipmentSketch({ type }) {
+  return <svg aria-hidden="true" viewBox="0 0 112 80" width="112" height="80" fill="none"
+    stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+    {type === "portable" ? <>
+      <path d="M6 19h8m-8 7h8m0-11v15h7q8 0 8-8t-8-7zM29 22q9 0 9 10v9q0 9 9 9h4" />
+      <rect x="51" y="38" width="38" height="24" rx="7" />
+      <path d="M59 45h10m-10 6h4m26-1q13 0 13-12T90 26h-9m0-5v10H70l-9-6 5-9 8 5z" />
+    </> : <>
+      <path d="M25 7v66m4-54h6m-6 23h6M56 51v6c0 24 40 21 40-1V37m-5 0h10V22l-12-8-6 9 8 6z" />
+      <rect x="35" y="8" width="42" height="43" rx="9" />
+      <path d="M48 17h16m-7 7-6 9h9l-6 9" />
+    </>}
+  </svg>;
+}
+
 export default function VehicleGuide({ guide, repairTo }) {
   const { name, path, question, intro, asset, options, reference, source, focus, cases, cost, faq } = guide;
   const maker = name.startsWith("MG") ? "MG" : "Tata Motors";
@@ -45,6 +60,11 @@ export default function VehicleGuide({ guide, repairTo }) {
       <p className="rx-eyebrow">Charger guide</p>
       <h2>Which {name} charger do you have?</h2>
       <p>{options}</p>
+      <div className="rx-equipment-pair">{guide.equipment.map(([type, label, hint]) =>
+        <div className="rx-nexon-card" key={type}>
+          <EquipmentSketch type={type} />
+          <h3>{label}</h3><p>{hint}</p>
+        </div>)}</div>
       <a href={source} className="rx-text-link">{reference} <ArrowUpRight size={16} aria-hidden="true" /></a>
     </section>
     <section className="rx-nexon-section" id="symptoms">
@@ -53,6 +73,10 @@ export default function VehicleGuide({ guide, repairTo }) {
         <div key={title} className="rx-nexon-card">
           <span className="rx-eyebrow">0{i + 1}</span><h3>{title}</h3><p>{detail}</p>
         </div>)}</div>
+      <aside className="rx-guide-example">
+        <span className="rx-eyebrow">Example scenario</span>
+        <h3>{guide.example[0]}</h3><p>{guide.example[1]}</p>
+      </aside>
       <p>Use information you already have. Do not open, reconnect or handle damaged equipment. Leave fixed wiring and removal to a qualified professional.</p>
     </section>
     <section className="rx-nexon-section rx-nexon-decision" id="decision">
