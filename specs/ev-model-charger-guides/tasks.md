@@ -13,4 +13,5 @@ After integrating #117, added equipment sketches and labelled hypothetical examp
 - [x] Replace generic equipment illustrations with approved responsive scenes, cable motion and LED overlays. See docs/visual-storytelling/asset-manifest.json for provenance.
 - [x] Replace repetitive examples and shared FAQs with 15 unique questions. Updated Tata references (Tiago p. 33, Punch p. 24) after finding two broken PDF links. MG card advice conditional on installation.
 - [x] Local production build, Storybook, 233 unit tests, 22 public HTML tests, 32 browser checks across 320/375/768/1280 px. Reviewed light mobile and dark desktop previews and adjusted mobile caption clearance.
-- [ ] Owner review before merge. Confirm Tiago image publication rights. No live rollout.
+- [x] 2027-01-01: Owner approved the integrated preview and authorised merge subject to CI and review resolution. See [PR #118](https://github.com/izafar22/voltx/pull/118).
+- [ ] Verify staging after merge. Confirm Tiago image publication rights before production.

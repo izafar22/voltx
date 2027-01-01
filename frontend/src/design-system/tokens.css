@@ -52,6 +52,15 @@
   --control-min-height: 2.75rem;
   --motion-charging-cycle: 4s;
   --charging-flow-stroke: 3;
+  --charging-badge-background: #061013e8;
+  --charging-badge-text: white;
+  --charging-cable: #00ef95;
+  --charging-cable-core: #dbfff7;
+  --charging-cable-glow: drop-shadow(0 0 5px #00ff96);
+  --charging-led: #e2ffef;
+  --charging-led-glow: drop-shadow(0 0 5px #00ff83) drop-shadow(0 0 10px #00ff83);
+  --charging-flow-duration: 3.2s;
+  --charging-pulse-duration: 1.6s;
   --chart-1: 147 100% 39%;
   --chart-2: 219 100% 50%;
   --chart-3: 38 92% 50%;
