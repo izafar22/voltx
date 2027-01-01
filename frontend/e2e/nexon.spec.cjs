@@ -13,12 +13,12 @@ for(const theme of ['light','dark'])test(`Nexon content, accessible layout and m
  await page.addInitScript(t=>localStorage.setItem('rushx-theme',t),theme);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(route);
- await expect(page).toHaveTitle('Nexon EV Charger Repair in Delhi NCR | RushX');
+ await expect(page).toHaveTitle('Tata Nexon EV Charger – Repair & Diagnosis | RushX');
  await expect(page.locator('h1')).toHaveText('Tata Nexon EV Charger Repair in Delhi NCR');
  await expect(page.locator('h1')).toHaveCount(1);
  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://evchargerrepair.in'+route);
  await expect(page.locator('meta[name=robots]')).toHaveAttribute('content','index,follow');
- await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content','Nexon EV Charger Repair in Delhi NCR | RushX');
+ await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content','Tata Nexon EV Charger – Repair & Diagnosis | RushX');
  await expect(page.locator('#nexon-problems + p + .rx-nexon-grid > div')).toHaveCount(8);
  const schema=await page.locator('[data-nexon-schema]').textContent();
  const graph=JSON.parse(schema)['@graph'];

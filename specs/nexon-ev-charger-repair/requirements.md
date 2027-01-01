@@ -52,3 +52,7 @@ Promote existing lower-page text links to a Home service card and early Services
 category navigation; add a permanent footer link on public pages. Keep the main
 navigation labels, existing service anchors, page metadata and repair flow intact.
 Include in the pending image PR112; implementation approval, not merge/deploy approval.
+
+## Nexon charger guide preview
+
+Owner requested a local preview for broader Tata Nexon EV charger searches. For this preview, the replacement question and refreshed metadata supersede the original exact hero question and title/description. Preserve the H1, URL, independent service disclosure and enquiry paths.

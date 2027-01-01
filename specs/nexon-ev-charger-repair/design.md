@@ -69,3 +69,7 @@ not the wrapper containing caption/control. Keep the original JPEG as the review
 local `master` and encode through the existing quality84/no-upscale pipeline;
 manifest original and master checksums agree. This preserves the documented offline
 rebuild contract without a parallel encoder or changes to legacy delivery assets.
+
+## Nexon charger guide preview
+
+Use one canonical landing page with links to charger identification, symptoms and a cost comparison. Scope power ratings to the linked Tata Motors MR/LR brochure. Avoid universal compatibility or invented prices.
