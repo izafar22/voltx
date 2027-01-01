@@ -15,3 +15,8 @@ After integrating #117, added equipment sketches and labelled hypothetical examp
 - [x] Local production build, Storybook, 233 unit tests, 22 public HTML tests, 32 browser checks across 320/375/768/1280 px. Reviewed light mobile and dark desktop previews and adjusted mobile caption clearance.
 - [x] 2027-01-01: Owner approved the integrated preview and authorised merge subject to CI and review resolution. See [PR #118](https://github.com/izafar22/voltx/pull/118).
 - [ ] Verify staging after merge. Confirm Tiago image publication rights before production.
+
+## Mobile hero refinement
+- [x] PR #118 staging verified on release e6da2a1, run 839.
+- [x] Owner approved the Tiago, Punch and Windsor image immediately after the H1 through 760px in both themes. Desktop and Nexon excluded.
+- [x] Local build and 36 browser checks passed (320/375/768/1280). At 1440px with reduced motion, all six hero screenshots matched exactly with the new rules enabled and disabled. CSS changes visual order only. Keyboard users still reach enquiry links before the motion control.
