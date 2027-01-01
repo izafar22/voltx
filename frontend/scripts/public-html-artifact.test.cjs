@@ -29,8 +29,13 @@ test('rejects artifact symlinks',()=>{const link=path.join(root,'linked.html');t
 test('Nexon crawler HTML contains exact metadata, indexability and service graph',()=>{
  const {JSDOM}=require('jsdom');
  const doc=new JSDOM(fs.readFileSync(path.join(root,'nexon-ev-charger-repair/index.html'),'utf8')).window.document;
- assert.equal(doc.title,'Nexon EV Charger Repair in Delhi NCR | RushX');
+ assert.equal(doc.title,'Tata Nexon EV Charger – Repair & Diagnosis | RushX');
  assert.equal(doc.querySelector('h1').textContent,'Tata Nexon EV Charger Repair in Delhi NCR');
+ assert.match(doc.querySelector('meta[name="description"]').content,/Compare repair and replacement options/);
+ const links=doc.querySelectorAll('.rx-nexon-guide a');
+ assert.equal(links.length,3);
+ for(const link of links) assert.ok(doc.querySelector(link.hash));
+ assert.match(doc.body.textContent,/3\.3 kW and 7\.2 kW/);
  assert.equal(doc.querySelector('meta[name="robots"]').content,'index,follow');
  const graph=JSON.parse(doc.querySelector('[data-nexon-schema]').textContent)['@graph'];
  assert.deepEqual(graph.map(row=>row['@type']),['LocalBusiness','Service','BreadcrumbList']);
