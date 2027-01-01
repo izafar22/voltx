@@ -2,6 +2,7 @@ if __package__:
     from .services.whatsapp_service import Settings as WhatsAppSettings, consent_record, event_for, webhook_router, WebhookAccessLogFilter, WhatsAppService
     from .services.repair_facts import validate_transition_facts, calculated_estimate, estimate_facts, money, text_fact, exact_money_input, MONEY_FIELDS
     from .services.safety_indexes import initialize_safety_indexes
+    from .services.admin_email import queue_alert
     from .services.payment_repository import MongoPaymentRepository
     from .services.payment_config import public_payment_instructions
     from .services.whatsapp_service import payment_received_notification
@@ -15,6 +16,7 @@ else:
     from services.whatsapp_service import Settings as WhatsAppSettings, consent_record, event_for, webhook_router, WebhookAccessLogFilter, WhatsAppService
     from services.repair_facts import validate_transition_facts, calculated_estimate, estimate_facts, money, text_fact, exact_money_input, MONEY_FIELDS
     from services.safety_indexes import initialize_safety_indexes
+    from services.admin_email import queue_alert
     from services.payment_repository import MongoPaymentRepository
     from services.payment_config import public_payment_instructions
     from services.whatsapp_service import payment_received_notification
@@ -733,6 +735,7 @@ def repair_guard(r):
 def sanitize_repair(r, user):
     r = dict(r)
     r.pop("_id", None)
+    r.pop("admin_email", None)
     r.pop("whatsapp_outbox", None)
     r.pop("whatsapp_notification_intents", None)
     notification_preference = preference(r, user)
@@ -850,6 +853,7 @@ async def create_repair(body: RepairCreate, user=Depends(get_current_user), requ
     event = (await policy.event(r, "REQUESTED", event_id, customer=user) if settings.activation_id else
              event_for(r, "REQUESTED", event_id, settings, customer=user))
     r["whatsapp_outbox"] = [event] if event else []
+    queue_alert(r)
     if creation_key:
         r.update(creation_key=creation_key, creation_fingerprint=fingerprint)
     try:
@@ -894,7 +898,7 @@ async def list_repairs(scope: str = "mine", user=Depends(get_current_user), resp
         except (ValueError, TypeError, UnicodeError):
             raise HTTPException(400, "Invalid repair cursor") from None
         q = {"$and": [q, {"$or": [{"created_at": {"$lt": at}}, {"created_at": at, "id": {"$lt": rid}}]}]}
-    projection = {key: 0 for key in ("_id", "photos", "whatsapp_outbox", "whatsapp_notification_intents", "payment_records", "payment_events", "payment_evidence", "payment_receipt", "creation_key", "creation_fingerprint")}
+    projection = {key: 0 for key in ("_id", "photos", "admin_email", "whatsapp_outbox", "whatsapp_notification_intents", "payment_records", "payment_events", "payment_evidence", "payment_receipt", "creation_key", "creation_fingerprint")}
     docs = await db.repair_requests.find(q, projection).sort([("created_at", -1), ("id", -1)]).to_list(limit + 1)
     if len(docs) > limit and response is not None:
         last = docs[limit - 1]

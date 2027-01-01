@@ -1,0 +1,3 @@
+# Admin-only repair alerts
+
+Owner approved Gmail self-delivery for new guest and signed-in repair enquiries. The only sender and recipient is rushx779@gmail.com. Never email customers. Include the request reference, IST time, intake type, name, phone if available, charger, issue, authenticated repair link and manual contact actions. No attachments, claim tokens, OTPs or payment details. Preserve customer WhatsApp behaviour. Do not delay intake on Gmail, duplicate alerts on request replay or notify for historical records, claims or status changes. Live configuration and sending require separate approval.

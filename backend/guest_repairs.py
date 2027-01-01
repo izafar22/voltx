@@ -96,6 +96,7 @@ def guest_router(runtime):
                                   'verified': False, 'contact_permission_at': now},
                 'guest_claimed_by': None, 'creation_key': identity, 'creation_fingerprint': fingerprint,
             }
+            s.queue_alert(record)
             try:
                 await s.db.repair_requests.insert_one(dict(record))
                 existing = record
